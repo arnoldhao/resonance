@@ -12,7 +12,7 @@
   "access": "官方榜单 JSON · 单次完整前 200 首（原榜 500 首）",
   "providerId": "kugou",
   "declaredCount": 500,
-  "fetchedAt": "2026-11-28T08:54:30.266Z",
+  "fetchedAt": "2026-11-28T20:54:38.574Z",
   "sourceUpdatedAt": null,
   "sourcePeriod": "2026-11-28 08:30:01",
   "entries": [
@@ -1371,18 +1371,18 @@
         "江三丰"
       ],
       "album": null,
-      "artwork": "https://imge.kugou.com/stdmusic/400/20261126/20261126105140751928.jpg",
+      "artwork": "https://imge.kugou.com/stdmusic/400/20261128/20261128184407748342.jpg",
       "url": "https://www.kugou.com/song/#hash=22BA78491F6A8333114EB25741BD2AD5",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 39,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-11-27",
+        "comparisonDate": "2026-11-28",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-11-28T08:54:30.266Z",
-        "previousObservedAt": "2026-11-27T09:40:04.180Z",
+        "currentObservedAt": "2026-11-28T20:54:38.574Z",
+        "previousObservedAt": "2026-11-28T08:54:30.266Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 39,
@@ -2676,8 +2676,14 @@
         "origin": "official"
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19322597",
+            "hash": "E8B44147C33837BB7C5441A1FA392FAF",
+            "url": null
+          }
+        ]
       },
       "songId": "75b7bffaba9fded72923"
     },
@@ -3962,15 +3968,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261124/20261124142751102900.jpg",
       "url": "https://www.kugou.com/song/#hash=2421024FAD6CC5FBD0429BD74133C1F2",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 111,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-11-27",
+        "comparisonDate": "2026-11-28",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-11-28T08:54:30.266Z",
-        "previousObservedAt": "2026-11-27T09:40:04.180Z",
+        "currentObservedAt": "2026-11-28T20:54:38.574Z",
+        "previousObservedAt": "2026-11-28T08:54:30.266Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 111,
@@ -5383,15 +5389,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261125/20261125113252767323.jpg",
       "url": "https://www.kugou.com/song/#hash=04EF8BAC35845681E54B6AB5DAC3CD49",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 151,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-11-27",
+        "comparisonDate": "2026-11-28",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-11-28T08:54:30.266Z",
-        "previousObservedAt": "2026-11-27T09:40:04.180Z",
+        "currentObservedAt": "2026-11-28T20:54:38.574Z",
+        "previousObservedAt": "2026-11-28T08:54:30.266Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 151,
@@ -7183,7 +7189,7 @@
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-11-28T08:54:30.266Z",
+  "attemptedAt": "2026-11-28T20:54:38.574Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -7192,6 +7198,6 @@
   "scoringCount": 200,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T08:54:30.266Z"
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T20:54:38.574Z"
 }
