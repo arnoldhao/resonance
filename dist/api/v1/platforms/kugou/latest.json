@@ -12,7 +12,7 @@
   "access": "官方榜单 JSON · 单次完整前 200 首（原榜 500 首）",
   "providerId": "kugou",
   "declaredCount": 500,
-  "fetchedAt": "2026-11-30T09:51:09.972Z",
+  "fetchedAt": "2026-12-01T00:57:55.307Z",
   "sourceUpdatedAt": null,
   "sourcePeriod": "2026-11-30 08:30:01",
   "entries": [
@@ -1583,13 +1583,13 @@
         "status": "linked",
         "items": [
           {
-            "id": "19242217",
-            "hash": "A4D6B50CB9293C70F7213189A8E13F66",
+            "id": "19184561",
+            "hash": "62D298ACC1C7FE371C3ED23DF80846EC",
             "url": null
           },
           {
             "id": null,
-            "hash": "1B0C8727F7D8AC049305022C3F473BAD",
+            "hash": "418A124FB1C3BF758EC27FCAA61AB3F6",
             "url": null
           }
         ]
@@ -2948,15 +2948,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261120/20261120133801487242.jpg",
       "url": "https://www.kugou.com/song/#hash=34824456554D74215E2FF515ACB58897",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 82,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-11-29",
+        "comparisonDate": "2026-11-30",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-11-30T09:51:09.972Z",
-        "previousObservedAt": "2026-11-29T08:44:50.251Z",
+        "currentObservedAt": "2026-12-01T00:57:55.307Z",
+        "previousObservedAt": "2026-11-30T09:51:09.972Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 82,
@@ -7271,7 +7271,7 @@
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-11-30T09:51:09.972Z",
+  "attemptedAt": "2026-12-01T00:57:55.307Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -7280,6 +7280,6 @@
   "scoringCount": 200,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T09:51:09.972Z"
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T00:57:55.307Z"
 }

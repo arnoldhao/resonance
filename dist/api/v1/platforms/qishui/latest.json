@@ -13,7 +13,7 @@
   "access": "官方榜单接口 · Web 模式 · 无需 Cookie 或签名",
   "providerId": "qishui",
   "declaredCount": 50,
-  "fetchedAt": "2026-11-30T09:51:09.972Z",
+  "fetchedAt": "2026-12-01T00:57:55.307Z",
   "sourceUpdatedAt": "2026-11-26T08:00:00.000Z",
   "sourcePeriod": "weekly",
   "entries": [
@@ -733,10 +733,10 @@
         "previousRank": 26,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-11-29",
+        "comparisonDate": "2026-11-30",
         "comparisonDepth": 50,
-        "currentObservedAt": "2026-11-30T09:51:09.972Z",
-        "previousObservedAt": "2026-11-29T08:44:50.251Z",
+        "currentObservedAt": "2026-12-01T00:57:55.307Z",
+        "previousObservedAt": "2026-11-30T09:51:09.972Z",
         "comparisonUsesCache": false,
         "raw": {
           "rank_delta": "0",
@@ -1427,7 +1427,7 @@
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-11-30T09:51:09.972Z",
+  "attemptedAt": "2026-12-01T00:57:55.307Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -1436,6 +1436,6 @@
   "scoringCount": 50,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T09:51:09.972Z"
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T00:57:55.307Z"
 }
