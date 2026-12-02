@@ -3,7 +3,7 @@
   "monthStart": "2026-12-01",
   "monthEnd": "2026-12-31",
   "mode": "live",
-  "generatedAt": "2026-12-02T04:11:15.034Z",
+  "generatedAt": "2026-12-02T04:15:04.372Z",
   "asOfDate": "2026-12-02",
   "status": "provisional",
   "entryHistoryStart": "2026-10-01",
@@ -58,12 +58,12 @@
       {
         "date": "2026-12-01",
         "version": "1.4",
-        "comparisonSignature": "1.4|dabed17bb385|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-02",
         "version": "1.4",
-        "comparisonSignature": "1.4|dabed17bb385|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       }
     ],
     "formula": "月得分 = 各有效日按当日保存公式计算的得分之和 ÷ 有效天数；公式升级不排除历史日期，缺失日与无效日不进入分母",
@@ -97,7 +97,7 @@
       "qishui": 0.1
     }
   },
-  "comparisonSignature": "1.4|dabed17bb385|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200",
+  "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200",
   "coverage": {
     "observedDays": 2,
     "expectedDays": 31,
@@ -5096,7 +5096,7 @@
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000038xSkp1EcVBf.jpg",
       "rank": 20,
-      "score": 31.3239,
+      "score": 31.741,
       "daysOnChart": 2,
       "rankTrend": [
         {
@@ -5286,6 +5286,44 @@
           "collectionError": null,
           "cacheOrigin": null,
           "includedDate": "2026-12-02"
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 100,
+          "sourceId": "1869229365",
+          "url": "https://music.apple.com/cn/album/%E9%9B%A8%E8%BF%87%E5%90%8E%E7%9A%84%E9%A3%8E%E6%99%AF/1869229214?i=1869229365",
+          "eligible": true,
+          "weight": 0.1,
+          "score": 8.342496957259748,
+          "contribution": 0.8342496957259748,
+          "sourceMovement": {
+            "direction": "new",
+            "delta": null,
+            "previousRank": null,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-01",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-02T04:10:33.747Z",
+            "previousObservedAt": "2026-12-01T04:10:29.492Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-02T04:10:33.747Z",
+          "observedDate": "2026-12-02",
+          "sourceUpdatedAt": "2026-12-02T04:11:11.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-02T04:10:33.747Z",
+          "collectionError": null,
+          "cacheOrigin": null,
+          "includedDate": "2026-12-02"
         }
       ],
       "dailyScores": [
@@ -5295,7 +5333,7 @@
         },
         {
           "date": "2026-12-02",
-          "score": 31.1003
+          "score": 31.9346
         }
       ],
       "previousRank": 17,
@@ -9874,13 +9912,156 @@
       }
     },
     {
+      "id": "0c79b7a06526dc0000c9",
+      "title": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
+      "artists": [
+        "EXO (엑소)"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000020blxX0EAvHi.jpg",
+      "rank": 43,
+      "score": 21.4126,
+      "daysOnChart": 2,
+      "rankTrend": [
+        {
+          "date": "2026-12-07",
+          "rank": null,
+          "status": "pending"
+        },
+        {
+          "date": "2026-12-14",
+          "rank": null,
+          "status": "pending"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": null,
+          "status": "pending"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": null,
+          "status": "pending"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": null,
+          "status": "pending"
+        }
+      ],
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 2,
+          "sourceId": "000tyWZD16SFVG",
+          "url": "https://y.qq.com/n/ryqq/songDetail/000tyWZD16SFVG",
+          "eligible": true,
+          "weight": 0.25,
+          "score": 96.47104952370908,
+          "contribution": 24.11776238092727,
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 58,
+            "previousRank": 60,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "2",
+              "old_count": "60"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-02T04:10:33.747Z",
+          "observedDate": "2026-12-02",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-02",
+          "attemptedAt": "2026-12-02T04:10:33.747Z",
+          "collectionError": null,
+          "cacheOrigin": null,
+          "includedDate": "2026-12-02"
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 11,
+          "sourceId": "E0E3E30393B3F24F2F331ADEC039D4A7",
+          "url": "https://www.kugou.com/song/#hash=E0E3E30393B3F24F2F331ADEC039D4A7",
+          "eligible": true,
+          "weight": 0.2,
+          "score": 70.32880414320753,
+          "contribution": 14.065760828641508,
+          "sourceMovement": {
+            "direction": "new",
+            "delta": null,
+            "previousRank": null,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-01",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-02T04:10:33.747Z",
+            "previousObservedAt": "2026-12-01T04:10:29.492Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 11,
+              "last_sort": 0
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "584569",
+                "hash": "5F1686B6B2A8E6AE79065E79187E246B",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-02T04:10:33.747Z",
+          "observedDate": "2026-12-02",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-02 08:30:01",
+          "attemptedAt": "2026-12-02T04:10:33.747Z",
+          "collectionError": null,
+          "cacheOrigin": null,
+          "includedDate": "2026-12-02"
+        }
+      ],
+      "dailyScores": [
+        {
+          "date": "2026-12-01",
+          "score": 4.6416
+        },
+        {
+          "date": "2026-12-02",
+          "score": 38.1835
+        }
+      ],
+      "previousRank": null,
+      "delta": null,
+      "monthlyMovement": {
+        "direction": "new",
+        "delta": null,
+        "previousRank": null,
+        "firstEntryDate": null,
+        "period": "previous-month",
+        "comparisonDate": "2026-11-01"
+      }
+    },
+    {
       "id": "4ff25f29b48cc045cfb1",
       "title": "如果呢",
       "artists": [
         "郑润泽"
       ],
       "artwork": "http://p2.music.126.net/-xMsNLpquZTmMZlIztTgHg==/109951165953469081.jpg",
-      "rank": 43,
+      "rank": 44,
       "score": 21.1713,
       "daysOnChart": 2,
       "rankTrend": [
@@ -9958,10 +10139,10 @@
         }
       ],
       "previousRank": 37,
-      "delta": -6,
+      "delta": -7,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -6,
+        "delta": -7,
         "previousRank": 37,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -9975,7 +10156,7 @@
         "队长"
       ],
       "artwork": "http://p1.music.126.net/lnOnBbP_H-052Hv5ls-QjA==/109951162964628408.jpg",
-      "rank": 44,
+      "rank": 45,
       "score": 19.0173,
       "daysOnChart": 2,
       "rankTrend": [
@@ -10143,10 +10324,10 @@
         }
       ],
       "previousRank": 61,
-      "delta": 17,
+      "delta": 16,
       "monthlyMovement": {
         "direction": "up",
-        "delta": 17,
+        "delta": 16,
         "previousRank": 61,
         "firstEntryDate": "2026-11-01",
         "period": "previous-month",
@@ -10160,7 +10341,7 @@
         "浅浅微醺"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002ojehK1w5XJX.jpg",
-      "rank": 45,
+      "rank": 46,
       "score": 18.921,
       "daysOnChart": 2,
       "rankTrend": [
@@ -10281,10 +10462,10 @@
         }
       ],
       "previousRank": 88,
-      "delta": 43,
+      "delta": 42,
       "monthlyMovement": {
         "direction": "up",
-        "delta": 43,
+        "delta": 42,
         "previousRank": 88,
         "firstEntryDate": "2026-11-01",
         "period": "previous-month",
@@ -10298,7 +10479,7 @@
         "江辰"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003LvjkC05z7SC.jpg",
-      "rank": 46,
+      "rank": 47,
       "score": 18.8303,
       "daysOnChart": 2,
       "rankTrend": [
@@ -10472,7 +10653,7 @@
         "Wiz_H张子豪"
       ],
       "artwork": "http://p2.music.126.net/yN1ke1xYMJ718FiHaDWtYQ==/109951165076380471.jpg",
-      "rank": 47,
+      "rank": 48,
       "score": 18.7625,
       "daysOnChart": 2,
       "rankTrend": [
@@ -10550,10 +10731,10 @@
         }
       ],
       "previousRank": 35,
-      "delta": -12,
+      "delta": -13,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -12,
+        "delta": -13,
         "previousRank": 35,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -10567,7 +10748,7 @@
         "林俊杰"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002g6zv02X7SNi.jpg",
-      "rank": 48,
+      "rank": 49,
       "score": 18.3732,
       "daysOnChart": 2,
       "rankTrend": [
@@ -10751,7 +10932,7 @@
         "林俊杰"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000y5gq7449K9I.jpg",
-      "rank": 49,
+      "rank": 50,
       "score": 18.2088,
       "daysOnChart": 2,
       "rankTrend": [
@@ -11005,10 +11186,10 @@
         }
       ],
       "previousRank": 44,
-      "delta": -5,
+      "delta": -6,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -5,
+        "delta": -6,
         "previousRank": 44,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -11022,7 +11203,7 @@
         "张芸京"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003ha6C92GRuVE.jpg",
-      "rank": 50,
+      "rank": 51,
       "score": 17.5679,
       "daysOnChart": 2,
       "rankTrend": [
@@ -11275,10 +11456,10 @@
         }
       ],
       "previousRank": 42,
-      "delta": -8,
+      "delta": -9,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -8,
+        "delta": -9,
         "previousRank": 42,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -11292,7 +11473,7 @@
         "丁程鑫"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000Kfiu13hSuPE.jpg",
-      "rank": 51,
+      "rank": 52,
       "score": 17.5614,
       "daysOnChart": 2,
       "rankTrend": [
@@ -11484,7 +11665,7 @@
         "周杰伦"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000MkMni19ClKG.jpg",
-      "rank": 52,
+      "rank": 53,
       "score": 17.2935,
       "daysOnChart": 2,
       "rankTrend": [
@@ -11697,10 +11878,10 @@
         }
       ],
       "previousRank": 43,
-      "delta": -9,
+      "delta": -10,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -9,
+        "delta": -10,
         "previousRank": 43,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -11714,7 +11895,7 @@
         "周笙"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002fN7eB3zNSm7.jpg",
-      "rank": 53,
+      "rank": 54,
       "score": 17.2825,
       "daysOnChart": 2,
       "rankTrend": [
@@ -11852,7 +12033,7 @@
         "陈粒"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004fAhFe0fdHYF.jpg",
-      "rank": 54,
+      "rank": 55,
       "score": 17.0909,
       "daysOnChart": 2,
       "rankTrend": [
@@ -12056,10 +12237,10 @@
         }
       ],
       "previousRank": 53,
-      "delta": -1,
+      "delta": -2,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -1,
+        "delta": -2,
         "previousRank": 53,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -12073,7 +12254,7 @@
         "Nell"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003Tg41l1v9znv.jpg",
-      "rank": 55,
+      "rank": 56,
       "score": 16.7067,
       "daysOnChart": 2,
       "rankTrend": [
@@ -12169,7 +12350,7 @@
         "z阿康"
       ],
       "artwork": "https://imge.kugou.com/stdmusic/400/20261117/20261117161534853228.jpg",
-      "rank": 56,
+      "rank": 57,
       "score": 16.6283,
       "daysOnChart": 2,
       "rankTrend": [
@@ -12297,10 +12478,10 @@
         }
       ],
       "previousRank": 92,
-      "delta": 36,
+      "delta": 35,
       "monthlyMovement": {
         "direction": "up",
-        "delta": 36,
+        "delta": 35,
         "previousRank": 92,
         "firstEntryDate": "2026-11-01",
         "period": "previous-month",
@@ -12314,7 +12495,7 @@
         "梓渝"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002NxiF00T5YRT.jpg",
-      "rank": 57,
+      "rank": 58,
       "score": 16.3884,
       "daysOnChart": 2,
       "rankTrend": [
@@ -12453,7 +12634,7 @@
         "杨羊烊"
       ],
       "artwork": "http://p2.music.126.net/amYh8UfaULDGNt-sevvHRw==/109951174236856748.jpg",
-      "rank": 58,
+      "rank": 59,
       "score": 15.6801,
       "daysOnChart": 2,
       "rankTrend": [
@@ -12610,10 +12791,10 @@
         }
       ],
       "previousRank": 31,
-      "delta": -27,
+      "delta": -28,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -27,
+        "delta": -28,
         "previousRank": 31,
         "firstEntryDate": "2026-11-01",
         "period": "previous-month",
@@ -12627,7 +12808,7 @@
         "h3R3"
       ],
       "artwork": "http://p2.music.126.net/4BCskpY6Rmm-QReHnY8W6Q==/109951166071009318.jpg",
-      "rank": 59,
+      "rank": 60,
       "score": 15.6777,
       "daysOnChart": 2,
       "rankTrend": [
@@ -12705,10 +12886,10 @@
         }
       ],
       "previousRank": 46,
-      "delta": -13,
+      "delta": -14,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -13,
+        "delta": -14,
         "previousRank": 46,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -12723,7 +12904,7 @@
         "INDEcompany"
       ],
       "artwork": "http://p2.music.126.net/EgbPD3CwVQojZ4OWse4YrA==/109951172511748152.jpg",
-      "rank": 60,
+      "rank": 61,
       "score": 15.6371,
       "daysOnChart": 2,
       "rankTrend": [
@@ -12801,10 +12982,10 @@
         }
       ],
       "previousRank": 48,
-      "delta": -12,
+      "delta": -13,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -12,
+        "delta": -13,
         "previousRank": 48,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -12818,7 +12999,7 @@
         "邓紫棋"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003c616O2Zlswm.jpg",
-      "rank": 61,
+      "rank": 62,
       "score": 15.4959,
       "daysOnChart": 2,
       "rankTrend": [
@@ -12976,10 +13157,10 @@
         }
       ],
       "previousRank": 56,
-      "delta": -5,
+      "delta": -6,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -5,
+        "delta": -6,
         "previousRank": 56,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -12993,7 +13174,7 @@
         "罗言RollFlash"
       ],
       "artwork": "http://p2.music.126.net/TnaPKtQVBg_kT3OOpxtH0Q==/109951174269909108.jpg",
-      "rank": 62,
+      "rank": 63,
       "score": 15.3794,
       "daysOnChart": 2,
       "rankTrend": [
@@ -13071,10 +13252,10 @@
         }
       ],
       "previousRank": 84,
-      "delta": 22,
+      "delta": 21,
       "monthlyMovement": {
         "direction": "up",
-        "delta": 22,
+        "delta": 21,
         "previousRank": 84,
         "firstEntryDate": "2026-11-01",
         "period": "previous-month",
@@ -13089,7 +13270,7 @@
         "何曼婷"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000035f8nw11cjkf.jpg",
-      "rank": 63,
+      "rank": 64,
       "score": 15.2792,
       "daysOnChart": 2,
       "rankTrend": [
@@ -13299,10 +13480,10 @@
         }
       ],
       "previousRank": 47,
-      "delta": -16,
+      "delta": -17,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -16,
+        "delta": -17,
         "previousRank": 47,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -13316,7 +13497,7 @@
         "陈奕迅"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004Z85XP1c25b7.jpg",
-      "rank": 64,
+      "rank": 65,
       "score": 14.4772,
       "daysOnChart": 2,
       "rankTrend": [
@@ -13570,10 +13751,10 @@
         }
       ],
       "previousRank": 67,
-      "delta": 3,
+      "delta": 2,
       "monthlyMovement": {
         "direction": "up",
-        "delta": 3,
+        "delta": 2,
         "previousRank": 67,
         "firstEntryDate": "2026-10-01",
         "period": "previous-month",
@@ -13587,7 +13768,7 @@
         "郭静"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003EHcB24J8t9Z.jpg",
-      "rank": 65,
+      "rank": 66,
       "score": 14.4486,
       "daysOnChart": 2,
       "rankTrend": [
@@ -13840,108 +14021,12 @@
         }
       ],
       "previousRank": 64,
-      "delta": -1,
+      "delta": -2,
       "monthlyMovement": {
         "direction": "down",
-        "delta": -1,
+        "delta": -2,
         "previousRank": 64,
         "firstEntryDate": "2026-10-01",
-        "period": "previous-month",
-        "comparisonDate": "2026-11-01"
-      }
-    },
-    {
-      "id": "0c79b7a06526dc0000c9",
-      "title": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
-      "artists": [
-        "EXO (엑소)"
-      ],
-      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000020blxX0EAvHi.jpg",
-      "rank": 66,
-      "score": 14.3797,
-      "daysOnChart": 2,
-      "rankTrend": [
-        {
-          "date": "2026-12-07",
-          "rank": null,
-          "status": "pending"
-        },
-        {
-          "date": "2026-12-14",
-          "rank": null,
-          "status": "pending"
-        },
-        {
-          "date": "2026-12-21",
-          "rank": null,
-          "status": "pending"
-        },
-        {
-          "date": "2026-12-28",
-          "rank": null,
-          "status": "pending"
-        },
-        {
-          "date": "2026-12-31",
-          "rank": null,
-          "status": "pending"
-        }
-      ],
-      "platforms": [
-        {
-          "id": "qq",
-          "name": "QQ 音乐",
-          "rank": 2,
-          "sourceId": "000tyWZD16SFVG",
-          "url": "https://y.qq.com/n/ryqq/songDetail/000tyWZD16SFVG",
-          "eligible": true,
-          "weight": 0.25,
-          "score": 96.47104952370908,
-          "contribution": 24.11776238092727,
-          "sourceMovement": {
-            "direction": "up",
-            "delta": 58,
-            "previousRank": 60,
-            "period": "previous-edition",
-            "raw": {
-              "cur_count": "2",
-              "old_count": "60"
-            },
-            "origin": "official"
-          },
-          "mv": {
-            "status": "none",
-            "items": []
-          },
-          "status": "ok",
-          "ingestion": "public",
-          "fetchedAt": "2026-12-02T04:10:33.747Z",
-          "observedDate": "2026-12-02",
-          "sourceUpdatedAt": null,
-          "sourcePeriod": "2026-12-02",
-          "attemptedAt": "2026-12-02T04:10:33.747Z",
-          "collectionError": null,
-          "cacheOrigin": null,
-          "includedDate": "2026-12-02"
-        }
-      ],
-      "dailyScores": [
-        {
-          "date": "2026-12-01",
-          "score": 4.6416
-        },
-        {
-          "date": "2026-12-02",
-          "score": 24.1178
-        }
-      ],
-      "previousRank": null,
-      "delta": null,
-      "monthlyMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
-        "firstEntryDate": null,
         "period": "previous-month",
         "comparisonDate": "2026-11-01"
       }

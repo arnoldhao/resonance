@@ -2,7 +2,7 @@
   "weekStart": "2026-11-30",
   "weekEnd": "2026-12-06",
   "mode": "live",
-  "generatedAt": "2026-12-02T04:11:13.156Z",
+  "generatedAt": "2026-12-02T04:15:02.887Z",
   "asOfDate": "2026-12-02",
   "status": "provisional",
   "entryHistoryStart": "2026-10-19",
@@ -71,17 +71,17 @@
       {
         "date": "2026-11-30",
         "version": "1.4",
-        "comparisonSignature": "1.4|dabed17bb385|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-01",
         "version": "1.4",
-        "comparisonSignature": "1.4|dabed17bb385|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-02",
         "version": "1.4",
-        "comparisonSignature": "1.4|dabed17bb385|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       }
     ],
     "formula": "周得分 = 各有效日按当日保存公式计算的得分之和 ÷ 有效天数；公式升级不排除历史日期，缺失日与无效日不进入分母",
@@ -115,7 +115,7 @@
       "qishui": 0.1
     }
   },
-  "comparisonSignature": "1.4|dabed17bb385|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200",
+  "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200",
   "coverage": {
     "observedDays": 3,
     "expectedDays": 7,
@@ -3096,7 +3096,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 11,
+          "rank": 12,
           "status": "ranked"
         },
         {
@@ -3380,7 +3380,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 12,
+          "rank": 13,
           "status": "ranked"
         },
         {
@@ -3702,7 +3702,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 20,
+          "rank": 22,
           "status": "ranked"
         },
         {
@@ -3946,7 +3946,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 13,
+          "rank": 14,
           "status": "ranked"
         },
         {
@@ -4231,7 +4231,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 15,
+          "rank": 16,
           "status": "ranked"
         },
         {
@@ -4504,7 +4504,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 19,
+          "rank": 20,
           "status": "ranked"
         },
         {
@@ -4733,7 +4733,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 18,
+          "rank": 19,
           "status": "ranked"
         },
         {
@@ -5055,7 +5055,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 17,
+          "rank": 18,
           "status": "ranked"
         },
         {
@@ -5197,7 +5197,7 @@
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000038xSkp1EcVBf.jpg",
       "rank": 19,
-      "score": 31.3115,
+      "score": 31.5895,
       "daysOnChart": 3,
       "rankTrend": [
         {
@@ -5446,6 +5446,44 @@
           "collectionError": null,
           "cacheOrigin": null,
           "includedDate": "2026-12-02"
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 100,
+          "sourceId": "1869229365",
+          "url": "https://music.apple.com/cn/album/%E9%9B%A8%E8%BF%87%E5%90%8E%E7%9A%84%E9%A3%8E%E6%99%AF/1869229214?i=1869229365",
+          "eligible": true,
+          "weight": 0.1,
+          "score": 8.342496957259748,
+          "contribution": 0.8342496957259748,
+          "sourceMovement": {
+            "direction": "new",
+            "delta": null,
+            "previousRank": null,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-01",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-02T04:10:33.747Z",
+            "previousObservedAt": "2026-12-01T04:10:29.492Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-02T04:10:33.747Z",
+          "observedDate": "2026-12-02",
+          "sourceUpdatedAt": "2026-12-02T04:11:11.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-02T04:10:33.747Z",
+          "collectionError": null,
+          "cacheOrigin": null,
+          "includedDate": "2026-12-02"
         }
       ],
       "dailyScores": [
@@ -5459,7 +5497,7 @@
         },
         {
           "date": "2026-12-02",
-          "score": 31.1003
+          "score": 31.9346
         }
       ],
       "previousRank": 17,
@@ -5496,7 +5534,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 16,
+          "rank": 17,
           "status": "ranked"
         },
         {
@@ -5691,7 +5729,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 24,
+          "rank": 25,
           "status": "ranked"
         },
         {
@@ -6013,7 +6051,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 22,
+          "rank": 23,
           "status": "ranked"
         },
         {
@@ -6122,7 +6160,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 23,
+          "rank": 24,
           "status": "ranked"
         },
         {
@@ -6309,7 +6347,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 27,
+          "rank": 28,
           "status": "ranked"
         },
         {
@@ -6593,7 +6631,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 25,
+          "rank": 26,
           "status": "ranked"
         },
         {
@@ -6817,7 +6855,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 26,
+          "rank": 27,
           "status": "ranked"
         },
         {
@@ -7102,7 +7140,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 34,
+          "rank": 35,
           "status": "ranked"
         },
         {
@@ -7343,7 +7381,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 30,
+          "rank": 31,
           "status": "ranked"
         },
         {
@@ -7665,7 +7703,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 29,
+          "rank": 30,
           "status": "ranked"
         },
         {
@@ -8179,7 +8217,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 33,
+          "rank": 34,
           "status": "ranked"
         },
         {
@@ -8463,7 +8501,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 32,
+          "rank": 33,
           "status": "ranked"
         },
         {
@@ -8773,7 +8811,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 35,
+          "rank": 36,
           "status": "ranked"
         },
         {
@@ -10143,7 +10181,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 31,
+          "rank": 32,
           "status": "ranked"
         },
         {
@@ -11901,7 +11939,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 14,
+          "rank": 15,
           "status": "ranked"
         },
         {
@@ -13249,7 +13287,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 70,
+          "rank": 69,
           "status": "ranked"
         },
         {
@@ -13533,7 +13571,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 90,
+          "rank": 89,
           "status": "ranked"
         },
         {
@@ -13648,7 +13686,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 77,
+          "rank": 76,
           "status": "ranked"
         },
         {
@@ -14324,7 +14362,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 68,
+          "rank": 67,
           "status": "ranked"
         },
         {
@@ -14774,13 +14812,170 @@
       }
     },
     {
+      "id": "0c79b7a06526dc0000c9",
+      "title": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
+      "artists": [
+        "EXO (엑소)"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000020blxX0EAvHi.jpg",
+      "rank": 64,
+      "score": 14.2751,
+      "daysOnChart": 2,
+      "rankTrend": [
+        {
+          "date": "2026-11-30",
+          "rank": null,
+          "status": "outside-top100"
+        },
+        {
+          "date": "2026-12-01",
+          "rank": null,
+          "status": "outside-top100"
+        },
+        {
+          "date": "2026-12-02",
+          "rank": 11,
+          "status": "ranked"
+        },
+        {
+          "date": "2026-12-03",
+          "rank": null,
+          "status": "pending"
+        },
+        {
+          "date": "2026-12-04",
+          "rank": null,
+          "status": "pending"
+        },
+        {
+          "date": "2026-12-05",
+          "rank": null,
+          "status": "pending"
+        },
+        {
+          "date": "2026-12-06",
+          "rank": null,
+          "status": "pending"
+        }
+      ],
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 2,
+          "sourceId": "000tyWZD16SFVG",
+          "url": "https://y.qq.com/n/ryqq/songDetail/000tyWZD16SFVG",
+          "eligible": true,
+          "weight": 0.25,
+          "score": 96.47104952370908,
+          "contribution": 24.11776238092727,
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 58,
+            "previousRank": 60,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "2",
+              "old_count": "60"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-02T04:10:33.747Z",
+          "observedDate": "2026-12-02",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-02",
+          "attemptedAt": "2026-12-02T04:10:33.747Z",
+          "collectionError": null,
+          "cacheOrigin": null,
+          "includedDate": "2026-12-02"
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 11,
+          "sourceId": "E0E3E30393B3F24F2F331ADEC039D4A7",
+          "url": "https://www.kugou.com/song/#hash=E0E3E30393B3F24F2F331ADEC039D4A7",
+          "eligible": true,
+          "weight": 0.2,
+          "score": 70.32880414320753,
+          "contribution": 14.065760828641508,
+          "sourceMovement": {
+            "direction": "new",
+            "delta": null,
+            "previousRank": null,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-01",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-02T04:10:33.747Z",
+            "previousObservedAt": "2026-12-01T04:10:29.492Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 11,
+              "last_sort": 0
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "584569",
+                "hash": "5F1686B6B2A8E6AE79065E79187E246B",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-02T04:10:33.747Z",
+          "observedDate": "2026-12-02",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-02 08:30:01",
+          "attemptedAt": "2026-12-02T04:10:33.747Z",
+          "collectionError": null,
+          "cacheOrigin": null,
+          "includedDate": "2026-12-02"
+        }
+      ],
+      "dailyScores": [
+        {
+          "date": "2026-11-30",
+          "score": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 4.6416
+        },
+        {
+          "date": "2026-12-02",
+          "score": 38.1835
+        }
+      ],
+      "previousRank": null,
+      "delta": null,
+      "weeklyMovement": {
+        "direction": "new",
+        "delta": null,
+        "previousRank": null,
+        "firstEntryDate": null,
+        "period": "previous-week",
+        "comparisonDate": "2026-11-23"
+      }
+    },
+    {
       "id": "e73d5db179078cd3a4eb",
       "title": "你走以后我才敢说爱你",
       "artists": [
         "山野葫芦"
       ],
       "artwork": "https://imge.kugou.com/stdmusic/400/20261130/20261130100851548000.jpg",
-      "rank": 64,
+      "rank": 65,
       "score": 14.0853,
       "daysOnChart": 3,
       "rankTrend": [
@@ -14879,10 +15074,10 @@
         }
       ],
       "previousRank": 58,
-      "delta": -6,
+      "delta": -7,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -6,
+        "delta": -7,
         "previousRank": 58,
         "firstEntryDate": "2026-11-23",
         "period": "previous-week",
@@ -14896,7 +15091,7 @@
         "队长"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000DTFwk0oV4YR.jpg",
-      "rank": 65,
+      "rank": 66,
       "score": 14.0826,
       "daysOnChart": 3,
       "rankTrend": [
@@ -14912,7 +15107,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 71,
+          "rank": 70,
           "status": "ranked"
         },
         {
@@ -15024,10 +15219,10 @@
         }
       ],
       "previousRank": 67,
-      "delta": 2,
+      "delta": 1,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 2,
+        "delta": 1,
         "previousRank": 67,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -15041,7 +15236,7 @@
         "蔡健雅"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001aC9dM35U6KB.jpg",
-      "rank": 66,
+      "rank": 67,
       "score": 13.8287,
       "daysOnChart": 3,
       "rankTrend": [
@@ -15057,7 +15252,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 69,
+          "rank": 68,
           "status": "ranked"
         },
         {
@@ -15308,10 +15503,10 @@
         }
       ],
       "previousRank": 70,
-      "delta": 4,
+      "delta": 3,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 4,
+        "delta": 3,
         "previousRank": 70,
         "firstEntryDate": "2026-11-02",
         "period": "previous-week",
@@ -15325,7 +15520,7 @@
         "浮生生"
       ],
       "artwork": "https://imge.kugou.com/stdmusic/400/20261104/20261104104420350260.jpg",
-      "rank": 67,
+      "rank": 68,
       "score": 13.6694,
       "daysOnChart": 3,
       "rankTrend": [
@@ -15341,7 +15536,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 75,
+          "rank": 74,
           "status": "ranked"
         },
         {
@@ -15467,10 +15662,10 @@
         }
       ],
       "previousRank": 64,
-      "delta": -3,
+      "delta": -4,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -3,
+        "delta": -4,
         "previousRank": 64,
         "firstEntryDate": "2026-11-23",
         "period": "previous-week",
@@ -15484,7 +15679,7 @@
         "孙燕姿"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002ehzTm0TxXC2.jpg",
-      "rank": 68,
+      "rank": 69,
       "score": 13.5171,
       "daysOnChart": 3,
       "rankTrend": [
@@ -15500,7 +15695,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 72,
+          "rank": 71,
           "status": "ranked"
         },
         {
@@ -15711,10 +15906,10 @@
         }
       ],
       "previousRank": 87,
-      "delta": 19,
+      "delta": 18,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 19,
+        "delta": 18,
         "previousRank": 87,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -15728,7 +15923,7 @@
         "李荣浩"
       ],
       "artwork": "http://p2.music.126.net/jElhQmMdFiVFtFPvWtVbFw==/109951167749864067.jpg",
-      "rank": 69,
+      "rank": 70,
       "score": 13.4854,
       "daysOnChart": 3,
       "rankTrend": [
@@ -15744,7 +15939,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 79,
+          "rank": 78,
           "status": "ranked"
         },
         {
@@ -15959,10 +16154,10 @@
         }
       ],
       "previousRank": 90,
-      "delta": 21,
+      "delta": 20,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 21,
+        "delta": 20,
         "previousRank": 90,
         "firstEntryDate": "2026-11-23",
         "period": "previous-week",
@@ -15976,7 +16171,7 @@
         "Gareth.T"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004JCDGM3t28q8.jpg",
-      "rank": 70,
+      "rank": 71,
       "score": 13.3901,
       "daysOnChart": 3,
       "rankTrend": [
@@ -16148,10 +16343,10 @@
         }
       ],
       "previousRank": 74,
-      "delta": 4,
+      "delta": 3,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 4,
+        "delta": 3,
         "previousRank": 74,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -16165,7 +16360,7 @@
         "罗言RollFlash"
       ],
       "artwork": "http://p2.music.126.net/G-inyKjA-jO5MuOuV3g7Pg==/109951167027986653.jpg",
-      "rank": 71,
+      "rank": 72,
       "score": 13.3602,
       "daysOnChart": 3,
       "rankTrend": [
@@ -16257,10 +16452,10 @@
         }
       ],
       "previousRank": 57,
-      "delta": -14,
+      "delta": -15,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -14,
+        "delta": -15,
         "previousRank": 57,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -16274,7 +16469,7 @@
         "林俊杰"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000y5gq7449K9I.jpg",
-      "rank": 72,
+      "rank": 73,
       "score": 13.1128,
       "daysOnChart": 3,
       "rankTrend": [
@@ -16290,7 +16485,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 84,
+          "rank": 83,
           "status": "ranked"
         },
         {
@@ -16542,10 +16737,10 @@
         }
       ],
       "previousRank": 78,
-      "delta": 6,
+      "delta": 5,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 6,
+        "delta": 5,
         "previousRank": 78,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -16560,7 +16755,7 @@
         "mac ova seas"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000n0i2n1DRGK9.jpg",
-      "rank": 73,
+      "rank": 74,
       "score": 12.8588,
       "daysOnChart": 3,
       "rankTrend": [
@@ -16699,10 +16894,10 @@
         }
       ],
       "previousRank": 77,
-      "delta": 4,
+      "delta": 3,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 4,
+        "delta": 3,
         "previousRank": 77,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -16716,7 +16911,7 @@
         "马里奥"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000PKt1K05D3I8.jpg",
-      "rank": 74,
+      "rank": 75,
       "score": 12.6991,
       "daysOnChart": 3,
       "rankTrend": [
@@ -16856,10 +17051,10 @@
         }
       ],
       "previousRank": 19,
-      "delta": -55,
+      "delta": -56,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -55,
+        "delta": -56,
         "previousRank": 19,
         "firstEntryDate": "2026-11-23",
         "period": "previous-week",
@@ -16874,7 +17069,7 @@
         "欧阳耀莹"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000lrXyA0MlEEo.jpg",
-      "rank": 75,
+      "rank": 76,
       "score": 12.5133,
       "daysOnChart": 3,
       "rankTrend": [
@@ -16890,7 +17085,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 78,
+          "rank": 77,
           "status": "ranked"
         },
         {
@@ -17016,10 +17211,10 @@
         }
       ],
       "previousRank": 73,
-      "delta": -2,
+      "delta": -3,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -2,
+        "delta": -3,
         "previousRank": 73,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -17033,7 +17228,7 @@
         "周笙"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002fN7eB3zNSm7.jpg",
-      "rank": 76,
+      "rank": 77,
       "score": 12.3188,
       "daysOnChart": 3,
       "rankTrend": [
@@ -17185,7 +17380,7 @@
         "薛之谦"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000K9Zp13TZp5s.jpg",
-      "rank": 77,
+      "rank": 78,
       "score": 12.2556,
       "daysOnChart": 3,
       "rankTrend": [
@@ -17201,7 +17396,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 85,
+          "rank": 84,
           "status": "ranked"
         },
         {
@@ -17405,10 +17600,10 @@
         }
       ],
       "previousRank": 85,
-      "delta": 8,
+      "delta": 7,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 8,
+        "delta": 7,
         "previousRank": 85,
         "firstEntryDate": "2026-10-26",
         "period": "previous-week",
@@ -17432,7 +17627,7 @@
         "R.E.D"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004Ka5MV1vr7nu.jpg",
-      "rank": 78,
+      "rank": 79,
       "score": 12.2221,
       "daysOnChart": 3,
       "rankTrend": [
@@ -17448,7 +17643,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 96,
+          "rank": 95,
           "status": "ranked"
         },
         {
@@ -17589,7 +17784,7 @@
         "BEYOND"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002qcJuX3lO3EZ.jpg",
-      "rank": 79,
+      "rank": 80,
       "score": 12.1315,
       "daysOnChart": 3,
       "rankTrend": [
@@ -17605,7 +17800,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 82,
+          "rank": 81,
           "status": "ranked"
         },
         {
@@ -17815,10 +18010,10 @@
         }
       ],
       "previousRank": 86,
-      "delta": 7,
+      "delta": 6,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 7,
+        "delta": 6,
         "previousRank": 86,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -17832,7 +18027,7 @@
         "陈奕迅"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002FT46H18G1jW.jpg",
-      "rank": 80,
+      "rank": 81,
       "score": 12.0458,
       "daysOnChart": 3,
       "rankTrend": [
@@ -17848,7 +18043,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 89,
+          "rank": 88,
           "status": "ranked"
         },
         {
@@ -18100,10 +18295,10 @@
         }
       ],
       "previousRank": 88,
-      "delta": 8,
+      "delta": 7,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 8,
+        "delta": 7,
         "previousRank": 88,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -18117,7 +18312,7 @@
         "薛之谦"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000QgFcm0v8WaF.jpg",
-      "rank": 81,
+      "rank": 82,
       "score": 11.9476,
       "daysOnChart": 3,
       "rankTrend": [
@@ -18133,7 +18328,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 92,
+          "rank": 91,
           "status": "ranked"
         },
         {
@@ -18337,10 +18532,10 @@
         }
       ],
       "previousRank": 80,
-      "delta": -1,
+      "delta": -2,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -1,
+        "delta": -2,
         "previousRank": 80,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -18355,7 +18550,7 @@
         "h3R3"
       ],
       "artwork": "http://p2.music.126.net/9FhSEQtMhP-JP3_U84YfWQ==/109951165798773745.jpg",
-      "rank": 82,
+      "rank": 83,
       "score": 11.7324,
       "daysOnChart": 3,
       "rankTrend": [
@@ -18371,7 +18566,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 87,
+          "rank": 86,
           "status": "ranked"
         },
         {
@@ -18453,10 +18648,10 @@
         }
       ],
       "previousRank": 68,
-      "delta": -14,
+      "delta": -15,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -14,
+        "delta": -15,
         "previousRank": 68,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -18470,7 +18665,7 @@
         "丁程鑫"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000Kfiu13hSuPE.jpg",
-      "rank": 83,
+      "rank": 84,
       "score": 11.7076,
       "daysOnChart": 2,
       "rankTrend": [
@@ -18676,7 +18871,7 @@
         "周传雄"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001U6x8f2uJhig.jpg",
-      "rank": 84,
+      "rank": 85,
       "score": 11.6414,
       "daysOnChart": 3,
       "rankTrend": [
@@ -18692,7 +18887,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 73,
+          "rank": 72,
           "status": "ranked"
         },
         {
@@ -18865,10 +19060,10 @@
         }
       ],
       "previousRank": 84,
-      "delta": 0,
+      "delta": -1,
       "weeklyMovement": {
-        "direction": "same",
-        "delta": 0,
+        "direction": "down",
+        "delta": -1,
         "previousRank": 84,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -18882,7 +19077,7 @@
         "王菲"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004Kbn3m2HV9Y3.jpg",
-      "rank": 85,
+      "rank": 86,
       "score": 11.5987,
       "daysOnChart": 3,
       "rankTrend": [
@@ -18898,7 +19093,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 74,
+          "rank": 73,
           "status": "ranked"
         },
         {
@@ -19071,10 +19266,10 @@
         }
       ],
       "previousRank": 91,
-      "delta": 6,
+      "delta": 5,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 6,
+        "delta": 5,
         "previousRank": 91,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -19088,7 +19283,7 @@
         "G-DRAGON"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001kVKT30DtaCA.jpg",
-      "rank": 86,
+      "rank": 87,
       "score": 10.9404,
       "daysOnChart": 3,
       "rankTrend": [
@@ -19104,7 +19299,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 80,
+          "rank": 79,
           "status": "ranked"
         },
         {
@@ -19263,10 +19458,10 @@
         }
       ],
       "previousRank": 41,
-      "delta": -45,
+      "delta": -46,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -45,
+        "delta": -46,
         "previousRank": 41,
         "firstEntryDate": "2026-11-09",
         "period": "previous-week",
@@ -19280,7 +19475,7 @@
         "梓渝"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002NxiF00T5YRT.jpg",
-      "rank": 87,
+      "rank": 88,
       "score": 10.9256,
       "daysOnChart": 2,
       "rankTrend": [
@@ -19434,7 +19629,7 @@
         "小凌"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002apRhZ4Bq99d.jpg",
-      "rank": 88,
+      "rank": 89,
       "score": 10.9172,
       "daysOnChart": 3,
       "rankTrend": [
@@ -19675,7 +19870,7 @@
         "张紫豪"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004VR1w241uBhB.jpg",
-      "rank": 89,
+      "rank": 90,
       "score": 10.903,
       "daysOnChart": 3,
       "rankTrend": [
@@ -19691,7 +19886,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 86,
+          "rank": 85,
           "status": "ranked"
         },
         {
@@ -19889,10 +20084,10 @@
         }
       ],
       "previousRank": 95,
-      "delta": 6,
+      "delta": 5,
       "weeklyMovement": {
         "direction": "up",
-        "delta": 6,
+        "delta": 5,
         "previousRank": 95,
         "firstEntryDate": "2026-11-23",
         "period": "previous-week",
@@ -19906,7 +20101,7 @@
         "郭顶"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003sMyYb4HZAAz.jpg",
-      "rank": 90,
+      "rank": 91,
       "score": 10.8026,
       "daysOnChart": 3,
       "rankTrend": [
@@ -19922,7 +20117,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 100,
+          "rank": 99,
           "status": "ranked"
         },
         {
@@ -20090,10 +20285,10 @@
         }
       ],
       "previousRank": 89,
-      "delta": -1,
+      "delta": -2,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -1,
+        "delta": -2,
         "previousRank": 89,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -20107,7 +20302,7 @@
         "郑润泽"
       ],
       "artwork": "http://p2.music.126.net/Ws93IUrJGR_lK-QEsdKTWw==/109951168408373477.jpg",
-      "rank": 91,
+      "rank": 92,
       "score": 10.7488,
       "daysOnChart": 3,
       "rankTrend": [
@@ -20123,7 +20318,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 98,
+          "rank": 97,
           "status": "ranked"
         },
         {
@@ -20205,10 +20400,10 @@
         }
       ],
       "previousRank": 62,
-      "delta": -29,
+      "delta": -30,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -29,
+        "delta": -30,
         "previousRank": 62,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -20222,7 +20417,7 @@
         "周深"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003ZuQ5z05yCAP.jpg",
-      "rank": 92,
+      "rank": 93,
       "score": 10.7244,
       "daysOnChart": 3,
       "rankTrend": [
@@ -20238,7 +20433,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 83,
+          "rank": 82,
           "status": "ranked"
         },
         {
@@ -20411,10 +20606,10 @@
         }
       ],
       "previousRank": 81,
-      "delta": -11,
+      "delta": -12,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -11,
+        "delta": -12,
         "previousRank": 81,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -20430,7 +20625,7 @@
         "FIVESTAR"
       ],
       "artwork": "http://p1.music.126.net/VjXYNoGC3lXajZDs0r35XQ==/109951167852652412.jpg",
-      "rank": 93,
+      "rank": 94,
       "score": 10.7219,
       "daysOnChart": 3,
       "rankTrend": [
@@ -20539,7 +20734,7 @@
         "加木"
       ],
       "artwork": "http://p2.music.126.net/Qvenb5t_hL37b7hRfscjaw==/109951169686160429.jpg",
-      "rank": 94,
+      "rank": 95,
       "score": 10.6091,
       "daysOnChart": 3,
       "rankTrend": [
@@ -20555,7 +20750,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 93,
+          "rank": 92,
           "status": "ranked"
         },
         {
@@ -20631,10 +20826,10 @@
         }
       ],
       "previousRank": 71,
-      "delta": -23,
+      "delta": -24,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -23,
+        "delta": -24,
         "previousRank": 71,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -20648,7 +20843,7 @@
         "山月微醺"
       ],
       "artwork": "https://imge.kugou.com/stdmusic/400/20261105/20261105125459611246.jpg",
-      "rank": 95,
+      "rank": 96,
       "score": 10.5455,
       "daysOnChart": 3,
       "rankTrend": [
@@ -20664,7 +20859,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 76,
+          "rank": 75,
           "status": "ranked"
         },
         {
@@ -20764,7 +20959,7 @@
         "浅影阿"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002oqXGl2YFXsJ.jpg",
-      "rank": 96,
+      "rank": 97,
       "score": 10.4663,
       "daysOnChart": 3,
       "rankTrend": [
@@ -20780,7 +20975,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 91,
+          "rank": 90,
           "status": "ranked"
         },
         {
@@ -20947,10 +21142,10 @@
         }
       ],
       "previousRank": 82,
-      "delta": -14,
+      "delta": -15,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -14,
+        "delta": -15,
         "previousRank": 82,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
@@ -20965,7 +21160,7 @@
         "aren park"
       ],
       "artwork": "https://imge.kugou.com/stdmusic/400/20250101/20250101200635603632.jpg",
-      "rank": 97,
+      "rank": 98,
       "score": 10.4585,
       "daysOnChart": 3,
       "rankTrend": [
@@ -21064,10 +21259,10 @@
         }
       ],
       "previousRank": 79,
-      "delta": -18,
+      "delta": -19,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -18,
+        "delta": -19,
         "previousRank": 79,
         "firstEntryDate": "2026-11-16",
         "period": "previous-week",
@@ -21082,7 +21277,7 @@
         "二宮愛 (にのみや あい)"
       ],
       "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000B8U3p19UV0b.jpg",
-      "rank": 98,
+      "rank": 99,
       "score": 10.4541,
       "daysOnChart": 3,
       "rankTrend": [
@@ -21210,10 +21405,10 @@
         }
       ],
       "previousRank": 55,
-      "delta": -43,
+      "delta": -44,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -43,
+        "delta": -44,
         "previousRank": 55,
         "firstEntryDate": "2026-10-26",
         "period": "previous-week",
@@ -21227,7 +21422,7 @@
         "嘉慧"
       ],
       "artwork": "https://imge.kugou.com/stdmusic/400/20261012/20261012102801547404.jpg",
-      "rank": 99,
+      "rank": 100,
       "score": 10.2297,
       "daysOnChart": 3,
       "rankTrend": [
@@ -21243,7 +21438,7 @@
         },
         {
           "date": "2026-12-02",
-          "rank": 95,
+          "rank": 94,
           "status": "ranked"
         },
         {
@@ -21374,208 +21569,11 @@
         }
       ],
       "previousRank": 76,
-      "delta": -23,
+      "delta": -24,
       "weeklyMovement": {
         "direction": "down",
-        "delta": -23,
+        "delta": -24,
         "previousRank": 76,
-        "firstEntryDate": "2026-10-19",
-        "period": "previous-week",
-        "comparisonDate": "2026-11-23"
-      }
-    },
-    {
-      "id": "a4fe35e43ba7b8f1f9f8",
-      "title": "十年",
-      "artists": [
-        "陈奕迅"
-      ],
-      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000GDz8k03UOaI.jpg",
-      "rank": 100,
-      "score": 10.1335,
-      "daysOnChart": 3,
-      "rankTrend": [
-        {
-          "date": "2026-11-30",
-          "rank": null,
-          "status": "outside-top100"
-        },
-        {
-          "date": "2026-12-01",
-          "rank": 90,
-          "status": "ranked"
-        },
-        {
-          "date": "2026-12-02",
-          "rank": 94,
-          "status": "ranked"
-        },
-        {
-          "date": "2026-12-03",
-          "rank": null,
-          "status": "pending"
-        },
-        {
-          "date": "2026-12-04",
-          "rank": null,
-          "status": "pending"
-        },
-        {
-          "date": "2026-12-05",
-          "rank": null,
-          "status": "pending"
-        },
-        {
-          "date": "2026-12-06",
-          "rank": null,
-          "status": "pending"
-        }
-      ],
-      "platforms": [
-        {
-          "id": "qq",
-          "name": "QQ 音乐",
-          "rank": 47,
-          "sourceId": "001OyHbk2MSIi4",
-          "url": "https://y.qq.com/n/ryqq/songDetail/001OyHbk2MSIi4",
-          "eligible": true,
-          "weight": 0.25,
-          "score": 24.293568349622863,
-          "contribution": 6.073392087405716,
-          "sourceMovement": {
-            "direction": "down",
-            "delta": -2,
-            "previousRank": 45,
-            "period": "previous-edition",
-            "raw": {
-              "cur_count": "47",
-              "old_count": "45"
-            },
-            "origin": "official"
-          },
-          "mv": {
-            "status": "none",
-            "items": []
-          },
-          "status": "ok",
-          "ingestion": "public",
-          "fetchedAt": "2026-12-02T04:10:33.747Z",
-          "observedDate": "2026-12-02",
-          "sourceUpdatedAt": null,
-          "sourcePeriod": "2026-12-02",
-          "attemptedAt": "2026-12-02T04:10:33.747Z",
-          "collectionError": null,
-          "cacheOrigin": null,
-          "includedDate": "2026-12-02"
-        },
-        {
-          "id": "kuwo",
-          "name": "酷我音乐",
-          "rank": 49,
-          "sourceId": "80403",
-          "url": "https://www.kuwo.cn/play_detail/80403",
-          "eligible": true,
-          "weight": 0.05,
-          "score": 23.194626591731517,
-          "contribution": 1.1597313295865759,
-          "sourceMovement": {
-            "direction": "same",
-            "delta": 0,
-            "previousRank": 49,
-            "period": "previous-day",
-            "origin": "snapshot-comparison",
-            "comparisonDate": "2026-12-01",
-            "comparisonDepth": 200,
-            "currentObservedAt": "2026-12-02T04:10:33.747Z",
-            "previousObservedAt": "2026-12-01T04:10:29.492Z",
-            "comparisonUsesCache": false,
-            "raw": {
-              "rank_change": "8",
-              "trend": "d0",
-              "isnew": "0",
-              "highest_rank": "27"
-            }
-          },
-          "mv": {
-            "status": "linked",
-            "items": [
-              {
-                "id": "17494603",
-                "hash": null,
-                "url": null
-              }
-            ]
-          },
-          "status": "ok",
-          "ingestion": "public",
-          "fetchedAt": "2026-12-02T04:10:33.747Z",
-          "observedDate": "2026-12-02",
-          "sourceUpdatedAt": null,
-          "sourcePeriod": "2026-12-01",
-          "attemptedAt": "2026-12-02T04:10:33.747Z",
-          "collectionError": null,
-          "cacheOrigin": null,
-          "includedDate": "2026-12-02"
-        },
-        {
-          "id": "apple",
-          "name": "Apple Music",
-          "rank": 37,
-          "sourceId": "542922095",
-          "url": "https://music.apple.com/cn/album/%E5%8D%81%E5%B9%B4/542922079?i=542922095",
-          "eligible": true,
-          "weight": 0.1,
-          "score": 31.32349828139096,
-          "contribution": 3.1323498281390965,
-          "sourceMovement": {
-            "direction": "same",
-            "delta": 0,
-            "previousRank": 37,
-            "period": "previous-day",
-            "origin": "snapshot-comparison",
-            "comparisonDate": "2026-12-01",
-            "comparisonDepth": 100,
-            "currentObservedAt": "2026-12-02T04:10:33.747Z",
-            "previousObservedAt": "2026-12-01T04:10:29.492Z",
-            "comparisonUsesCache": false,
-            "raw": {}
-          },
-          "mv": {
-            "status": "unknown",
-            "items": []
-          },
-          "status": "ok",
-          "ingestion": "public",
-          "fetchedAt": "2026-12-02T04:10:33.747Z",
-          "observedDate": "2026-12-02",
-          "sourceUpdatedAt": "2026-12-02T04:11:11.000Z",
-          "sourcePeriod": null,
-          "attemptedAt": "2026-12-02T04:10:33.747Z",
-          "collectionError": null,
-          "cacheOrigin": null,
-          "includedDate": "2026-12-02"
-        }
-      ],
-      "dailyScores": [
-        {
-          "date": "2026-11-30",
-          "score": 9.372
-        },
-        {
-          "date": "2026-12-01",
-          "score": 10.6631
-        },
-        {
-          "date": "2026-12-02",
-          "score": 10.3655
-        }
-      ],
-      "previousRank": 93,
-      "delta": -7,
-      "weeklyMovement": {
-        "direction": "down",
-        "delta": -7,
-        "previousRank": 93,
         "firstEntryDate": "2026-10-19",
         "period": "previous-week",
         "comparisonDate": "2026-11-23"
