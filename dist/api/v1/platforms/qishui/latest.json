@@ -13,7 +13,7 @@
   "access": "官方榜单接口 · Web 模式 · 无需 Cookie 或签名",
   "providerId": "qishui",
   "declaredCount": 50,
-  "fetchedAt": "2026-12-02T04:27:01.738Z",
+  "fetchedAt": "2026-12-03T04:10:25.712Z",
   "sourceUpdatedAt": "2026-11-26T08:00:00.000Z",
   "sourcePeriod": "weekly",
   "entries": [
@@ -733,10 +733,10 @@
         "previousRank": 26,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-01",
+        "comparisonDate": "2026-12-02",
         "comparisonDepth": 50,
-        "currentObservedAt": "2026-12-02T04:27:01.738Z",
-        "previousObservedAt": "2026-12-01T04:10:29.492Z",
+        "currentObservedAt": "2026-12-03T04:10:25.712Z",
+        "previousObservedAt": "2026-12-02T04:27:01.738Z",
         "comparisonUsesCache": false,
         "raw": {
           "rank_delta": "0",
@@ -947,34 +947,6 @@
       "songId": "51f0d6e620b1ae2f7d0b"
     },
     {
-      "sourceId": "7702756970180708406",
-      "title": "我的歌声里 (T.back)",
-      "artists": [
-        "归期电台"
-      ],
-      "album": "大天蓬 (DJ版)",
-      "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/osRlZbEhqECAtAAysB5FXDJEEfDA8cCLngfBms~tplv-b829550vbb-resize:400:400.png",
-      "url": "https://www.qishui.com/track/7702756970180708406",
-      "rank": 34,
-      "sourceMovement": {
-        "direction": "down",
-        "delta": -4,
-        "previousRank": 30,
-        "period": "previous-edition",
-        "raw": {
-          "rank_delta": "4",
-          "rank_type": "down",
-          "track_id": "7702756970180708406"
-        },
-        "origin": "official"
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "416fce9e44c5d05d8d22"
-    },
-    {
       "sourceId": "6918195036836349953",
       "title": "特别的人",
       "artists": [
@@ -983,14 +955,14 @@
       "album": "危险世界",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/9bb38f2a52444ac3b1bf50a155ff8256~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/6918195036836349953",
-      "rank": 35,
+      "rank": 34,
       "sourceMovement": {
         "direction": "down",
-        "delta": -3,
+        "delta": -2,
         "previousRank": 32,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "3",
+          "rank_delta": "2",
           "rank_type": "down",
           "track_id": "6918195036836349953"
         },
@@ -1011,14 +983,14 @@
       "album": "行至此地2023-2024",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oAftKdYAIfBLzLeVMAWQuciAMAj7GMAqrefQ8A~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7329463254983444482",
-      "rank": 36,
+      "rank": 35,
       "sourceMovement": {
         "direction": "up",
-        "delta": 17,
+        "delta": 18,
         "previousRank": 53,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "17",
+          "rank_delta": "18",
           "rank_type": "up",
           "track_id": "7329463254983444482"
         },
@@ -1039,18 +1011,23 @@
       "album": "瞬",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oUfEjA8yVBBhAgYAhMU9CsoAoLvtENHAWdywEz~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7255195662504740866",
-      "rank": 37,
+      "rank": 36,
       "sourceMovement": {
-        "direction": "down",
-        "delta": -1,
-        "previousRank": 36,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 37,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-02",
+        "comparisonDepth": 50,
+        "currentObservedAt": "2026-12-03T04:10:25.712Z",
+        "previousObservedAt": "2026-12-02T04:27:01.738Z",
+        "comparisonUsesCache": false,
         "raw": {
-          "rank_delta": "1",
-          "rank_type": "down",
+          "rank_delta": "0",
+          "rank_type": "equal",
           "track_id": "7255195662504740866"
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "unknown",
@@ -1067,14 +1044,14 @@
       "album": "我们爱音乐",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oArxD5sIIAIeKhprIfAx0MVLAML9fAeO9A1GeI~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7294606240070895618",
-      "rank": 38,
+      "rank": 37,
       "sourceMovement": {
         "direction": "new",
         "delta": null,
         "previousRank": null,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "0",
+          "rank_delta": "1",
           "rank_type": "new",
           "track_id": "7294606240070895618"
         },
@@ -1095,18 +1072,23 @@
       "album": "第57次取消发送",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/ogXAAilvD19ziAByEX5Ks1KBwi5WobA01Ff6EA~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7491130229642283025",
-      "rank": 39,
+      "rank": 38,
       "sourceMovement": {
-        "direction": "down",
-        "delta": -1,
-        "previousRank": 38,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 39,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-02",
+        "comparisonDepth": 50,
+        "currentObservedAt": "2026-12-03T04:10:25.712Z",
+        "previousObservedAt": "2026-12-02T04:27:01.738Z",
+        "comparisonUsesCache": false,
         "raw": {
-          "rank_delta": "1",
-          "rank_type": "down",
+          "rank_delta": "0",
+          "rank_type": "equal",
           "track_id": "7491130229642283025"
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "unknown",
@@ -1123,14 +1105,14 @@
       "album": "T.I.M.E.",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/o4iBEAhpSrzAsuw0SjAqfyVANAoAAyEWKNEWvk~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7284443920741058562",
-      "rank": 40,
+      "rank": 39,
       "sourceMovement": {
         "direction": "down",
-        "delta": -7,
+        "delta": -6,
         "previousRank": 33,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "7",
+          "rank_delta": "6",
           "rank_type": "down",
           "track_id": "7284443920741058562"
         },
@@ -1151,14 +1133,14 @@
       "album": "指纹",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oQGIgI2WAFOFD0nDzFfMbLDC7AvwQEaIdAKeAe~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7025566199207430145",
-      "rank": 41,
+      "rank": 40,
       "sourceMovement": {
         "direction": "up",
-        "delta": 4,
+        "delta": 5,
         "previousRank": 45,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "4",
+          "rank_delta": "5",
           "rank_type": "up",
           "track_id": "7025566199207430145"
         },
@@ -1179,14 +1161,14 @@
       "album": "华纳我爱经典系列 Beyond",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/a9ef1dc07b634fffac4e7874540750ba~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/6705003948140398594",
-      "rank": 42,
+      "rank": 41,
       "sourceMovement": {
         "direction": "down",
-        "delta": -7,
+        "delta": -6,
         "previousRank": 35,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "7",
+          "rank_delta": "6",
           "rank_type": "down",
           "track_id": "6705003948140398594"
         },
@@ -1207,14 +1189,14 @@
       "album": "异乡的夜",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oAACAq3BUHoEt0FZkVIA9DCNyegfYA8WAGyIgD~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7695376967742769187",
-      "rank": 43,
+      "rank": 42,
       "sourceMovement": {
         "direction": "down",
-        "delta": -20,
+        "delta": -19,
         "previousRank": 23,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "20",
+          "rank_delta": "19",
           "rank_type": "down",
           "track_id": "7695376967742769187"
         },
@@ -1235,14 +1217,14 @@
       "album": "玻璃",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oAAqjUOfzUEKAgDTCeDJteFsA5nEAFxE2TZAEa~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7640738269363587073",
-      "rank": 44,
+      "rank": 43,
       "sourceMovement": {
         "direction": "up",
-        "delta": 2,
+        "delta": 3,
         "previousRank": 46,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "2",
+          "rank_delta": "3",
           "rank_type": "up",
           "track_id": "7640738269363587073"
         },
@@ -1263,14 +1245,14 @@
       "album": "温柔歌",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oEXF0tBpItZCDJA4ff6OAIHJqPA5DDHqYAEgCA~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7674873487907670054",
-      "rank": 45,
+      "rank": 44,
       "sourceMovement": {
         "direction": "down",
-        "delta": -27,
+        "delta": -26,
         "previousRank": 18,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "27",
+          "rank_delta": "26",
           "rank_type": "down",
           "track_id": "7674873487907670054"
         },
@@ -1293,14 +1275,14 @@
       "album": "STEP",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/ogA95ud7DEBDMqsQCeFAQXZ3dBfzmABEEUgIta~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7379962687650629649",
-      "rank": 46,
+      "rank": 45,
       "sourceMovement": {
         "direction": "up",
-        "delta": 7,
+        "delta": 8,
         "previousRank": 53,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "7",
+          "rank_delta": "8",
           "rank_type": "up",
           "track_id": "7379962687650629649"
         },
@@ -1321,14 +1303,14 @@
       "album": "意外",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/ocMAAV1E89gBdAoywhosmfiOiWBsAAH2OhIxAE~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/6726058972337424385",
-      "rank": 47,
+      "rank": 46,
       "sourceMovement": {
         "direction": "up",
-        "delta": 3,
+        "delta": 4,
         "previousRank": 50,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "3",
+          "rank_delta": "4",
           "rank_type": "up",
           "track_id": "6726058972337424385"
         },
@@ -1349,14 +1331,14 @@
       "album": "天亮以前说再见（雪花多舍不得冬天）",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oYhbqCzNgQAI1EEnBaFfBBgYYCYAm4E4ZADety~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7451778868879214609",
-      "rank": 48,
+      "rank": 47,
       "sourceMovement": {
         "direction": "up",
-        "delta": 5,
+        "delta": 6,
         "previousRank": 53,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "5",
+          "rank_delta": "6",
           "rank_type": "up",
           "track_id": "7451778868879214609"
         },
@@ -1377,14 +1359,14 @@
       "album": "Karen More… No.1 新曲+精选全纪录20首",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/ff4da037f6c24e1a94a373ade5f4ead8~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7168856635396327463",
-      "rank": 49,
+      "rank": 48,
       "sourceMovement": {
         "direction": "down",
-        "delta": -8,
+        "delta": -7,
         "previousRank": 41,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "8",
+          "rank_delta": "7",
           "rank_type": "down",
           "track_id": "7168856635396327463"
         },
@@ -1405,14 +1387,14 @@
       "album": "睡前别想太多",
       "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oMAGtfrFAvmxIFr1LXKG2IIGwATAYAaFKRef8f~tplv-b829550vbb-resize:400:400.png",
       "url": "https://www.qishui.com/track/7689447702921349121",
-      "rank": 50,
+      "rank": 49,
       "sourceMovement": {
         "direction": "down",
-        "delta": -8,
+        "delta": -7,
         "previousRank": 42,
         "period": "previous-edition",
         "raw": {
-          "rank_delta": "8",
+          "rank_delta": "7",
           "rank_type": "down",
           "track_id": "7689447702921349121"
         },
@@ -1423,11 +1405,39 @@
         "items": []
       },
       "songId": "319dde25eabac4aa5576"
+    },
+    {
+      "sourceId": "7631943856258566161",
+      "title": "我们俩",
+      "artists": [
+        "郭顶"
+      ],
+      "album": "微微",
+      "artwork": "https://p3-luna.douyinpic.com/img/tos-cn-v-2774c002/oIkfAqJEtbEI6AlpCUAEZ0VF7fDoBstQBDKBgQ~tplv-b829550vbb-resize:400:400.png",
+      "url": "https://www.qishui.com/track/7631943856258566161",
+      "rank": 50,
+      "sourceMovement": {
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 52,
+        "period": "previous-edition",
+        "raw": {
+          "rank_delta": "2",
+          "rank_type": "up",
+          "track_id": "7631943856258566161"
+        },
+        "origin": "official"
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "ba3a5bb70e469cee402e"
     }
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-12-02T04:27:01.738Z",
+  "attemptedAt": "2026-12-03T04:10:25.712Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -1436,6 +1446,6 @@
   "scoringCount": 50,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T04:27:01.738Z"
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T04:10:25.712Z"
 }
