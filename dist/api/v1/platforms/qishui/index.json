@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T09:00:35.114Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T04:10:39.540Z",
   "providerId": "qishui",
   "name": "汽水音乐",
   "dates": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -50,6 +51,18 @@
     "2026-10-23"
   ],
   "editions": [
+    {
+      "date": "2026-12-04",
+      "mode": "live",
+      "ingestion": "public",
+      "sourcePeriod": "weekly",
+      "sourceUpdatedAt": "2026-12-03T08:00:00.000Z",
+      "fetchedAt": "2026-12-04T04:10:39.540Z",
+      "attemptedAt": "2026-12-04T04:10:39.540Z",
+      "collectionError": null,
+      "cacheOrigin": null,
+      "status": "ok"
+    },
     {
       "date": "2026-12-03",
       "mode": "live",
