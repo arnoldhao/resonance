@@ -12,7 +12,7 @@
   "access": "官方榜单 JSON · 单次完整前 200 首（原榜 500 首）",
   "providerId": "kugou",
   "declaredCount": 500,
-  "fetchedAt": "2026-12-05T09:01:18.618Z",
+  "fetchedAt": "2026-12-05T21:16:40.530Z",
   "sourceUpdatedAt": null,
   "sourcePeriod": "2026-12-05 08:30:00",
   "entries": [
@@ -3382,8 +3382,14 @@
         "origin": "official"
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19522645",
+            "hash": "2929AE3F85F23E34A3A64A9F162089CF",
+            "url": null
+          }
+        ]
       },
       "songId": "02ec3183cc845ceae181"
     },
@@ -3839,15 +3845,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261203/20261203115240160409.png",
       "url": "https://www.kugou.com/song/#hash=F3F8348E72BA6CFA125AE05686C0343D",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 108,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-04",
+        "comparisonDate": "2026-12-05",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-05T09:01:18.618Z",
-        "previousObservedAt": "2026-12-04T08:17:45.577Z",
+        "currentObservedAt": "2026-12-05T21:16:40.530Z",
+        "previousObservedAt": "2026-12-05T09:01:18.618Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 108,
@@ -5270,8 +5276,14 @@
         "origin": "official"
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19522666",
+            "hash": "9D131BD786E950791447771D1042D2D8",
+            "url": null
+          }
+        ]
       },
       "songId": "0794087dc268bb673d56"
     },
@@ -6249,8 +6261,14 @@
         "origin": "official"
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19522670",
+            "hash": "C4AE43B2C04633F9B14DD161E09D837B",
+            "url": null
+          }
+        ]
       },
       "songId": "33142cf814cfee4924f9"
     },
@@ -6481,15 +6499,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261204/20261204152511395859.jpg",
       "url": "https://www.kugou.com/song/#hash=FB6E6189149A8A211656C648B062B720",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 183,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-04",
+        "comparisonDate": "2026-12-05",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-05T09:01:18.618Z",
-        "previousObservedAt": "2026-12-04T08:17:45.577Z",
+        "currentObservedAt": "2026-12-05T21:16:40.530Z",
+        "previousObservedAt": "2026-12-05T09:01:18.618Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 183,
@@ -6738,15 +6756,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20260605/20260605172541716964.jpg",
       "url": "https://www.kugou.com/song/#hash=A60B8E5852E414B356C9F71BD7F16BC6",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 190,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-04",
+        "comparisonDate": "2026-12-05",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-05T09:01:18.618Z",
-        "previousObservedAt": "2026-12-04T08:17:45.577Z",
+        "currentObservedAt": "2026-12-05T21:16:40.530Z",
+        "previousObservedAt": "2026-12-05T09:01:18.618Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 190,
@@ -7133,7 +7151,7 @@
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-12-05T09:01:18.618Z",
+  "attemptedAt": "2026-12-05T21:16:40.530Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -7142,6 +7160,6 @@
   "scoringCount": 200,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T09:01:18.618Z"
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T21:16:40.530Z"
 }

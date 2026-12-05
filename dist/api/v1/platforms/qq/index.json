@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T09:01:18.618Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T21:16:40.530Z",
   "providerId": "qq",
   "name": "QQ 音乐",
   "dates": [
+    "2026-12-06",
     "2026-12-05",
     "2026-12-04",
     "2026-12-03",
@@ -82,6 +83,18 @@
     "2026-09-23"
   ],
   "editions": [
+    {
+      "date": "2026-12-06",
+      "mode": "live",
+      "ingestion": "public",
+      "sourcePeriod": "2026-12-05",
+      "sourceUpdatedAt": null,
+      "fetchedAt": "2026-12-05T21:16:40.530Z",
+      "attemptedAt": "2026-12-05T21:16:40.530Z",
+      "collectionError": null,
+      "cacheOrigin": null,
+      "status": "ok"
+    },
     {
       "date": "2026-12-05",
       "mode": "live",
