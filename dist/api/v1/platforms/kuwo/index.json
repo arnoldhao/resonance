@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T08:51:25.862Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T21:16:41.607Z",
   "providerId": "kuwo",
   "name": "酷我音乐",
   "dates": [
+    "2026-12-07",
     "2026-12-06",
     "2026-12-05",
     "2026-12-04",
@@ -53,6 +54,18 @@
     "2026-10-23"
   ],
   "editions": [
+    {
+      "date": "2026-12-07",
+      "mode": "live",
+      "ingestion": "public",
+      "sourcePeriod": "2026-12-06",
+      "sourceUpdatedAt": null,
+      "fetchedAt": "2026-12-06T21:16:41.607Z",
+      "attemptedAt": "2026-12-06T21:16:41.607Z",
+      "collectionError": null,
+      "cacheOrigin": null,
+      "status": "ok"
+    },
     {
       "date": "2026-12-06",
       "mode": "live",
