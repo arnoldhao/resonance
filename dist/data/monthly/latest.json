@@ -3,7 +3,7 @@
   "monthStart": "2026-12-01",
   "monthEnd": "2026-12-31",
   "mode": "live",
-  "generatedAt": "2026-12-07T04:10:44.119Z",
+  "generatedAt": "2026-12-07T04:13:35.566Z",
   "asOfDate": "2026-12-07",
   "status": "provisional",
   "entryHistoryStart": "2026-10-01",
@@ -58,37 +58,37 @@
       {
         "date": "2026-12-01",
         "version": "1.4",
-        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-02",
         "version": "1.4",
-        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-03",
         "version": "1.4",
-        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-04",
         "version": "1.4",
-        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-05",
         "version": "1.4",
-        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-06",
         "version": "1.4",
-        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       },
       {
         "date": "2026-12-07",
         "version": "1.4",
-        "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
+        "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200"
       }
     ],
     "formula": "月得分 = 各有效日按当日保存公式计算的得分之和 ÷ 有效天数；公式升级不排除历史日期，缺失日与无效日不进入分母",
@@ -122,7 +122,7 @@
       "qishui": 0.1
     }
   },
-  "comparisonSignature": "1.4|02b9e567dde9|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200",
+  "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qishui:50,qq:200",
   "coverage": {
     "observedDays": 7,
     "expectedDays": 31,

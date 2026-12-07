@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "mode": "live",
   "date": "2026-12-07",
-  "revision": "c47cc598935816d8bf666fff9e9728ae93dec531bea8b7d9526fb6e9cec1824b",
-  "updatedAt": "2026-12-07T04:10:33.891Z",
+  "revision": "391110f6ad106617f1cbd8ac0933eefcb81eb0b3dc5496ec1e16e434000d4af6",
+  "updatedAt": "2026-12-07T04:13:30.810Z",
   "siteUrl": "https://resonance.dreamapp.cc",
   "feedUrl": "https://resonance.dreamapp.cc/feed.xml",
   "jsonFeedUrl": "https://resonance.dreamapp.cc/feed.json",
@@ -14,9 +14,9 @@
       "kind": "daily",
       "date": "2026-12-07",
       "mode": "live",
-      "revision": "cf23c031f76932b453d8943c0ab8f56ac9afe3ac2101b9a81eedba58d59a6cb7",
+      "revision": "f11a14a510f33c1d1fd204b0045a854316b2daf9cf8fc723216c1965ba1b6273",
       "publishedAt": "2026-12-06T21:16:41.607Z",
-      "updatedAt": "2026-12-07T04:10:33.891Z",
+      "updatedAt": "2026-12-07T04:13:30.810Z",
       "title": "共振 · 2026-12-07 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-07.json",
       "coverage": {
@@ -133,9 +133,9 @@
       "monthEnd": "2026-12-31",
       "mode": "live",
       "status": "provisional",
-      "revision": "2b7802a0e99f38262f743e744481189f628574bd1f3f93f1997e863e404aa161",
+      "revision": "91e60858bbf229939f2c80aa613bdaee86b440eabc1bf1451210d24baefd3a37",
       "publishedAt": "2026-12-01T00:57:55.307Z",
-      "updatedAt": "2026-12-07T04:10:33.891Z",
+      "updatedAt": "2026-12-07T04:13:30.810Z",
       "title": "共振 · 2026-12-01—2026-12-31 本月预览",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json",
       "coverage": {
@@ -307,9 +307,9 @@
       "weekEnd": "2026-12-13",
       "mode": "live",
       "status": "provisional",
-      "revision": "d5a74a6862c7e2801c6cfb44c1b88c30bd1ec80500c6e60a446a9c788c4444f5",
+      "revision": "ceadbc03dead2519acfd47cc7ba40acd4932b3ed0bf84545ef6b6dd0afafe283",
       "publishedAt": "2026-12-06T21:16:41.607Z",
-      "updatedAt": "2026-12-07T04:10:33.891Z",
+      "updatedAt": "2026-12-07T04:13:30.810Z",
       "title": "共振 · 2026-12-07—2026-12-13 本周预览",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-07.json",
       "coverage": {
@@ -450,15 +450,131 @@
       "summary": "本周预览：2026-12-07—2026-12-13。\n有效 1/7 天；6 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n1. 我不难过 — 孙燕姿 · 85.71 分\n2. 天龙八部之宿敌 — 许嵩 · 79.38 分\n3. 愿与愁 — 林俊杰 · 63.82 分\n4. 慌啥子嘛 (赵本山版) — 赵本山 · 56.89 分\n5. 我怀念的 — 孙燕姿 · 56.76 分\n6. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 53.70 分\n7. 恋人 — 李荣浩 · 50.51 分\n8. 成全 — 江辰 · 49.02 分\n9. 一眼万年 — 林俊杰 · 42.15 分\n10. 发如雪 — 周杰伦 · 42.08 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-07.json"
     },
     {
+      "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-06.json#live",
+      "kind": "daily",
+      "date": "2026-12-06",
+      "mode": "live",
+      "revision": "144e0cce4f418b093fe8fbbc58b22c2a65a8d4205b019f0a91f46c682fe24c63",
+      "publishedAt": "2026-12-05T21:16:40.530Z",
+      "updatedAt": "2026-12-07T04:13:30.630Z",
+      "title": "共振 · 2026-12-06 综合热歌榜",
+      "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-06.json",
+      "coverage": {
+        "available": 6,
+        "fresh": 6,
+        "cached": 0,
+        "expected": 6,
+        "groups": 4,
+        "groupTotal": 4,
+        "status": "complete",
+        "comparisonAvailable": true,
+        "comparisonUsesCache": false
+      },
+      "methodologyVersion": "1.4",
+      "topTen": [
+        {
+          "rank": 1,
+          "id": "5d47cfe6c7e99d6278ff",
+          "title": "我不难过",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 85.9235
+        },
+        {
+          "rank": 2,
+          "id": "6995accbf8affee8f247",
+          "title": "天龙八部之宿敌",
+          "artists": [
+            "许嵩"
+          ],
+          "score": 80.3472
+        },
+        {
+          "rank": 3,
+          "id": "6fbcc619ba99ed2ea546",
+          "title": "慌啥子嘛 (赵本山版)",
+          "artists": [
+            "赵本山"
+          ],
+          "score": 61.9679
+        },
+        {
+          "rank": 4,
+          "id": "b4361e58e0661faae1fe",
+          "title": "愿与愁",
+          "artists": [
+            "林俊杰"
+          ],
+          "score": 59.9814
+        },
+        {
+          "rank": 5,
+          "id": "8c0daa3d1077edcbc6c8",
+          "title": "我怀念的",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 56.8209
+        },
+        {
+          "rank": 6,
+          "id": "01ced140824e12244086",
+          "title": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+          "artists": [
+            "BESTie"
+          ],
+          "score": 56.737
+        },
+        {
+          "rank": 7,
+          "id": "1c4e1a4066e20511f7ab",
+          "title": "恋人",
+          "artists": [
+            "李荣浩"
+          ],
+          "score": 50.6432
+        },
+        {
+          "rank": 8,
+          "id": "5dd6817b1effe50d2027",
+          "title": "发如雪",
+          "artists": [
+            "周杰伦"
+          ],
+          "score": 41.2147
+        },
+        {
+          "rank": 9,
+          "id": "61c8815b55293dd4a3cd",
+          "title": "雨爱",
+          "artists": [
+            "杨丞琳"
+          ],
+          "score": 40.1954
+        },
+        {
+          "rank": 10,
+          "id": "487bb610752a82429d35",
+          "title": "甲乙丙丁 (你我怎么两清)",
+          "artists": [
+            "李佳薇"
+          ],
+          "score": 40.1164
+        }
+      ],
+      "summary": "已发布的每日综合热歌榜快照。\n覆盖 6/6 平台、4/4 来源组（complete）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 85.92 分\n2. 天龙八部之宿敌 — 许嵩 · 80.35 分\n3. 慌啥子嘛 (赵本山版) — 赵本山 · 61.97 分\n4. 愿与愁 — 林俊杰 · 59.98 分\n5. 我怀念的 — 孙燕姿 · 56.82 分\n6. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 56.74 分\n7. 恋人 — 李荣浩 · 50.64 分\n8. 发如雪 — 周杰伦 · 41.21 分\n9. 雨爱 — 杨丞琳 · 40.20 分\n10. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 40.12 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-06.json"
+    },
+    {
       "id": "https://resonance.dreamapp.cc/api/v1/weekly/2026-11-30.json#live",
       "kind": "weekly",
       "weekStart": "2026-11-30",
       "weekEnd": "2026-12-06",
       "mode": "live",
       "status": "complete",
-      "revision": "39f08285f9843d0def1a93a8d39442f56e1e40ae348b6df8067a0dd08013870c",
+      "revision": "efb61ced2edc13d2e5fe5fcb4ffd2b0746f63c0da52bdd4c4c4f5e6a1f02e736",
       "publishedAt": "2026-11-29T18:00:42.303Z",
-      "updatedAt": "2026-12-06T16:00:00.000Z",
+      "updatedAt": "2026-12-07T04:13:30.630Z",
       "title": "共振 · 2026-11-30—2026-12-06 完整周榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-11-30.json",
       "coverage": {
@@ -599,129 +715,13 @@
       "summary": "完整周榜：2026-11-30—2026-12-06。\n有效 7/7 天；0 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n1. 我不难过 — 孙燕姿 · 87.98 分\n2. 天龙八部之宿敌 — 许嵩 · 77.63 分\n3. 慌啥子嘛 (赵本山版) — 赵本山 · 62.04 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 61.78 分\n5. 愿与愁 — 林俊杰 · 56.79 分\n6. 我怀念的 — 孙燕姿 · 54.60 分\n7. 恋人 — 李荣浩 · 51.13 分\n8. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 46.08 分\n9. 开始懂了 — 孙燕姿 · 40.06 分\n10. time machine (feat. aren park) — mj apanay / aren park · 39.51 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-11-30.json"
     },
     {
-      "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-06.json#live",
-      "kind": "daily",
-      "date": "2026-12-06",
-      "mode": "live",
-      "revision": "04e20163ce4997683fb187160a43818a7709ad3a08e58d480700b8e02eda7080",
-      "publishedAt": "2026-12-05T21:16:40.530Z",
-      "updatedAt": "2026-12-06T08:51:25.862Z",
-      "title": "共振 · 2026-12-06 综合热歌榜",
-      "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-06.json",
-      "coverage": {
-        "available": 6,
-        "fresh": 6,
-        "cached": 0,
-        "expected": 6,
-        "groups": 4,
-        "groupTotal": 4,
-        "status": "complete",
-        "comparisonAvailable": true,
-        "comparisonUsesCache": false
-      },
-      "methodologyVersion": "1.4",
-      "topTen": [
-        {
-          "rank": 1,
-          "id": "5d47cfe6c7e99d6278ff",
-          "title": "我不难过",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 85.9235
-        },
-        {
-          "rank": 2,
-          "id": "6995accbf8affee8f247",
-          "title": "天龙八部之宿敌",
-          "artists": [
-            "许嵩"
-          ],
-          "score": 80.3472
-        },
-        {
-          "rank": 3,
-          "id": "6fbcc619ba99ed2ea546",
-          "title": "慌啥子嘛 (赵本山版)",
-          "artists": [
-            "赵本山"
-          ],
-          "score": 61.9679
-        },
-        {
-          "rank": 4,
-          "id": "b4361e58e0661faae1fe",
-          "title": "愿与愁",
-          "artists": [
-            "林俊杰"
-          ],
-          "score": 59.9814
-        },
-        {
-          "rank": 5,
-          "id": "8c0daa3d1077edcbc6c8",
-          "title": "我怀念的",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 56.8209
-        },
-        {
-          "rank": 6,
-          "id": "01ced140824e12244086",
-          "title": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
-          "artists": [
-            "BESTie"
-          ],
-          "score": 56.737
-        },
-        {
-          "rank": 7,
-          "id": "1c4e1a4066e20511f7ab",
-          "title": "恋人",
-          "artists": [
-            "李荣浩"
-          ],
-          "score": 50.6432
-        },
-        {
-          "rank": 8,
-          "id": "5dd6817b1effe50d2027",
-          "title": "发如雪",
-          "artists": [
-            "周杰伦"
-          ],
-          "score": 41.2147
-        },
-        {
-          "rank": 9,
-          "id": "61c8815b55293dd4a3cd",
-          "title": "雨爱",
-          "artists": [
-            "杨丞琳"
-          ],
-          "score": 40.1954
-        },
-        {
-          "rank": 10,
-          "id": "487bb610752a82429d35",
-          "title": "甲乙丙丁 (你我怎么两清)",
-          "artists": [
-            "李佳薇"
-          ],
-          "score": 40.1164
-        }
-      ],
-      "summary": "已发布的每日综合热歌榜快照。\n覆盖 6/6 平台、4/4 来源组（complete）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 85.92 分\n2. 天龙八部之宿敌 — 许嵩 · 80.35 分\n3. 慌啥子嘛 (赵本山版) — 赵本山 · 61.97 分\n4. 愿与愁 — 林俊杰 · 59.98 分\n5. 我怀念的 — 孙燕姿 · 56.82 分\n6. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 56.74 分\n7. 恋人 — 李荣浩 · 50.64 分\n8. 发如雪 — 周杰伦 · 41.21 分\n9. 雨爱 — 杨丞琳 · 40.20 分\n10. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 40.12 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-06.json"
-    },
-    {
       "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-05.json#live",
       "kind": "daily",
       "date": "2026-12-05",
       "mode": "live",
-      "revision": "6e10fadc4d11ae7a60e080b46dc3a451cb482b369af55d6c672b812e29643008",
+      "revision": "c63751cd60035a0acde52f2d674a66ae3360f1b9397a454747538d212d6a7094",
       "publishedAt": "2026-12-04T21:29:20.507Z",
-      "updatedAt": "2026-12-05T09:01:18.618Z",
+      "updatedAt": "2026-12-07T04:13:30.414Z",
       "title": "共振 · 2026-12-05 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-05.json",
       "coverage": {
@@ -835,9 +835,9 @@
       "kind": "daily",
       "date": "2026-12-04",
       "mode": "live",
-      "revision": "43c2a8135aa6a8bea0c581f214a975a5507bd8e4fb7c95dfed780777590f0d49",
+      "revision": "4ed4e1b963c8a6ef7e7ce2c7ace936b428e7e592fd8ea166f657ab8a1e56ddea",
       "publishedAt": "2026-12-04T04:10:39.540Z",
-      "updatedAt": "2026-12-04T08:17:45.577Z",
+      "updatedAt": "2026-12-07T04:13:30.233Z",
       "title": "共振 · 2026-12-04 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-04.json",
       "coverage": {
@@ -951,9 +951,9 @@
       "kind": "daily",
       "date": "2026-12-03",
       "mode": "live",
-      "revision": "406faf94f0c19c51f9b9eabf7e86d254e8c80aab50bea0b4b9082a0f86cc30f3",
+      "revision": "cb574c15415d6da3cae455f0ec2762f577020435823ca76abbb9103583b3f4ed",
       "publishedAt": "2026-12-03T04:10:25.712Z",
-      "updatedAt": "2026-12-03T09:00:35.114Z",
+      "updatedAt": "2026-12-07T04:13:30.053Z",
       "title": "共振 · 2026-12-03 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-03.json",
       "coverage": {
@@ -1067,9 +1067,9 @@
       "kind": "daily",
       "date": "2026-12-02",
       "mode": "live",
-      "revision": "3f22a6cfd495b8730162d34168726e72e1d1e8ab3dc66c79144c6573afe58011",
+      "revision": "988b8c83aac1cf22a4afdbe93073963c10b4ee7b452c5afba43778e6686791d1",
       "publishedAt": "2026-12-02T04:10:33.747Z",
-      "updatedAt": "2026-12-02T04:27:01.738Z",
+      "updatedAt": "2026-12-07T04:13:29.875Z",
       "title": "共振 · 2026-12-02 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-02.json",
       "coverage": {
@@ -1184,9 +1184,9 @@
       "kind": "daily",
       "date": "2026-12-01",
       "mode": "live",
-      "revision": "886365fb87dd454f8529ec541b34e6ecf3b5b5fc9ffea81b9f85e3cdaf069806",
+      "revision": "9eb32608147f447fa37913fb2d85b8efd432f1213941fe6616b195a1265f9b0e",
       "publishedAt": "2026-12-01T00:57:55.307Z",
-      "updatedAt": "2026-12-02T04:15:00.756Z",
+      "updatedAt": "2026-12-07T04:13:29.695Z",
       "title": "共振 · 2026-12-01 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-01.json",
       "coverage": {
@@ -1301,9 +1301,9 @@
       "kind": "daily",
       "date": "2026-11-30",
       "mode": "live",
-      "revision": "0f73bc722b151d84612fe55219532c9c67bdb4d67db2d083b1b05502987ed1d3",
+      "revision": "39a6bed4f38124da1104725817c455a50969ba410d49a110b92bbf7114953c9d",
       "publishedAt": "2026-11-29T18:00:42.303Z",
-      "updatedAt": "2026-12-02T04:15:00.596Z",
+      "updatedAt": "2026-12-07T04:13:29.514Z",
       "title": "共振 · 2026-11-30 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-30.json",
       "coverage": {
@@ -1421,9 +1421,9 @@
       "monthEnd": "2026-11-30",
       "mode": "live",
       "status": "complete",
-      "revision": "58ab2024afb20fb24f9a4b1c47bf9aa8f0c2dd7a2a76099ec76105b699e4b1ef",
+      "revision": "148c69aae2cf545d43cbb50592d4614bc5e11608d7b3bf4ea294698a251265b3",
       "publishedAt": "2026-11-01T04:10:16.591Z",
-      "updatedAt": "2026-12-02T04:15:00.596Z",
+      "updatedAt": "2026-12-07T04:13:29.514Z",
       "title": "共振 · 2026-11-01—2026-11-30 完整月榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/monthly/2026-11.json",
       "coverage": {
@@ -1592,9 +1592,9 @@
       "kind": "daily",
       "date": "2026-11-29",
       "mode": "live",
-      "revision": "0e2b8aea06e61feedbd24b97cf3564eb1509864f06888932d21c050d8eb9f443",
+      "revision": "9e26374a4b15e566861181501b2a74f39c383d0be7e371a597e66a28d245a771",
       "publishedAt": "2026-11-28T20:54:38.574Z",
-      "updatedAt": "2026-12-02T04:15:00.468Z",
+      "updatedAt": "2026-12-07T04:13:29.308Z",
       "title": "共振 · 2026-11-29 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-29.json",
       "coverage": {
@@ -1711,9 +1711,9 @@
       "weekEnd": "2026-11-29",
       "mode": "live",
       "status": "complete",
-      "revision": "9120ed041b369db9a468f2b7c9d7b7254dfbec9a3b7cbe628e93f321b0d52434",
+      "revision": "208b2bd7f979c31a4e29f52a91b52cda7fe3ec24a64ecab329a37f121e81fc12",
       "publishedAt": "2026-11-22T18:00:27.931Z",
-      "updatedAt": "2026-12-02T04:15:00.468Z",
+      "updatedAt": "2026-12-07T04:13:29.308Z",
       "title": "共振 · 2026-11-23—2026-11-29 完整周榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-11-23.json",
       "coverage": {
@@ -1860,9 +1860,9 @@
       "kind": "daily",
       "date": "2026-11-28",
       "mode": "live",
-      "revision": "573c92dd833dea36d183b35346c83672a8d32389b8d36e50987183a3ea53202f",
+      "revision": "52ecff0717f0ca83ec8e18b16916f20e54f435d95834b230235dbf225d313584",
       "publishedAt": "2026-11-27T21:57:33.669Z",
-      "updatedAt": "2026-12-02T04:15:00.340Z",
+      "updatedAt": "2026-12-07T04:13:29.127Z",
       "title": "共振 · 2026-11-28 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-28.json",
       "coverage": {
@@ -1977,9 +1977,9 @@
       "kind": "daily",
       "date": "2026-11-27",
       "mode": "live",
-      "revision": "d8464ff37bf14e18599ae7edb9c86d1864922145d96df562b429947e14cd3587",
+      "revision": "71beb7f5066fc4ca7fb15ea8fd87837d423292a3be328d7385c411e5d977da07",
       "publishedAt": "2026-11-26T22:20:31.037Z",
-      "updatedAt": "2026-12-02T04:15:00.213Z",
+      "updatedAt": "2026-12-07T04:13:28.943Z",
       "title": "共振 · 2026-11-27 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-27.json",
       "coverage": {
@@ -2094,9 +2094,9 @@
       "kind": "daily",
       "date": "2026-11-26",
       "mode": "live",
-      "revision": "5b61e3be7814c0333d80f5d3cf16d85551ebb6ccca1b2952a3c6204e9f097d6d",
+      "revision": "f08a0af99459ae17cbe643e64ec2d3c1f81f6ea2007fec1ad2678e83b1d5a3e0",
       "publishedAt": "2026-11-25T22:30:24.158Z",
-      "updatedAt": "2026-12-02T04:15:00.088Z",
+      "updatedAt": "2026-12-07T04:13:28.764Z",
       "title": "共振 · 2026-11-26 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-26.json",
       "coverage": {
@@ -2211,9 +2211,9 @@
       "kind": "daily",
       "date": "2026-11-25",
       "mode": "live",
-      "revision": "03176cb2e7d194ca41fbc3124993b51e638385d19df126c8a126fed0617327fc",
+      "revision": "f12ab7ca5617948ae3be956bdce5a256c9831f5b521645eb73cbdab345381d42",
       "publishedAt": "2026-11-24T23:00:36.977Z",
-      "updatedAt": "2026-12-02T04:14:59.961Z",
+      "updatedAt": "2026-12-07T04:13:28.584Z",
       "title": "共振 · 2026-11-25 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-25.json",
       "coverage": {
@@ -2328,9 +2328,9 @@
       "kind": "daily",
       "date": "2026-11-24",
       "mode": "live",
-      "revision": "bcbb05aed33b5d12c7d2bd2fcb1aa3a9093df906f7914395707b01f90925684a",
+      "revision": "82fdc0e0199064ffa54f46f9fbd443729420966041b007be82e0cd4c40d8f6ee",
       "publishedAt": "2026-11-24T00:49:54.241Z",
-      "updatedAt": "2026-12-02T04:14:59.837Z",
+      "updatedAt": "2026-12-07T04:13:28.378Z",
       "title": "共振 · 2026-11-24 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-24.json",
       "coverage": {
@@ -2445,9 +2445,9 @@
       "kind": "daily",
       "date": "2026-11-23",
       "mode": "live",
-      "revision": "5ccf6fa6f533152a08a4128acc35512414c53f079cc66c4266d690cdf619cad8",
+      "revision": "425e6bb347b051eb0d36fc55f6c89b139f64c18b957d690bebcd1237acd45192",
       "publishedAt": "2026-11-22T18:00:27.931Z",
-      "updatedAt": "2026-12-02T04:14:59.712Z",
+      "updatedAt": "2026-12-07T04:13:28.181Z",
       "title": "共振 · 2026-11-23 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-23.json",
       "coverage": {
@@ -2562,9 +2562,9 @@
       "kind": "daily",
       "date": "2026-11-22",
       "mode": "live",
-      "revision": "330bd084c91b83c70e1b94018eeed4b64f7a158bd700faf223f2d825ba97d272",
+      "revision": "515aa068bd16e386bb287747a26e6246314f6d87edab5c6d33c8a748670e6bd6",
       "publishedAt": "2026-11-21T20:05:32.007Z",
-      "updatedAt": "2026-12-02T04:14:59.550Z",
+      "updatedAt": "2026-12-07T04:13:28.000Z",
       "title": "共振 · 2026-11-22 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-22.json",
       "coverage": {
@@ -2681,9 +2681,9 @@
       "weekEnd": "2026-11-22",
       "mode": "live",
       "status": "complete",
-      "revision": "0e87484139a1d201dffb3ece1d172cfdd198b8b5c2d646a3e173fa6c8f57d9d5",
+      "revision": "01ab1757cd0a6fcec63c46b6e508b9034d4d66515c88ed804a16adfa88adc9ee",
       "publishedAt": "2026-11-15T18:00:34.354Z",
-      "updatedAt": "2026-12-02T04:14:59.550Z",
+      "updatedAt": "2026-12-07T04:13:28.000Z",
       "title": "共振 · 2026-11-16—2026-11-22 完整周榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-11-16.json",
       "coverage": {
@@ -2827,9 +2827,9 @@
       "kind": "daily",
       "date": "2026-11-21",
       "mode": "live",
-      "revision": "9369c4e446b73249ff52e5e7f4a279a89a7b63d8907be5e0273184e7b926c770",
+      "revision": "887127de9c486dc69a3f0512043cec6ac6b59aa25262ac6b4b9f5262fc6e560c",
       "publishedAt": "2026-11-20T21:04:05.295Z",
-      "updatedAt": "2026-12-02T04:14:59.424Z",
+      "updatedAt": "2026-12-07T04:13:27.820Z",
       "title": "共振 · 2026-11-21 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-21.json",
       "coverage": {
@@ -2944,9 +2944,9 @@
       "kind": "daily",
       "date": "2026-11-20",
       "mode": "live",
-      "revision": "7c1bd9cd618119ae8945cd3324bfbc13c444670a8e21ec54d8e3294f536e525d",
+      "revision": "355fe7c3d095bda77a8e313105cccfd6a2adcd5d0d1adeb788ea068b081a3ecb",
       "publishedAt": "2026-11-19T21:30:36.348Z",
-      "updatedAt": "2026-12-02T04:14:59.299Z",
+      "updatedAt": "2026-12-07T04:13:27.641Z",
       "title": "共振 · 2026-11-20 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-20.json",
       "coverage": {
@@ -3061,9 +3061,9 @@
       "kind": "daily",
       "date": "2026-11-19",
       "mode": "live",
-      "revision": "dc82b09902faa836ea8eb0ef0b5f306666a0751dc30b510d8b9568f11219e5f1",
+      "revision": "f4ed21596d4efb34ade5fc949b267b19bbf13c922a44bea2f6652da397ec1c6c",
       "publishedAt": "2026-11-18T21:26:24.358Z",
-      "updatedAt": "2026-12-02T04:14:59.159Z",
+      "updatedAt": "2026-12-07T04:13:27.463Z",
       "title": "共振 · 2026-11-19 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-19.json",
       "coverage": {
@@ -3178,9 +3178,9 @@
       "kind": "daily",
       "date": "2026-11-18",
       "mode": "live",
-      "revision": "5e67096f992b368ce87757a2fe269802ca8a35b9a2bf534898ed8ed05fb48c7d",
+      "revision": "12409786ffc0215a0679b88ac5865650cb80fa7abacaf63b1e08559a11a10f54",
       "publishedAt": "2026-11-17T21:45:29.021Z",
-      "updatedAt": "2026-12-02T04:14:59.035Z",
+      "updatedAt": "2026-12-07T04:13:27.260Z",
       "title": "共振 · 2026-11-18 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-18.json",
       "coverage": {
@@ -3295,9 +3295,9 @@
       "kind": "daily",
       "date": "2026-11-17",
       "mode": "live",
-      "revision": "37fa06362533445638399e3d9ab5c58ffef9d59142f0500dac6d8a53fd258007",
+      "revision": "2342a70685a9e6ee72898750f96f946a9de0272a07d27c437977ce4d32487438",
       "publishedAt": "2026-11-16T22:53:08.424Z",
-      "updatedAt": "2026-12-02T04:14:58.910Z",
+      "updatedAt": "2026-12-07T04:13:27.078Z",
       "title": "共振 · 2026-11-17 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-17.json",
       "coverage": {
@@ -3411,9 +3411,9 @@
       "kind": "daily",
       "date": "2026-11-16",
       "mode": "live",
-      "revision": "e9acb4986ec0c51f1f5ec639d282680a1e0eec4557ccc3118ff7b88ee07cf96f",
+      "revision": "ffbc0362be867ce1173b58be5e41ba709a839dcefd77678bb2664f2b8ad000e2",
       "publishedAt": "2026-11-15T18:00:34.354Z",
-      "updatedAt": "2026-12-02T04:14:58.788Z",
+      "updatedAt": "2026-12-07T04:13:26.898Z",
       "title": "共振 · 2026-11-16 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-16.json",
       "coverage": {
@@ -3527,9 +3527,9 @@
       "kind": "daily",
       "date": "2026-11-15",
       "mode": "live",
-      "revision": "a21c66ba86b1a5b175c728d4aa6f46deb599e3ec0d9bd5bef6b525affcab3c07",
+      "revision": "2722d00a6419967d1fdcb9d81865d5258d9dcb05c514e198c75359aaa1bdd93b",
       "publishedAt": "2026-11-14T18:44:07.191Z",
-      "updatedAt": "2026-12-02T04:14:58.662Z",
+      "updatedAt": "2026-12-07T04:13:26.718Z",
       "title": "共振 · 2026-11-15 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-15.json",
       "coverage": {
@@ -3645,9 +3645,9 @@
       "weekEnd": "2026-11-15",
       "mode": "live",
       "status": "complete",
-      "revision": "a122285ee72e6bf7cafb1d3eac53a834025486fe732028b3d04c175f905be3b1",
+      "revision": "1927135538506218a1f0a9d907ec9a999df3a448a817ee2959a0ec15d29fe85c",
       "publishedAt": "2026-11-08T18:00:18.725Z",
-      "updatedAt": "2026-12-02T04:14:58.662Z",
+      "updatedAt": "2026-12-07T04:13:26.718Z",
       "title": "共振 · 2026-11-09—2026-11-15 完整周榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-11-09.json",
       "coverage": {
@@ -3791,9 +3791,9 @@
       "kind": "daily",
       "date": "2026-11-14",
       "mode": "live",
-      "revision": "128455f74a12a11aaec517626d5acd1b42117767207ad9a821f2eb5ae162f167",
+      "revision": "8adede2c6ecacaef79cf32ee2f48020d2bb61a56ac7da1c8f782990916f5a9d3",
       "publishedAt": "2026-11-13T20:28:53.844Z",
-      "updatedAt": "2026-12-02T04:14:58.512Z",
+      "updatedAt": "2026-12-07T04:13:26.536Z",
       "title": "共振 · 2026-11-14 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-14.json",
       "coverage": {
@@ -3908,9 +3908,9 @@
       "kind": "daily",
       "date": "2026-11-13",
       "mode": "live",
-      "revision": "5b2735a815d869115593975b742987b38d4f4d3e1179420dd15b00d948ed93cf",
+      "revision": "08f932e4b49ebecb3b8d619d360f37e7a1fef21fcbf1fd395a5c9eece78b3c58",
       "publishedAt": "2026-11-12T20:49:07.684Z",
-      "updatedAt": "2026-12-02T04:14:58.383Z",
+      "updatedAt": "2026-12-07T04:13:26.338Z",
       "title": "共振 · 2026-11-13 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-13.json",
       "coverage": {
@@ -4025,9 +4025,9 @@
       "kind": "daily",
       "date": "2026-11-12",
       "mode": "live",
-      "revision": "19116a20b03f72d960d90adca46252fbf32eb0d0d5f27e81fb0a43aaddbdc079",
+      "revision": "bb85ea423af42c7a3a2d392316f90ffb0c9c2ac0ea05ec8c3152e6ef710d44ba",
       "publishedAt": "2026-11-11T20:11:53.016Z",
-      "updatedAt": "2026-12-02T04:14:58.259Z",
+      "updatedAt": "2026-12-07T04:13:26.158Z",
       "title": "共振 · 2026-11-12 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-12.json",
       "coverage": {
@@ -4141,9 +4141,9 @@
       "kind": "daily",
       "date": "2026-11-11",
       "mode": "live",
-      "revision": "b3c7f0b7c7afcd540e4ca573cf878631b25e8b0524901065cf01a1ee03b3fdbe",
+      "revision": "91e76341c8a049754b3958040882873d7c5c03606ad51bc22a96bfdf88728205",
       "publishedAt": "2026-11-10T20:27:52.016Z",
-      "updatedAt": "2026-12-02T04:14:58.135Z",
+      "updatedAt": "2026-12-07T04:13:25.978Z",
       "title": "共振 · 2026-11-11 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-11.json",
       "coverage": {
@@ -4257,9 +4257,9 @@
       "kind": "daily",
       "date": "2026-11-10",
       "mode": "live",
-      "revision": "3e734a746a8069ee0d87b9b8367f93eb74335cfe1f3c613ebfa7afc57aae5bdd",
+      "revision": "8cc14fa43e538bf024c4e369e6c7f6a764ce99d435b8d02cd661a25891476e57",
       "publishedAt": "2026-11-09T22:58:51.697Z",
-      "updatedAt": "2026-12-02T04:14:58.013Z",
+      "updatedAt": "2026-12-07T04:13:25.795Z",
       "title": "共振 · 2026-11-10 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-10.json",
       "coverage": {
@@ -4373,9 +4373,9 @@
       "kind": "daily",
       "date": "2026-11-09",
       "mode": "live",
-      "revision": "8808bdcb1eb7dfbad7ddba6a3776c8029f68295a7b6ef90b49fd62a94ddf0381",
+      "revision": "e2cb29c508fd695d8f8d02a8992e858b65736b44a604fd2123e9d4a187a308ed",
       "publishedAt": "2026-11-08T18:00:18.725Z",
-      "updatedAt": "2026-12-02T04:14:57.883Z",
+      "updatedAt": "2026-12-07T04:13:25.609Z",
       "title": "共振 · 2026-11-09 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-09.json",
       "coverage": {
@@ -4489,9 +4489,9 @@
       "kind": "daily",
       "date": "2026-11-08",
       "mode": "live",
-      "revision": "9f87df93eaeb1a6e3beefa251b2e1ff892e81468a06d9ea7e7cd1c4cf0e74753",
+      "revision": "9750851e2d6901348323d66d785c6c3af1183c9d9cbc2ea133dc0bd23f3e2b1d",
       "publishedAt": "2026-11-08T05:13:10.758Z",
-      "updatedAt": "2026-12-02T04:14:57.761Z",
+      "updatedAt": "2026-12-07T04:13:25.426Z",
       "title": "共振 · 2026-11-08 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-08.json",
       "coverage": {
@@ -4607,9 +4607,9 @@
       "weekEnd": "2026-11-08",
       "mode": "live",
       "status": "complete",
-      "revision": "e629edb1798abe4f90cd56bcb0e111b6a07dd3643b842a8d7ba1d3bb0261029f",
+      "revision": "2033b6ac76e25e9c06d43cac815693023a4bc8ce6dd6ed2bc43fe542073dbe02",
       "publishedAt": "2026-11-01T16:04:15.791Z",
-      "updatedAt": "2026-12-02T04:14:57.761Z",
+      "updatedAt": "2026-12-07T04:13:25.426Z",
       "title": "共振 · 2026-11-02—2026-11-08 完整周榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-11-02.json",
       "coverage": {
@@ -4755,9 +4755,9 @@
       "weekEnd": "2026-11-01",
       "mode": "live",
       "status": "complete",
-      "revision": "7af49f34a4e80967a04fda4f07f61424050569cc244623a0a1549621d4f53914",
+      "revision": "6740a7b3bc0c041290fe0985b536cac30ddaf605772811a16bee13cd1b82415d",
       "publishedAt": "2026-10-25T17:03:37.304Z",
-      "updatedAt": "2026-12-02T04:14:56.918Z",
+      "updatedAt": "2026-12-07T04:13:24.095Z",
       "title": "共振 · 2026-10-26—2026-11-01 完整周榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-10-26.json",
       "coverage": {
@@ -4906,9 +4906,9 @@
       "monthEnd": "2026-10-31",
       "mode": "live",
       "status": "incomplete",
-      "revision": "673e28403a689a5499cce30135e89d97565326935cddc23ba9278f4dd414f474",
+      "revision": "b53bd7ca21517e5b53781958614119ea8a37071f5fccf1df23fe4f21bce43c13",
       "publishedAt": "2026-10-23T03:18:23.844Z",
-      "updatedAt": "2026-12-02T04:14:56.799Z",
+      "updatedAt": "2026-12-07T04:13:23.915Z",
       "title": "共振 · 2026-10-01—2026-10-31 缺日月榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/monthly/2026-10.json",
       "coverage": {
@@ -5078,9 +5078,9 @@
       "weekEnd": "2026-10-25",
       "mode": "live",
       "status": "incomplete",
-      "revision": "efc01124aeeb437e558565f16cce85a78684e3db12072e1b6a23bc90f37c225b",
+      "revision": "5aeb34b04166c84641dfef833bfbd758818c99ea6373b035a388af5113245ed8",
       "publishedAt": "2026-10-23T03:18:23.844Z",
-      "updatedAt": "2026-12-02T04:14:56.079Z",
+      "updatedAt": "2026-12-07T04:13:22.809Z",
       "title": "共振 · 2026-10-19—2026-10-25 缺日周榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-10-19.json",
       "coverage": {
