@@ -12,7 +12,7 @@
   "access": "官方公开歌单接口",
   "providerId": "netease",
   "declaredCount": 200,
-  "fetchedAt": "2026-12-08T02:58:20.491Z",
+  "fetchedAt": "2026-12-08T19:30:28.512Z",
   "sourceUpdatedAt": "2026-12-08T00:39:24.592Z",
   "sourcePeriod": null,
   "entries": [
@@ -201,15 +201,15 @@
       "url": "https://music.163.com/#/song?id=3469027121",
       "rank": 7,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 7,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -605,14 +605,8 @@
         "origin": "official"
       },
       "mv": {
-        "status": "linked",
-        "items": [
-          {
-            "id": "5484821",
-            "hash": null,
-            "url": null
-          }
-        ]
+        "status": "none",
+        "items": []
       },
       "songId": "8c0daa3d1077edcbc6c8"
     },
@@ -1179,7 +1173,7 @@
         "The Weeknd"
       ],
       "album": "Hong Kong (feat. 王菲季候风)",
-      "artwork": "http://p1.music.126.net/12-Tl1d-BT-_AwXMl7-MzQ==/109951174206326909.jpg",
+      "artwork": "http://p2.music.126.net/12-Tl1d-BT-_AwXMl7-MzQ==/109951174206326909.jpg",
       "url": "https://music.163.com/#/song?id=3456047164",
       "rank": 41,
       "sourceMovement": {
@@ -1211,7 +1205,7 @@
         "G.E.M.邓紫棋"
       ],
       "album": "T.I.M.E.",
-      "artwork": "http://p1.music.126.net/aJWtwvdYRXvKUpAE2C6NoA==/109951168919708423.jpg",
+      "artwork": "http://p2.music.126.net/aJWtwvdYRXvKUpAE2C6NoA==/109951168919708423.jpg",
       "url": "https://music.163.com/#/song?id=2083785152",
       "rank": 42,
       "sourceMovement": {
@@ -1357,15 +1351,15 @@
       "url": "https://music.163.com/#/song?id=167655",
       "rank": 47,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 47,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -1569,7 +1563,7 @@
         "林俊杰"
       ],
       "album": "JJ陆",
-      "artwork": "http://p2.music.126.net/3OLkjAPN6bzv4h4weNYQhw==/109951174401813994.jpg",
+      "artwork": "http://p1.music.126.net/3OLkjAPN6bzv4h4weNYQhw==/109951174401813994.jpg",
       "url": "https://music.163.com/#/song?id=108485",
       "rank": 54,
       "sourceMovement": {
@@ -1601,7 +1595,7 @@
         "江辰"
       ],
       "album": "相机",
-      "artwork": "http://p2.music.126.net/nl3_xgb3EkQ8E_PBPeKxSg==/109951172477768747.jpg",
+      "artwork": "http://p1.music.126.net/nl3_xgb3EkQ8E_PBPeKxSg==/109951172477768747.jpg",
       "url": "https://music.163.com/#/song?id=2729390570",
       "rank": 55,
       "sourceMovement": {
@@ -1629,7 +1623,7 @@
         "FIVESTAR"
       ],
       "album": "埋汰",
-      "artwork": "http://p2.music.126.net/VjXYNoGC3lXajZDs0r35XQ==/109951167852652412.jpg",
+      "artwork": "http://p1.music.126.net/VjXYNoGC3lXajZDs0r35XQ==/109951167852652412.jpg",
       "url": "https://music.163.com/#/song?id=1922888354",
       "rank": 56,
       "sourceMovement": {
@@ -1655,7 +1649,7 @@
         "林俊杰"
       ],
       "album": "JJ陆",
-      "artwork": "http://p2.music.126.net/3OLkjAPN6bzv4h4weNYQhw==/109951174401813994.jpg",
+      "artwork": "http://p1.music.126.net/3OLkjAPN6bzv4h4weNYQhw==/109951174401813994.jpg",
       "url": "https://music.163.com/#/song?id=108493",
       "rank": 57,
       "sourceMovement": {
@@ -1687,7 +1681,7 @@
         "万妮达Vinida Weng"
       ],
       "album": "25°C",
-      "artwork": "http://p2.music.126.net/k-KDP3flnuAwHJdsIIV-Vw==/109951174311873351.jpg",
+      "artwork": "http://p1.music.126.net/k-KDP3flnuAwHJdsIIV-Vw==/109951174311873351.jpg",
       "url": "https://music.163.com/#/song?id=3463348970",
       "rank": 58,
       "sourceMovement": {
@@ -1719,7 +1713,7 @@
         "成龙"
       ],
       "album": "我还是成龙",
-      "artwork": "http://p2.music.126.net/zNPtqdQ2XSVApEYZJUgMeQ==/109951163736768613.jpg",
+      "artwork": "http://p1.music.126.net/zNPtqdQ2XSVApEYZJUgMeQ==/109951163736768613.jpg",
       "url": "https://music.163.com/#/song?id=1334270252",
       "rank": 59,
       "sourceMovement": {
@@ -1751,7 +1745,7 @@
         "卢广仲"
       ],
       "album": "刻在我心底的名字",
-      "artwork": "http://p2.music.126.net/hP30WVUoRy-wE3c-prxr0g==/109951165256630492.jpg",
+      "artwork": "http://p1.music.126.net/hP30WVUoRy-wE3c-prxr0g==/109951165256630492.jpg",
       "url": "https://music.163.com/#/song?id=1472921626",
       "rank": 60,
       "sourceMovement": {
@@ -1784,7 +1778,7 @@
         "GALI"
       ],
       "album": "Star Crossing Night (feat. GALI)",
-      "artwork": "http://p2.music.126.net/fsz6GAKO1-khteFArDidjA==/109951171942679749.jpg",
+      "artwork": "http://p1.music.126.net/fsz6GAKO1-khteFArDidjA==/109951171942679749.jpg",
       "url": "https://music.163.com/#/song?id=2740858325",
       "rank": 61,
       "sourceMovement": {
@@ -1816,7 +1810,7 @@
         "颜人中"
       ],
       "album": "夏夜最后的烟火",
-      "artwork": "http://p2.music.126.net/i1p1CCz6PaDF2Gs0RqKJBQ==/109951165349625690.jpg",
+      "artwork": "http://p1.music.126.net/i1p1CCz6PaDF2Gs0RqKJBQ==/109951165349625690.jpg",
       "url": "https://music.163.com/#/song?id=1482867143",
       "rank": 62,
       "sourceMovement": {
@@ -1842,7 +1836,7 @@
         "郭一凡"
       ],
       "album": "重返地球",
-      "artwork": "http://p2.music.126.net/v_Xh_oLlkrW8Ptp1f6EAmQ==/109951173774936819.jpg",
+      "artwork": "http://p1.music.126.net/v_Xh_oLlkrW8Ptp1f6EAmQ==/109951173774936819.jpg",
       "url": "https://music.163.com/#/song?id=1400259397",
       "rank": 63,
       "sourceMovement": {
@@ -1868,7 +1862,7 @@
         "李荣浩"
       ],
       "album": "2022中国好声音 第1期",
-      "artwork": "http://p2.music.126.net/jElhQmMdFiVFtFPvWtVbFw==/109951167749864067.jpg",
+      "artwork": "http://p1.music.126.net/jElhQmMdFiVFtFPvWtVbFw==/109951167749864067.jpg",
       "url": "https://music.163.com/#/song?id=1969822728",
       "rank": 64,
       "sourceMovement": {
@@ -1900,7 +1894,7 @@
         "江辰"
       ],
       "album": "瘾",
-      "artwork": "http://p2.music.126.net/Kc9SWUoUlrcf7tPihgap-A==/109951170169444876.jpg",
+      "artwork": "http://p1.music.126.net/Kc9SWUoUlrcf7tPihgap-A==/109951170169444876.jpg",
       "url": "https://music.163.com/#/song?id=2648204040",
       "rank": 65,
       "sourceMovement": {
@@ -1926,7 +1920,7 @@
         "郑润泽"
       ],
       "album": "小胡同",
-      "artwork": "http://p2.music.126.net/QsebYbDgQtKelH6r1iE2Fg==/109951167129280730.jpg",
+      "artwork": "http://p1.music.126.net/QsebYbDgQtKelH6r1iE2Fg==/109951167129280730.jpg",
       "url": "https://music.163.com/#/song?id=1926623288",
       "rank": 66,
       "sourceMovement": {
@@ -1958,7 +1952,7 @@
         "h3R3"
       ],
       "album": "回响",
-      "artwork": "http://p2.music.126.net/yed2hVZZwFNeSkTynWPaJQ==/109951173491736376.jpg",
+      "artwork": "http://p1.music.126.net/yed2hVZZwFNeSkTynWPaJQ==/109951173491736376.jpg",
       "url": "https://music.163.com/#/song?id=3397415408",
       "rank": 67,
       "sourceMovement": {
@@ -1984,7 +1978,7 @@
         "Gareth.T"
       ],
       "album": "心动一半",
-      "artwork": "http://p2.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg",
+      "artwork": "http://p1.music.126.net/UlJ-JVVBZAgTICKFaQMnXw==/109951174340876814.jpg",
       "url": "https://music.163.com/#/song?id=3465201773",
       "rank": 68,
       "sourceMovement": {
@@ -2016,7 +2010,7 @@
         "贾格JuggShots"
       ],
       "album": "沦陷",
-      "artwork": "http://p2.music.126.net/ctib5R--oR68W2IrOk765w==/109951169635716223.jpg",
+      "artwork": "http://p1.music.126.net/ctib5R--oR68W2IrOk765w==/109951169635716223.jpg",
       "url": "https://music.163.com/#/song?id=2161222939",
       "rank": 69,
       "sourceMovement": {
@@ -2042,7 +2036,7 @@
         "陈奕迅"
       ],
       "album": "What's Going On…?",
-      "artwork": "http://p2.music.126.net/oSMs7RzJFx0TgWCqRC8XjA==/109951171844247587.jpg",
+      "artwork": "http://p1.music.126.net/oSMs7RzJFx0TgWCqRC8XjA==/109951171844247587.jpg",
       "url": "https://music.163.com/#/song?id=65766",
       "rank": 70,
       "sourceMovement": {
@@ -2075,7 +2069,7 @@
         "二宮愛"
       ],
       "album": "Flight Number 001",
-      "artwork": "http://p2.music.126.net/1Dd1l9UDGWzsWudg9Ik8SA==/109951168475794909.jpg",
+      "artwork": "http://p1.music.126.net/1Dd1l9UDGWzsWudg9Ik8SA==/109951168475794909.jpg",
       "url": "https://music.163.com/#/song?id=27562048",
       "rank": 71,
       "sourceMovement": {
@@ -2101,7 +2095,7 @@
         "Gareth.T"
       ],
       "album": "去北极忘记你",
-      "artwork": "http://p2.music.126.net/5bZYAmUKMqiUK9K7kDi5Jg==/109951169718000739.jpg",
+      "artwork": "http://p1.music.126.net/5bZYAmUKMqiUK9K7kDi5Jg==/109951169718000739.jpg",
       "url": "https://music.163.com/#/song?id=2601622789",
       "rank": 72,
       "sourceMovement": {
@@ -2127,7 +2121,7 @@
         "薛之谦"
       ],
       "album": "未完成的歌",
-      "artwork": "http://p2.music.126.net/fqiX7ZmISM4fHm7v4GrV2Q==/109951171269232420.jpg",
+      "artwork": "http://p1.music.126.net/fqiX7ZmISM4fHm7v4GrV2Q==/109951171269232420.jpg",
       "url": "https://music.163.com/#/song?id=169185",
       "rank": 73,
       "sourceMovement": {
@@ -2159,7 +2153,7 @@
         "颜人中"
       ],
       "album": "失眠症候群",
-      "artwork": "http://p2.music.126.net/8DkTnzi7jdjWGYl4qbwLCg==/109951164517295956.jpg",
+      "artwork": "http://p1.music.126.net/8DkTnzi7jdjWGYl4qbwLCg==/109951164517295956.jpg",
       "url": "https://music.163.com/#/song?id=1406649619",
       "rank": 74,
       "sourceMovement": {
@@ -2185,7 +2179,7 @@
         "赵本山"
       ],
       "album": "慌啥子嘛 (赵本山版)",
-      "artwork": "http://p2.music.126.net/UVHiS8ZOW0aGFKjmJXFDeQ==/109951174276161468.jpg",
+      "artwork": "http://p1.music.126.net/UVHiS8ZOW0aGFKjmJXFDeQ==/109951174276161468.jpg",
       "url": "https://music.163.com/#/song?id=3461001565",
       "rank": 75,
       "sourceMovement": {
@@ -2211,7 +2205,7 @@
         "王菲"
       ],
       "album": "潜流",
-      "artwork": "http://p2.music.126.net/kQgYR6s-lDEUFPC09Nux3A==/109951166118021561.jpg",
+      "artwork": "http://p1.music.126.net/kQgYR6s-lDEUFPC09Nux3A==/109951166118021561.jpg",
       "url": "https://music.163.com/#/song?id=191316",
       "rank": 76,
       "sourceMovement": {
@@ -2243,7 +2237,7 @@
         "汪苏泷"
       ],
       "album": "我想念",
-      "artwork": "http://p2.music.126.net/MIWMnBEedpJ8IpOau5D7PA==/109951168829804653.jpg",
+      "artwork": "http://p1.music.126.net/MIWMnBEedpJ8IpOau5D7PA==/109951168829804653.jpg",
       "url": "https://music.163.com/#/song?id=2071935674",
       "rank": 77,
       "sourceMovement": {
@@ -2276,7 +2270,7 @@
         "何曼婷"
       ],
       "album": "素颜",
-      "artwork": "http://p2.music.126.net/t3ogpTd1bIJpwokhkpBtwQ==/109951169829246225.jpg",
+      "artwork": "http://p1.music.126.net/t3ogpTd1bIJpwokhkpBtwQ==/109951169829246225.jpg",
       "url": "https://music.163.com/#/song?id=167827",
       "rank": 78,
       "sourceMovement": {
@@ -2302,7 +2296,7 @@
         "薛之谦"
       ],
       "album": "绅士",
-      "artwork": "http://p2.music.126.net/vu7SHbVlMuszmSuKR2SKAQ==/109951168707343730.jpg",
+      "artwork": "http://p1.music.126.net/vu7SHbVlMuszmSuKR2SKAQ==/109951168707343730.jpg",
       "url": "https://music.163.com/#/song?id=32507038",
       "rank": 79,
       "sourceMovement": {
@@ -2335,7 +2329,7 @@
         "INDEcompany"
       ],
       "album": "How I Shine",
-      "artwork": "http://p2.music.126.net/XQgLpatV-LFMdx55WuV8bA==/109951169706853419.jpg",
+      "artwork": "http://p1.music.126.net/XQgLpatV-LFMdx55WuV8bA==/109951169706853419.jpg",
       "url": "https://music.163.com/#/song?id=2154520553",
       "rank": 80,
       "sourceMovement": {
@@ -2361,7 +2355,7 @@
         "梁静茹"
       ],
       "album": "现在开始我爱你",
-      "artwork": "http://p2.music.126.net/QKCkMMW_fPDcczRNb0qZyg==/109951168163257789.jpg",
+      "artwork": "http://p1.music.126.net/QKCkMMW_fPDcczRNb0qZyg==/109951168163257789.jpg",
       "url": "https://music.163.com/#/song?id=254059",
       "rank": 81,
       "sourceMovement": {
@@ -3292,15 +3286,15 @@
       "url": "https://music.163.com/#/song?id=3469151660",
       "rank": 113,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 113,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -3317,7 +3311,7 @@
         "李润祺"
       ],
       "album": "茫",
-      "artwork": "http://p1.music.126.net/ok5Z4QtDLW9MfadKSGOldQ==/109951165563657438.jpg",
+      "artwork": "http://p2.music.126.net/ok5Z4QtDLW9MfadKSGOldQ==/109951165563657438.jpg",
       "url": "https://music.163.com/#/song?id=1495058484",
       "rank": 114,
       "sourceMovement": {
@@ -3343,7 +3337,7 @@
         "林倛玉"
       ],
       "album": "12蓮花 原著電影原聲帶 (Original Motion Picture Soundtrack)",
-      "artwork": "http://p1.music.126.net/qiHFF-c4a4ULDyUjWjo4MQ==/109951164606137385.jpg",
+      "artwork": "http://p2.music.126.net/qiHFF-c4a4ULDyUjWjo4MQ==/109951164606137385.jpg",
       "url": "https://music.163.com/#/song?id=4872687",
       "rank": 115,
       "sourceMovement": {
@@ -3369,7 +3363,7 @@
         "礼越"
       ],
       "album": "江南雪",
-      "artwork": "http://p1.music.126.net/RFbUrR2x2JEMB0WGYvwVQg==/109951169642392307.jpg",
+      "artwork": "http://p2.music.126.net/RFbUrR2x2JEMB0WGYvwVQg==/109951169642392307.jpg",
       "url": "https://music.163.com/#/song?id=2161991028",
       "rank": 116,
       "sourceMovement": {
@@ -3397,7 +3391,7 @@
         "雾明"
       ],
       "album": "雪化作泪滴 (Old Tape)",
-      "artwork": "http://p1.music.126.net/E1O_Vqj8BFZWf-WxiOHJRw==/109951174189111463.jpg",
+      "artwork": "http://p2.music.126.net/E1O_Vqj8BFZWf-WxiOHJRw==/109951174189111463.jpg",
       "url": "https://music.163.com/#/song?id=3455079379",
       "rank": 117,
       "sourceMovement": {
@@ -3423,7 +3417,7 @@
         "徐佳莹"
       ],
       "album": "LaLa首张创作专辑",
-      "artwork": "http://p1.music.126.net/b1hZLgWA9ihXkivZeqo81g==/109951168296446353.jpg",
+      "artwork": "http://p2.music.126.net/b1hZLgWA9ihXkivZeqo81g==/109951168296446353.jpg",
       "url": "https://music.163.com/#/song?id=306665",
       "rank": 118,
       "sourceMovement": {
@@ -3455,7 +3449,7 @@
         "TINY7"
       ],
       "album": "Chose one me",
-      "artwork": "http://p1.music.126.net/XNqTec6E48ITyNJwf_Mv4w==/109951174324596777.jpg",
+      "artwork": "http://p2.music.126.net/XNqTec6E48ITyNJwf_Mv4w==/109951174324596777.jpg",
       "url": "https://music.163.com/#/song?id=2673175226",
       "rank": 119,
       "sourceMovement": {
@@ -3487,7 +3481,7 @@
         "邓垚"
       ],
       "album": "诀别书",
-      "artwork": "http://p1.music.126.net/wztA5smxFjIfv98u7-IrQQ==/109951168933355255.jpg",
+      "artwork": "http://p2.music.126.net/wztA5smxFjIfv98u7-IrQQ==/109951168933355255.jpg",
       "url": "https://music.163.com/#/song?id=2038191895",
       "rank": 120,
       "sourceMovement": {
@@ -3519,7 +3513,7 @@
         "阿YueYue"
       ],
       "album": "我恨明月不照我",
-      "artwork": "http://p1.music.126.net/tglebg4nCF4ZM8ulNToJyQ==/109951172521269909.jpg",
+      "artwork": "http://p2.music.126.net/tglebg4nCF4ZM8ulNToJyQ==/109951172521269909.jpg",
       "url": "https://music.163.com/#/song?id=3334675802",
       "rank": 121,
       "sourceMovement": {
@@ -3546,7 +3540,7 @@
         "Pank"
       ],
       "album": "沉溺（你让我的心不再结冰）",
-      "artwork": "http://p1.music.126.net/WhsaW6an5oI4XZN0KhQ5fA==/109951168502947956.jpg",
+      "artwork": "http://p2.music.126.net/WhsaW6an5oI4XZN0KhQ5fA==/109951168502947956.jpg",
       "url": "https://music.163.com/#/song?id=2034187125",
       "rank": 122,
       "sourceMovement": {
@@ -3575,7 +3569,7 @@
         "口古口古"
       ],
       "album": "我爱你但是我要回家",
-      "artwork": "http://p1.music.126.net/vh8xkPt0oPqcdIkS1icbcw==/109951174380470840.jpg",
+      "artwork": "http://p2.music.126.net/vh8xkPt0oPqcdIkS1icbcw==/109951174380470840.jpg",
       "url": "https://music.163.com/#/song?id=2647831829",
       "rank": 123,
       "sourceMovement": {
@@ -3601,7 +3595,7 @@
         "曹格"
       ],
       "album": "寂寞寂寞不好",
-      "artwork": "http://p1.music.126.net/kHq7K_Nv0-GkaW4ITg0gMA==/109951163967345354.jpg",
+      "artwork": "http://p2.music.126.net/kHq7K_Nv0-GkaW4ITg0gMA==/109951163967345354.jpg",
       "url": "https://music.163.com/#/song?id=1355860112",
       "rank": 124,
       "sourceMovement": {
@@ -3633,7 +3627,7 @@
         "林俊杰"
       ],
       "album": "第二天堂",
-      "artwork": "http://p1.music.126.net/Gk4t93WwafRZtt9nTS77Iw==/109951171891430447.jpg",
+      "artwork": "http://p2.music.126.net/Gk4t93WwafRZtt9nTS77Iw==/109951171891430447.jpg",
       "url": "https://music.163.com/#/song?id=108914",
       "rank": 125,
       "sourceMovement": {
@@ -3665,7 +3659,7 @@
         "王唯旖"
       ],
       "album": "哈NI，非WO陌属",
-      "artwork": "http://p1.music.126.net/Y2caOTiYFLIK1uAaz1hr4w==/18746673255294451.jpg",
+      "artwork": "http://p2.music.126.net/Y2caOTiYFLIK1uAaz1hr4w==/18746673255294451.jpg",
       "url": "https://music.163.com/#/song?id=453268268",
       "rank": 126,
       "sourceMovement": {
@@ -3691,7 +3685,7 @@
         "周童"
       ],
       "album": "淡想（Memories）",
-      "artwork": "http://p1.music.126.net/vOx0p36GjiJcCe9rYl6dcA==/109951164506863360.jpg",
+      "artwork": "http://p2.music.126.net/vOx0p36GjiJcCe9rYl6dcA==/109951164506863360.jpg",
       "url": "https://music.163.com/#/song?id=1405598377",
       "rank": 127,
       "sourceMovement": {
@@ -3717,19 +3711,19 @@
         "郑润泽"
       ],
       "album": "梦游",
-      "artwork": "http://p1.music.126.net/Ws93IUrJGR_lK-QEsdKTWw==/109951168408373477.jpg",
+      "artwork": "http://p2.music.126.net/Ws93IUrJGR_lK-QEsdKTWw==/109951168408373477.jpg",
       "url": "https://music.163.com/#/song?id=2025186889",
       "rank": 128,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 128,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -3747,7 +3741,7 @@
         "小凌"
       ],
       "album": "不良少年",
-      "artwork": "http://p1.music.126.net/a82aXr_eNkbFX0BkXuKvgg==/109951172050962571.jpg",
+      "artwork": "http://p2.music.126.net/a82aXr_eNkbFX0BkXuKvgg==/109951172050962571.jpg",
       "url": "https://music.163.com/#/song?id=174956",
       "rank": 129,
       "sourceMovement": {
@@ -3775,7 +3769,7 @@
         "비지 (Bizzy)"
       ],
       "album": "Angel",
-      "artwork": "http://p1.music.126.net/93xo1BwBz05-KsuPtooZ-w==/109951169712015231.jpg",
+      "artwork": "http://p2.music.126.net/93xo1BwBz05-KsuPtooZ-w==/109951169712015231.jpg",
       "url": "https://music.163.com/#/song?id=29777545",
       "rank": 130,
       "sourceMovement": {
@@ -3808,7 +3802,7 @@
         "姜洄"
       ],
       "album": "譬如我 (枕头下发霉的梦)",
-      "artwork": "http://p1.music.126.net/Ybu2XCDs-TqRq7Q9CB0gEA==/109951174300586244.jpg",
+      "artwork": "http://p2.music.126.net/Ybu2XCDs-TqRq7Q9CB0gEA==/109951174300586244.jpg",
       "url": "https://music.163.com/#/song?id=3460564497",
       "rank": 131,
       "sourceMovement": {
@@ -3834,7 +3828,7 @@
         "项睿娴"
       ],
       "album": "Dear D (亲爱的告诉你)",
-      "artwork": "http://p1.music.126.net/mymBOsQ9XM3VVgQRwqanAQ==/109951172037264845.jpg",
+      "artwork": "http://p2.music.126.net/mymBOsQ9XM3VVgQRwqanAQ==/109951172037264845.jpg",
       "url": "https://music.163.com/#/song?id=2747925048",
       "rank": 132,
       "sourceMovement": {
@@ -3860,7 +3854,7 @@
         "Reynard Silva"
       ],
       "album": "Reynard Silva",
-      "artwork": "http://p1.music.126.net/JyPsd_g00M-4mqXLLtHncw==/5984641790343690.jpg",
+      "artwork": "http://p2.music.126.net/JyPsd_g00M-4mqXLLtHncw==/5984641790343690.jpg",
       "url": "https://music.163.com/#/song?id=28718313",
       "rank": 133,
       "sourceMovement": {
@@ -3886,7 +3880,7 @@
         "陶喆"
       ],
       "album": "太平盛世",
-      "artwork": "http://p1.music.126.net/ZR6QuByWgej9-aRhZjLqHw==/109951163803188844.jpg",
+      "artwork": "http://p2.music.126.net/ZR6QuByWgej9-aRhZjLqHw==/109951163803188844.jpg",
       "url": "https://music.163.com/#/song?id=150432",
       "rank": 134,
       "sourceMovement": {
@@ -3918,7 +3912,7 @@
         "李荣浩"
       ],
       "album": "有理想",
-      "artwork": "http://p1.music.126.net/e-Uc6W3Kug-HFHJ5nvCUPg==/109951166562828988.jpg",
+      "artwork": "http://p2.music.126.net/e-Uc6W3Kug-HFHJ5nvCUPg==/109951166562828988.jpg",
       "url": "https://music.163.com/#/song?id=31654343",
       "rank": 135,
       "sourceMovement": {
@@ -3950,7 +3944,7 @@
         "XG"
       ],
       "album": "DEPENDS",
-      "artwork": "http://p1.music.126.net/S5CbtJaJK3jVWQt2ZWfKZg==/109951174195394642.jpg",
+      "artwork": "http://p2.music.126.net/S5CbtJaJK3jVWQt2ZWfKZg==/109951174195394642.jpg",
       "url": "https://music.163.com/#/song?id=3455518907",
       "rank": 136,
       "sourceMovement": {
@@ -3982,7 +3976,7 @@
         "槑槑MEIMEI乐队"
       ],
       "album": "我曾诅咒你",
-      "artwork": "http://p1.music.126.net/ajC8MIFiLvQPOu-YUw8-dQ==/109951168459978894.jpg",
+      "artwork": "http://p2.music.126.net/ajC8MIFiLvQPOu-YUw8-dQ==/109951168459978894.jpg",
       "url": "https://music.163.com/#/song?id=2029308796",
       "rank": 137,
       "sourceMovement": {
@@ -4507,7 +4501,7 @@
         "阿冗"
       ],
       "album": "与我无关",
-      "artwork": "http://p2.music.126.net/x-jReyGkM5OTKUEtTqXGoA==/109951164597332931.jpg",
+      "artwork": "http://p1.music.126.net/x-jReyGkM5OTKUEtTqXGoA==/109951164597332931.jpg",
       "url": "https://music.163.com/#/song?id=1413585838",
       "rank": 155,
       "sourceMovement": {
@@ -4534,7 +4528,7 @@
         "高旭"
       ],
       "album": "他只是经过",
-      "artwork": "http://p2.music.126.net/wUog39IHoJb76pL0AVCFNQ==/109951165348116023.jpg",
+      "artwork": "http://p1.music.126.net/wUog39IHoJb76pL0AVCFNQ==/109951165348116023.jpg",
       "url": "https://music.163.com/#/song?id=1443838552",
       "rank": 156,
       "sourceMovement": {
@@ -4560,7 +4554,7 @@
         "陆虎"
       ],
       "album": "花吃泡面男",
-      "artwork": "http://p2.music.126.net/x-r68cAnC3yefRnibe9POg==/109951163077575462.jpg",
+      "artwork": "http://p1.music.126.net/x-r68cAnC3yefRnibe9POg==/109951163077575462.jpg",
       "url": "https://music.163.com/#/song?id=26387325",
       "rank": 157,
       "sourceMovement": {
@@ -4586,7 +4580,7 @@
         "余佳运"
       ],
       "album": "幸福三部曲",
-      "artwork": "http://p2.music.126.net/O6d7GYY3gp2uy8zehvcOjQ==/17699938184267410.jpg",
+      "artwork": "http://p1.music.126.net/O6d7GYY3gp2uy8zehvcOjQ==/17699938184267410.jpg",
       "url": "https://music.163.com/#/song?id=420401511",
       "rank": 158,
       "sourceMovement": {
@@ -4612,7 +4606,7 @@
         "黄丽玲"
       ],
       "album": "A-LIN同名专辑",
-      "artwork": "http://p2.music.126.net/GEL0ZMEsTEqzBRrsWw-cAQ==/109951166488485354.jpg",
+      "artwork": "http://p1.music.126.net/GEL0ZMEsTEqzBRrsWw-cAQ==/109951166488485354.jpg",
       "url": "https://music.163.com/#/song?id=507364094",
       "rank": 159,
       "sourceMovement": {
@@ -4638,19 +4632,19 @@
         "毛不易"
       ],
       "album": "无名的人",
-      "artwork": "http://p2.music.126.net/MlbszYGB_n-vdDbjtSsr7w==/109951170480122368.jpg",
+      "artwork": "http://p1.music.126.net/MlbszYGB_n-vdDbjtSsr7w==/109951170480122368.jpg",
       "url": "https://music.163.com/#/song?id=1903149553",
       "rank": 160,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 160,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -4673,19 +4667,19 @@
         "孙燕姿"
       ],
       "album": "白羽毛之恋 华语典藏情歌 Vol.2",
-      "artwork": "http://p2.music.126.net/KZ0VfIoFYsxpjz9sTQuLVQ==/17687843556430013.jpg",
+      "artwork": "http://p1.music.126.net/KZ0VfIoFYsxpjz9sTQuLVQ==/17687843556430013.jpg",
       "url": "https://music.163.com/#/song?id=454828887",
       "rank": 161,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 161,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -4708,7 +4702,7 @@
         "小恐龙"
       ],
       "album": "Light the night",
-      "artwork": "http://p2.music.126.net/hs4PgYqdz3CNIUe-Dn2FhA==/109951174261551299.jpg",
+      "artwork": "http://p1.music.126.net/hs4PgYqdz3CNIUe-Dn2FhA==/109951174261551299.jpg",
       "url": "https://music.163.com/#/song?id=3459859021",
       "rank": 162,
       "sourceMovement": {
@@ -4734,19 +4728,19 @@
         "金志文"
       ],
       "album": "男人局",
-      "artwork": "http://p2.music.126.net/oVzAwLO_rt1dpg0PVJGeKg==/109951174257598135.jpg",
+      "artwork": "http://p1.music.126.net/oVzAwLO_rt1dpg0PVJGeKg==/109951174257598135.jpg",
       "url": "https://music.163.com/#/song?id=3459498739",
       "rank": 163,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 163,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -4763,7 +4757,7 @@
         "萧亚轩"
       ],
       "album": "我爱我 (心跳100影音庆功版)",
-      "artwork": "http://p2.music.126.net/oCSjB-Px9kRk5Zv1ct-ktQ==/109951171361923475.jpg",
+      "artwork": "http://p1.music.126.net/oCSjB-Px9kRk5Zv1ct-ktQ==/109951171361923475.jpg",
       "url": "https://music.163.com/#/song?id=306877",
       "rank": 164,
       "sourceMovement": {
@@ -4795,7 +4789,7 @@
         "吴琳珂Moske"
       ],
       "album": "吴琳珂",
-      "artwork": "http://p2.music.126.net/nmaLZTVSB92Ggqhl9zhB6g==/109951173919639815.jpg",
+      "artwork": "http://p1.music.126.net/nmaLZTVSB92Ggqhl9zhB6g==/109951173919639815.jpg",
       "url": "https://music.163.com/#/song?id=3347295437",
       "rank": 165,
       "sourceMovement": {
@@ -4821,7 +4815,7 @@
         "葛东琪"
       ],
       "album": "第二街区",
-      "artwork": "http://p2.music.126.net/CDhYcShQKH2VAMENuCxWWQ==/109951164166513349.jpg",
+      "artwork": "http://p1.music.126.net/CDhYcShQKH2VAMENuCxWWQ==/109951164166513349.jpg",
       "url": "https://music.163.com/#/song?id=1397345903",
       "rank": 166,
       "sourceMovement": {
@@ -4847,7 +4841,7 @@
         "丁当"
       ],
       "album": "我爱上的",
-      "artwork": "http://p2.music.126.net/3Ji3wr_G6sodz4XAQk6NkQ==/109951168163335988.jpg",
+      "artwork": "http://p1.music.126.net/3Ji3wr_G6sodz4XAQk6NkQ==/109951168163335988.jpg",
       "url": "https://music.163.com/#/song?id=223801",
       "rank": 167,
       "sourceMovement": {
@@ -4879,7 +4873,7 @@
         "陈奕迅"
       ],
       "album": "认了吧",
-      "artwork": "http://p2.music.126.net/0Bevft_iOIB9iYg7l5b2TQ==/109951174340131099.jpg",
+      "artwork": "http://p1.music.126.net/0Bevft_iOIB9iYg7l5b2TQ==/109951174340131099.jpg",
       "url": "https://music.163.com/#/song?id=65528",
       "rank": 168,
       "sourceMovement": {
@@ -4912,7 +4906,7 @@
         "艾热 AIR"
       ],
       "album": "幸存者的负罪感",
-      "artwork": "http://p2.music.126.net/yWV3b1I7vwMv53NL-QwBqw==/109951170141514361.jpg",
+      "artwork": "http://p1.music.126.net/yWV3b1I7vwMv53NL-QwBqw==/109951170141514361.jpg",
       "url": "https://music.163.com/#/song?id=1876179147",
       "rank": 169,
       "sourceMovement": {
@@ -4938,19 +4932,19 @@
         "林俊杰"
       ],
       "album": "新地球 - 人 (Special Edition)",
-      "artwork": "http://p2.music.126.net/2e__sKuIQsTSVVGr5Hk1FA==/109951170313536564.jpg",
+      "artwork": "http://p1.music.126.net/2e__sKuIQsTSVVGr5Hk1FA==/109951170313536564.jpg",
       "url": "https://music.163.com/#/song?id=29814898",
       "rank": 170,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 170,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -4973,19 +4967,19 @@
         "苏艺馨Chency"
       ],
       "album": "时过境迁",
-      "artwork": "http://p2.music.126.net/K-S4YvG0xldrpZM0TQ7EVA==/109951174097879359.jpg",
+      "artwork": "http://p1.music.126.net/K-S4YvG0xldrpZM0TQ7EVA==/109951174097879359.jpg",
       "url": "https://music.163.com/#/song?id=3447077863",
       "rank": 171,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 171,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5003,7 +4997,7 @@
         "黄礼格"
       ],
       "album": "11",
-      "artwork": "http://p2.music.126.net/DMJkxcW5QbeWg_DZMASfSw==/109951169494228942.jpg",
+      "artwork": "http://p1.music.126.net/DMJkxcW5QbeWg_DZMASfSw==/109951169494228942.jpg",
       "url": "https://music.163.com/#/song?id=1907766514",
       "rank": 172,
       "sourceMovement": {
@@ -5036,19 +5030,19 @@
         "梁咏琪"
       ],
       "album": "紫荆花盛开",
-      "artwork": "http://p2.music.126.net/R7yzr15Ftp4Mf59kTvy_uA==/109951167605022957.jpg",
+      "artwork": "http://p1.music.126.net/R7yzr15Ftp4Mf59kTvy_uA==/109951167605022957.jpg",
       "url": "https://music.163.com/#/song?id=1959528822",
       "rank": 173,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 173,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5071,7 +5065,7 @@
         "梁静茹"
       ],
       "album": "勇气",
-      "artwork": "http://p2.music.126.net/PavIMxZq16K7-0fSF5n-yg==/109951163240604120.jpg",
+      "artwork": "http://p1.music.126.net/PavIMxZq16K7-0fSF5n-yg==/109951163240604120.jpg",
       "url": "https://music.163.com/#/song?id=254485",
       "rank": 174,
       "sourceMovement": {
@@ -5103,7 +5097,7 @@
         "孙燕姿"
       ],
       "album": "半句再见",
-      "artwork": "http://p2.music.126.net/lLe5qRI7G9UV1NTEEvLa-g==/109951166155142333.jpg",
+      "artwork": "http://p1.music.126.net/lLe5qRI7G9UV1NTEEvLa-g==/109951166155142333.jpg",
       "url": "https://music.163.com/#/song?id=548556869",
       "rank": 175,
       "sourceMovement": {
@@ -5135,19 +5129,19 @@
         "张惠妹"
       ],
       "album": "1996-2002妹力最精选",
-      "artwork": "http://p2.music.126.net/MSIKftat8ekqsOQmTLCl9Q==/109951172747548189.jpg",
+      "artwork": "http://p1.music.126.net/MSIKftat8ekqsOQmTLCl9Q==/109951172747548189.jpg",
       "url": "https://music.163.com/#/song?id=327367",
       "rank": 176,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 176,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5171,7 +5165,7 @@
         "朱旭BooBoo"
       ],
       "album": "我本将心向明月",
-      "artwork": "http://p2.music.126.net/iEOD7-UHTtkyurXeFndBrg==/109951172856631446.jpg",
+      "artwork": "http://p1.music.126.net/iEOD7-UHTtkyurXeFndBrg==/109951172856631446.jpg",
       "url": "https://music.163.com/#/song?id=1964850580",
       "rank": 177,
       "sourceMovement": {
@@ -5291,15 +5285,15 @@
       "url": "https://music.163.com/#/song?id=3457799634",
       "rank": 181,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 181,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5384,15 +5378,15 @@
       "url": "https://music.163.com/#/song?id=66285",
       "rank": 184,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 184,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5419,15 +5413,15 @@
       "url": "https://music.163.com/#/song?id=1891431677",
       "rank": 185,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 185,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5454,15 +5448,15 @@
       "url": "https://music.163.com/#/song?id=410519050",
       "rank": 186,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 186,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5522,15 +5516,15 @@
       "url": "https://music.163.com/#/song?id=3394851493",
       "rank": 188,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 188,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5583,15 +5577,15 @@
       "url": "https://music.163.com/#/song?id=3469249965",
       "rank": 190,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 190,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5612,15 +5606,15 @@
       "url": "https://music.163.com/#/song?id=1417849873",
       "rank": 191,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 191,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5758,15 +5752,15 @@
       "url": "https://music.163.com/#/song?id=2623879439",
       "rank": 196,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 196,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5783,7 +5777,7 @@
         "吴炳文"
       ],
       "album": "不懂事",
-      "artwork": "http://p1.music.126.net/6_rlf2uRSrgUfWgRIGr5bg==/109951164871123647.jpg",
+      "artwork": "http://p2.music.126.net/6_rlf2uRSrgUfWgRIGr5bg==/109951164871123647.jpg",
       "url": "https://music.163.com/#/song?id=1437636100",
       "rank": 197,
       "sourceMovement": {
@@ -5809,7 +5803,7 @@
         "张芸京"
       ],
       "album": "仙剑奇侠传三 电视原声带",
-      "artwork": "http://p1.music.126.net/a4KYp477snGHe3ZyjVpe1w==/109951165351505570.jpg",
+      "artwork": "http://p2.music.126.net/a4KYp477snGHe3ZyjVpe1w==/109951165351505570.jpg",
       "url": "https://music.163.com/#/song?id=86369",
       "rank": 198,
       "sourceMovement": {
@@ -5841,7 +5835,7 @@
         "Whitney Houston"
       ],
       "album": "I Look To You",
-      "artwork": "http://p1.music.126.net/0rCqvshmixfyHpQYxd1LsQ==/109951165987301859.jpg",
+      "artwork": "http://p2.music.126.net/0rCqvshmixfyHpQYxd1LsQ==/109951165987301859.jpg",
       "url": "https://music.163.com/#/song?id=19827042",
       "rank": 199,
       "sourceMovement": {
@@ -5867,19 +5861,19 @@
         "徐良"
       ],
       "album": "情话",
-      "artwork": "http://p1.music.126.net/Eiq_XiRNqiXJEwmFzLTtow==/109951172050975516.jpg",
+      "artwork": "http://p2.music.126.net/Eiq_XiRNqiXJEwmFzLTtow==/109951172050975516.jpg",
       "url": "https://music.163.com/#/song?id=27965209",
       "rank": 200,
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 200,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-07",
+        "comparisonDate": "2026-12-08",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-08T02:58:20.491Z",
-        "previousObservedAt": "2026-12-07T09:49:08.316Z",
+        "currentObservedAt": "2026-12-08T19:30:28.512Z",
+        "previousObservedAt": "2026-12-08T02:58:20.491Z",
         "comparisonUsesCache": false,
         "raw": {}
       },
@@ -5892,7 +5886,7 @@
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-12-08T02:58:20.491Z",
+  "attemptedAt": "2026-12-08T19:30:28.512Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -5901,6 +5895,6 @@
   "scoringCount": 200,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T02:58:20.491Z"
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T19:30:28.512Z"
 }
