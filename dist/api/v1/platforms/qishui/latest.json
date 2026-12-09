@@ -12,6 +12,8 @@
   "updatePolicy": "官方响应 period=weekly，共 50 首；本次源发布时间为北京时间周四 16:00，固定时刻尚无长期承诺。每日保存周榜快照。",
   "access": "官方榜单接口 · Web 模式 · 无需 Cookie 或签名",
   "providerId": "qishui",
+  "status": "stale",
+  "ingestion": "cache",
   "declaredCount": 50,
   "fetchedAt": "2026-12-08T19:30:28.512Z",
   "sourceUpdatedAt": "2026-12-03T08:00:00.000Z",
@@ -121,7 +123,7 @@
         "comparisonDepth": 50,
         "currentObservedAt": "2026-12-08T19:30:28.512Z",
         "previousObservedAt": "2026-12-08T02:58:20.491Z",
-        "comparisonUsesCache": false,
+        "comparisonUsesCache": true,
         "raw": {
           "rank_delta": "0",
           "rank_type": "equal",
@@ -182,7 +184,7 @@
         "comparisonDepth": 50,
         "currentObservedAt": "2026-12-08T19:30:28.512Z",
         "previousObservedAt": "2026-12-08T02:58:20.491Z",
-        "comparisonUsesCache": false,
+        "comparisonUsesCache": true,
         "raw": {
           "rank_delta": "0",
           "rank_type": "equal",
@@ -215,7 +217,7 @@
         "comparisonDepth": 50,
         "currentObservedAt": "2026-12-08T19:30:28.512Z",
         "previousObservedAt": "2026-12-08T02:58:20.491Z",
-        "comparisonUsesCache": false,
+        "comparisonUsesCache": true,
         "raw": {
           "rank_delta": "0",
           "rank_type": "equal",
@@ -248,7 +250,7 @@
         "comparisonDepth": 50,
         "currentObservedAt": "2026-12-08T19:30:28.512Z",
         "previousObservedAt": "2026-12-08T02:58:20.491Z",
-        "comparisonUsesCache": false,
+        "comparisonUsesCache": true,
         "raw": {
           "rank_delta": "0",
           "rank_type": "equal",
@@ -281,7 +283,7 @@
         "comparisonDepth": 50,
         "currentObservedAt": "2026-12-08T19:30:28.512Z",
         "previousObservedAt": "2026-12-08T02:58:20.491Z",
-        "comparisonUsesCache": false,
+        "comparisonUsesCache": true,
         "raw": {
           "rank_delta": "0",
           "rank_type": "equal",
@@ -790,7 +792,7 @@
         "comparisonDepth": 50,
         "currentObservedAt": "2026-12-08T19:30:28.512Z",
         "previousObservedAt": "2026-12-08T02:58:20.491Z",
-        "comparisonUsesCache": false,
+        "comparisonUsesCache": true,
         "raw": {
           "rank_delta": "0",
           "rank_type": "equal",
@@ -851,7 +853,7 @@
         "comparisonDepth": 50,
         "currentObservedAt": "2026-12-08T19:30:28.512Z",
         "previousObservedAt": "2026-12-08T02:58:20.491Z",
-        "comparisonUsesCache": false,
+        "comparisonUsesCache": true,
         "raw": {
           "rank_delta": "0",
           "rank_type": "equal",
@@ -1024,7 +1026,7 @@
         "comparisonDepth": 50,
         "currentObservedAt": "2026-12-08T19:30:28.512Z",
         "previousObservedAt": "2026-12-08T02:58:20.491Z",
-        "comparisonUsesCache": false,
+        "comparisonUsesCache": true,
         "raw": {
           "rank_delta": "0",
           "rank_type": "equal",
@@ -1458,17 +1460,20 @@
       "songId": "a6d0352a195f1557130d"
     }
   ],
-  "status": "ok",
-  "ingestion": "public",
-  "attemptedAt": "2026-12-08T19:30:28.512Z",
-  "collectionError": null,
-  "cacheOrigin": null,
-  "message": null,
+  "attemptedAt": "2026-12-09T12:45:22.934Z",
+  "collectionError": "Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"202612092045256AE915A3B411722261D3\",\"now\":1796820325,\"now_ts_ms\":1796820325379})",
+  "cacheOrigin": {
+    "date": "2026-12-09",
+    "generatedAt": "2026-12-08T19:30:28.512Z",
+    "path": "data/runs/2026-12-09/2026-12-08T19-30-28-512Z.json",
+    "ingestion": "public"
+  },
+  "message": "采集失败，沿用 2026-12-08T19:30:28.512Z 的成功观察（仍在有效窗口内）；Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"202612092045256AE915A3B411722261D3\",\"now\":1796820325,\"now_ts_ms\":1796820325379})",
   "weight": 0.1,
   "count": 50,
   "scoringCount": 50,
   "schemaVersion": 1,
   "mode": "live",
   "date": "2026-12-09",
-  "generatedAt": "2026-12-08T19:30:28.512Z"
+  "generatedAt": "2026-12-09T12:45:22.934Z"
 }
