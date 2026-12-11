@@ -12,7 +12,7 @@
   "access": "官方榜单 JSON · 单次完整前 200 首（原榜 500 首）",
   "providerId": "kugou",
   "declaredCount": 500,
-  "fetchedAt": "2026-12-10T04:09:09.898Z",
+  "fetchedAt": "2026-12-11T00:09:32.860Z",
   "sourceUpdatedAt": null,
   "sourcePeriod": "2026-12-10 08:30:00",
   "entries": [
@@ -98,15 +98,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261204/20261204181532623744.jpg",
       "url": "https://www.kugou.com/song/#hash=1F534AA9C430706E9A7D252FE4CE11D9",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 3,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 3,
@@ -557,15 +557,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261204/20261204154241310752.jpg",
       "url": "https://www.kugou.com/song/#hash=4F1105D03085CFC9058B999EEB18C4D4",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 16,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 16,
@@ -1718,8 +1718,14 @@
         "origin": "official"
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19607272",
+            "hash": "55E0A4176CDA2FCFCB1B36A5A3BBDD37",
+            "url": null
+          }
+        ]
       },
       "songId": "dee217d355e0f6d83944"
     },
@@ -3335,15 +3341,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261208/20261208135451959239.jpg",
       "url": "https://www.kugou.com/song/#hash=88DD358B3BBA3D1FD26756272F043923",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 95,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 95,
@@ -3351,8 +3357,14 @@
         }
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19607257",
+            "hash": "699B0BCFBD876777728137796064D681",
+            "url": null
+          }
+        ]
       },
       "songId": "6e16a5f17409c973da2a"
     },
@@ -3870,42 +3882,8 @@
       "songId": "bf228cba22fa10699441"
     },
     {
-      "sourceId": "43622DD310063D2AEE32699AD375B84A",
-      "rank": 110,
-      "title": "Call your name (混音版)",
-      "artists": [
-        "7zA",
-        "Komi酱"
-      ],
-      "album": null,
-      "artwork": "https://imge.kugou.com/stdmusic/400/20261031/20261031194757331769.jpg",
-      "url": "https://www.kugou.com/song/#hash=43622DD310063D2AEE32699AD375B84A",
-      "sourceMovement": {
-        "direction": "down",
-        "delta": -9,
-        "previousRank": 101,
-        "period": "previous-edition",
-        "raw": {
-          "sort": 110,
-          "last_sort": 101
-        },
-        "origin": "official"
-      },
-      "mv": {
-        "status": "linked",
-        "items": [
-          {
-            "id": "18892675",
-            "hash": "75FFA4A5A632D83D944D047E4C636AE9",
-            "url": null
-          }
-        ]
-      },
-      "songId": "c4d5e81a38173b7f14ab"
-    },
-    {
       "sourceId": "4A544525C1F78DBDF25361DB0E255495",
-      "rank": 111,
+      "rank": 110,
       "title": "偏爱",
       "artists": [
         "张芸京"
@@ -3915,14 +3893,19 @@
       "url": "https://www.kugou.com/song/#hash=4A544525C1F78DBDF25361DB0E255495",
       "sourceMovement": {
         "direction": "up",
-        "delta": 13,
-        "previousRank": 124,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 111,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 111,
           "last_sort": 124
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -3943,7 +3926,7 @@
     },
     {
       "sourceId": "326CBB23BAA90062047512376AA406A4",
-      "rank": 112,
+      "rank": 111,
       "title": "Letting Go",
       "artists": [
         "蔡健雅"
@@ -3954,13 +3937,18 @@
       "sourceMovement": {
         "direction": "up",
         "delta": 1,
-        "previousRank": 113,
-        "period": "previous-edition",
+        "previousRank": 112,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 112,
           "last_sort": 113
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -3981,7 +3969,7 @@
     },
     {
       "sourceId": "EC476A2009EF5DCAC13EDCD11870DF55",
-      "rank": 113,
+      "rank": 112,
       "title": "失眠",
       "artists": [
         "Suki刘舒妤"
@@ -3990,15 +3978,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20260415/20260415190622329436.jpg",
       "url": "https://www.kugou.com/song/#hash=EC476A2009EF5DCAC13EDCD11870DF55",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -10,
-        "previousRank": 103,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 113,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 113,
           "last_sort": 103
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4019,7 +4012,7 @@
     },
     {
       "sourceId": "C0CD01C46DA7F1C1BFBBF29C91E17A3E",
-      "rank": 114,
+      "rank": 113,
       "title": "爱有奇迹",
       "artists": [
         "迪克牛仔"
@@ -4028,15 +4021,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20200909/20200909120015171394.jpg",
       "url": "https://www.kugou.com/song/#hash=C0CD01C46DA7F1C1BFBBF29C91E17A3E",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -12,
-        "previousRank": 102,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 114,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 114,
           "last_sort": 102
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4057,7 +4055,7 @@
     },
     {
       "sourceId": "6BFB6B3EB7184145EFA5AA5EF5C3CEB5",
-      "rank": 115,
+      "rank": 114,
       "title": "问漫天的雪",
       "artists": [
         "山月微醺"
@@ -4066,15 +4064,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261105/20261105125459611246.jpg",
       "url": "https://www.kugou.com/song/#hash=6BFB6B3EB7184145EFA5AA5EF5C3CEB5",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -17,
-        "previousRank": 98,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 115,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 115,
           "last_sort": 98
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4090,7 +4093,7 @@
     },
     {
       "sourceId": "B83DBB8E3DD3FCF86BF32690B91547F5",
-      "rank": 116,
+      "rank": 115,
       "title": "江南",
       "artists": [
         "林俊杰"
@@ -4099,15 +4102,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250221/20250221180752107045.jpg",
       "url": "https://www.kugou.com/song/#hash=B83DBB8E3DD3FCF86BF32690B91547F5",
       "sourceMovement": {
-        "direction": "same",
-        "delta": 0,
+        "direction": "up",
+        "delta": 1,
         "previousRank": 116,
-        "period": "previous-edition",
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 116,
           "last_sort": 116
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4128,7 +4136,7 @@
     },
     {
       "sourceId": "24F5E7555646965CD7D1A924452B3300",
-      "rank": 117,
+      "rank": 116,
       "title": "幻听",
       "artists": [
         "许嵩"
@@ -4137,15 +4145,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20241205/20241205192440492368.jpg",
       "url": "https://www.kugou.com/song/#hash=24F5E7555646965CD7D1A924452B3300",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -28,
-        "previousRank": 89,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 117,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 117,
           "last_sort": 89
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4166,7 +4179,7 @@
     },
     {
       "sourceId": "6865447D3102821690EBA7D5EBEF3B49",
-      "rank": 118,
+      "rank": 117,
       "title": "我爱你",
       "artists": [
         "王菲"
@@ -4175,15 +4188,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20200101/20200101094649855242.jpg",
       "url": "https://www.kugou.com/song/#hash=6865447D3102821690EBA7D5EBEF3B49",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -11,
-        "previousRank": 107,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 118,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 118,
           "last_sort": 107
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4204,7 +4222,7 @@
     },
     {
       "sourceId": "C4904D4E3BBA872D41D3BDBF597E2B18",
-      "rank": 119,
+      "rank": 118,
       "title": "后来",
       "artists": [
         "刘若英"
@@ -4214,14 +4232,19 @@
       "url": "https://www.kugou.com/song/#hash=C4904D4E3BBA872D41D3BDBF597E2B18",
       "sourceMovement": {
         "direction": "up",
-        "delta": 4,
-        "previousRank": 123,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 119,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 119,
           "last_sort": 123
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4242,7 +4265,7 @@
     },
     {
       "sourceId": "FDFBEED051178A3228CADB490FC7076D",
-      "rank": 120,
+      "rank": 119,
       "title": "不是我不珍惜 (老生戏腔版)",
       "artists": [
         "余音绕梁"
@@ -4252,14 +4275,19 @@
       "url": "https://www.kugou.com/song/#hash=FDFBEED051178A3228CADB490FC7076D",
       "sourceMovement": {
         "direction": "up",
-        "delta": 47,
-        "previousRank": 167,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 120,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 120,
           "last_sort": 167
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4275,7 +4303,7 @@
     },
     {
       "sourceId": "5AF63B2C9C9805CD67BA2364E90F4B41",
-      "rank": 121,
+      "rank": 120,
       "title": "雪落关山外",
       "artists": [
         "潘宏"
@@ -4285,14 +4313,19 @@
       "url": "https://www.kugou.com/song/#hash=5AF63B2C9C9805CD67BA2364E90F4B41",
       "sourceMovement": {
         "direction": "up",
-        "delta": 108,
-        "previousRank": 229,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 121,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 121,
           "last_sort": 229
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4308,7 +4341,7 @@
     },
     {
       "sourceId": "A4D0C350CF4475BFBB0AB28DC6E25A8D",
-      "rank": 122,
+      "rank": 121,
       "title": "勇气",
       "artists": [
         "梁静茹"
@@ -4317,15 +4350,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20241205/20241205192457266564.jpg",
       "url": "https://www.kugou.com/song/#hash=A4D0C350CF4475BFBB0AB28DC6E25A8D",
       "sourceMovement": {
-        "direction": "same",
-        "delta": 0,
+        "direction": "up",
+        "delta": 1,
         "previousRank": 122,
-        "period": "previous-edition",
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 122,
           "last_sort": 122
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4341,7 +4379,7 @@
     },
     {
       "sourceId": "52ED380B09C692BDF4CE65FD56D918F3",
-      "rank": 123,
+      "rank": 122,
       "title": "等一分钟",
       "artists": [
         "徐誉滕"
@@ -4351,14 +4389,19 @@
       "url": "https://www.kugou.com/song/#hash=52ED380B09C692BDF4CE65FD56D918F3",
       "sourceMovement": {
         "direction": "up",
-        "delta": 19,
-        "previousRank": 142,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 123,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 123,
           "last_sort": 142
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4379,7 +4422,7 @@
     },
     {
       "sourceId": "222D80637B079E4B3274994DBB2FB96E",
-      "rank": 124,
+      "rank": 123,
       "title": "慌啥子嘛 (烟嗓版)",
       "artists": [
         "烟嗓扬哥"
@@ -4388,15 +4431,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261013/20261013121934662263.jpg",
       "url": "https://www.kugou.com/song/#hash=222D80637B079E4B3274994DBB2FB96E",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -38,
-        "previousRank": 86,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 124,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 124,
           "last_sort": 86
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4412,7 +4460,7 @@
     },
     {
       "sourceId": "8068D964C36E9CCE2C17EAFD032823BE",
-      "rank": 125,
+      "rank": 124,
       "title": "静待清光",
       "artists": [
         "许明明"
@@ -4422,14 +4470,19 @@
       "url": "https://www.kugou.com/song/#hash=8068D964C36E9CCE2C17EAFD032823BE",
       "sourceMovement": {
         "direction": "up",
-        "delta": 35,
-        "previousRank": 160,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 125,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 125,
           "last_sort": 160
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4445,7 +4498,7 @@
     },
     {
       "sourceId": "F024CFF34A4B1A8B5B675E4E4671D69E",
-      "rank": 126,
+      "rank": 125,
       "title": "秋雨迟迟",
       "artists": [
         "风信子"
@@ -4455,14 +4508,19 @@
       "url": "https://www.kugou.com/song/#hash=F024CFF34A4B1A8B5B675E4E4671D69E",
       "sourceMovement": {
         "direction": "up",
-        "delta": 42,
-        "previousRank": 168,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 126,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 126,
           "last_sort": 168
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4478,7 +4536,7 @@
     },
     {
       "sourceId": "2EEFFF98A4F19D945BBA7C78FB2079C0",
-      "rank": 127,
+      "rank": 126,
       "title": "下完这场雨",
       "artists": [
         "后弦"
@@ -4488,14 +4546,19 @@
       "url": "https://www.kugou.com/song/#hash=2EEFFF98A4F19D945BBA7C78FB2079C0",
       "sourceMovement": {
         "direction": "up",
-        "delta": 16,
-        "previousRank": 143,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 127,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 127,
           "last_sort": 143
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4516,8 +4579,8 @@
     },
     {
       "sourceId": "7C0A78F9BD188559AECBC955036ACB87",
-      "rank": 128,
-      "title": "情不自控 (千嬅版live)",
+      "rank": 127,
+      "title": "情不自控 (女版)",
       "artists": [
         "杨千千"
       ],
@@ -4525,25 +4588,30 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261127/20261127180354208540.jpg",
       "url": "https://www.kugou.com/song/#hash=7C0A78F9BD188559AECBC955036ACB87",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -22,
-        "previousRank": 106,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 128,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 128,
           "last_sort": 106
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "unknown",
         "items": []
       },
-      "songId": "0984cb9af9f83fb9a749"
+      "songId": "30c25727f4e0ef9e60e9"
     },
     {
       "sourceId": "2A27F301CC6E8F7FE7F33ED92C4E6E7F",
-      "rank": 129,
+      "rank": 128,
       "title": "Missing My Lover 2.0",
       "artists": [
         "L4NE",
@@ -4553,15 +4621,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261117/20261117153457840541.jpg",
       "url": "https://www.kugou.com/song/#hash=2A27F301CC6E8F7FE7F33ED92C4E6E7F",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -21,
-        "previousRank": 108,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 129,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 129,
           "last_sort": 108
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4577,7 +4650,7 @@
     },
     {
       "sourceId": "097E777171F692855EAE98B6965F9477",
-      "rank": 130,
+      "rank": 129,
       "title": "演员",
       "artists": [
         "薛之谦"
@@ -4586,15 +4659,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250207/20250207161328731643.jpg",
       "url": "https://www.kugou.com/song/#hash=097E777171F692855EAE98B6965F9477",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -19,
-        "previousRank": 111,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 130,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 130,
           "last_sort": 111
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4615,7 +4693,7 @@
     },
     {
       "sourceId": "935E842D41FF0804CB7D7F1D42AFEA7D",
-      "rank": 131,
+      "rank": 130,
       "title": "Stay With Me",
       "artists": [
         "CHANYEOL",
@@ -4626,14 +4704,19 @@
       "url": "https://www.kugou.com/song/#hash=935E842D41FF0804CB7D7F1D42AFEA7D",
       "sourceMovement": {
         "direction": "up",
-        "delta": 106,
-        "previousRank": 237,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 131,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 131,
           "last_sort": 237
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4649,7 +4732,7 @@
     },
     {
       "sourceId": "B8CA573A69DB5050C7EE0C1AB79144E5",
-      "rank": 132,
+      "rank": 131,
       "title": "人生路漫漫",
       "artists": [
         "白小白"
@@ -4659,14 +4742,19 @@
       "url": "https://www.kugou.com/song/#hash=B8CA573A69DB5050C7EE0C1AB79144E5",
       "sourceMovement": {
         "direction": "up",
-        "delta": 9,
-        "previousRank": 141,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 132,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 132,
           "last_sort": 141
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4687,7 +4775,7 @@
     },
     {
       "sourceId": "1C86CBC64AE9A6C3539A36CAADDF1A59",
-      "rank": 133,
+      "rank": 132,
       "title": "盛夏的果实",
       "artists": [
         "莫文蔚"
@@ -4696,15 +4784,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250221/20250221180820211739.jpg",
       "url": "https://www.kugou.com/song/#hash=1C86CBC64AE9A6C3539A36CAADDF1A59",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -4,
-        "previousRank": 129,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 133,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 133,
           "last_sort": 129
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4725,7 +4818,7 @@
     },
     {
       "sourceId": "7707120853994F7F56D02A8000C505AF",
-      "rank": 134,
+      "rank": 133,
       "title": "好不容易 (Live)",
       "artists": [
         "毛不易",
@@ -4735,15 +4828,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261204/20261204103751203730.jpg",
       "url": "https://www.kugou.com/song/#hash=7707120853994F7F56D02A8000C505AF",
       "sourceMovement": {
-        "direction": "same",
-        "delta": 0,
+        "direction": "up",
+        "delta": 1,
         "previousRank": 134,
-        "period": "previous-edition",
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 134,
           "last_sort": 134
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4759,7 +4857,7 @@
     },
     {
       "sourceId": "3536800EC50F04EBF68FB22E7AF6B124",
-      "rank": 135,
+      "rank": 134,
       "title": "慢冷 (Live)",
       "artists": [
         "李荣浩"
@@ -4768,15 +4866,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20221207/20221207171706259343.jpg",
       "url": "https://www.kugou.com/song/#hash=3536800EC50F04EBF68FB22E7AF6B124",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -20,
-        "previousRank": 115,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 135,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 135,
           "last_sort": 115
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4797,7 +4900,7 @@
     },
     {
       "sourceId": "B3A52A7A958BF0AED0EBFBA2E9A818B7",
-      "rank": 136,
+      "rank": 135,
       "title": "晴天",
       "artists": [
         "周杰伦"
@@ -4806,15 +4909,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20230920/20230920142503632013.jpg",
       "url": "https://www.kugou.com/song/#hash=B3A52A7A958BF0AED0EBFBA2E9A818B7",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -16,
-        "previousRank": 120,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 136,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 136,
           "last_sort": 120
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4835,7 +4943,7 @@
     },
     {
       "sourceId": "C41E80A18D1448FA47086372999C7F43",
-      "rank": 137,
+      "rank": 136,
       "title": "海阔天空",
       "artists": [
         "BEYOND"
@@ -4844,15 +4952,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20240428/20240428110704635631.jpg",
       "url": "https://www.kugou.com/song/#hash=C41E80A18D1448FA47086372999C7F43",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -11,
-        "previousRank": 126,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 137,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 137,
           "last_sort": 126
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4873,7 +4986,7 @@
     },
     {
       "sourceId": "A60B8E5852E414B356C9F71BD7F16BC6",
-      "rank": 138,
+      "rank": 137,
       "title": "借过一下 (Live)",
       "artists": [
         "陈小春"
@@ -4882,15 +4995,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20260605/20260605172541716964.jpg",
       "url": "https://www.kugou.com/song/#hash=A60B8E5852E414B356C9F71BD7F16BC6",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -24,
-        "previousRank": 114,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 138,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 138,
           "last_sort": 114
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4911,7 +5029,7 @@
     },
     {
       "sourceId": "FCF336E81DA45A8E696032FFC1708175",
-      "rank": 139,
+      "rank": 138,
       "title": "不该 (with aMEI)",
       "artists": [
         "周杰伦",
@@ -4921,15 +5039,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20200620/20200620103601113025.jpg",
       "url": "https://www.kugou.com/song/#hash=FCF336E81DA45A8E696032FFC1708175",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -3,
-        "previousRank": 136,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 139,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 139,
           "last_sort": 136
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4950,7 +5073,7 @@
     },
     {
       "sourceId": "87BB61A0D6CFDA8A1C47E83EBFDD653A",
-      "rank": 140,
+      "rank": 139,
       "title": "TAKE ME",
       "artists": [
         "G-DRAGON"
@@ -4960,14 +5083,19 @@
       "url": "https://www.kugou.com/song/#hash=87BB61A0D6CFDA8A1C47E83EBFDD653A",
       "sourceMovement": {
         "direction": "up",
-        "delta": 17,
-        "previousRank": 157,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 140,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 140,
           "last_sort": 157
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -4988,7 +5116,7 @@
     },
     {
       "sourceId": "AFEA9FFE5D7F0EF0874119A363820D33",
-      "rank": 141,
+      "rank": 140,
       "title": "小半",
       "artists": [
         "陈粒"
@@ -4997,15 +5125,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20200620/20200620103339135851.jpg",
       "url": "https://www.kugou.com/song/#hash=AFEA9FFE5D7F0EF0874119A363820D33",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -6,
-        "previousRank": 135,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 141,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 141,
           "last_sort": 135
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5026,7 +5159,7 @@
     },
     {
       "sourceId": "8E021794DFD02C48D2C6281A55BCBDC6",
-      "rank": 142,
+      "rank": 141,
       "title": "爱错",
       "artists": [
         "王力宏"
@@ -5035,15 +5168,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250125/20250125121607724523.jpg",
       "url": "https://www.kugou.com/song/#hash=8E021794DFD02C48D2C6281A55BCBDC6",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -2,
-        "previousRank": 140,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 142,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 142,
           "last_sort": 140
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5064,7 +5202,7 @@
     },
     {
       "sourceId": "8D82C3340BACF5AA3C763C4910557316",
-      "rank": 143,
+      "rank": 142,
       "title": "九张机",
       "artists": [
         "叶炫清"
@@ -5073,15 +5211,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250217/20250217144440441395.jpg",
       "url": "https://www.kugou.com/song/#hash=8D82C3340BACF5AA3C763C4910557316",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -15,
-        "previousRank": 128,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 143,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 143,
           "last_sort": 128
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5102,7 +5245,7 @@
     },
     {
       "sourceId": "44816EF0288A3B1ED2C4A5C5FE6B93B3",
-      "rank": 144,
+      "rank": 143,
       "title": "一直很安静",
       "artists": [
         "阿桑"
@@ -5112,14 +5255,19 @@
       "url": "https://www.kugou.com/song/#hash=44816EF0288A3B1ED2C4A5C5FE6B93B3",
       "sourceMovement": {
         "direction": "up",
-        "delta": 6,
-        "previousRank": 150,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 144,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 144,
           "last_sort": 150
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5140,7 +5288,7 @@
     },
     {
       "sourceId": "30C94AE2868E63B1058DA7685E0CDF3B",
-      "rank": 145,
+      "rank": 144,
       "title": "素颜",
       "artists": [
         "许嵩",
@@ -5150,15 +5298,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250612/20250612110741114025.jpg",
       "url": "https://www.kugou.com/song/#hash=30C94AE2868E63B1058DA7685E0CDF3B",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -12,
-        "previousRank": 133,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 145,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 145,
           "last_sort": 133
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5179,7 +5332,7 @@
     },
     {
       "sourceId": "15AF4E6CE1049745A9C45F1AAA45A9D4",
-      "rank": 146,
+      "rank": 145,
       "title": "你像爱情的蜂窝煤 (对唱版)",
       "artists": [
         "马耀火",
@@ -5190,14 +5343,19 @@
       "url": "https://www.kugou.com/song/#hash=15AF4E6CE1049745A9C45F1AAA45A9D4",
       "sourceMovement": {
         "direction": "up",
-        "delta": 20,
-        "previousRank": 166,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 146,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 146,
           "last_sort": 166
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5213,7 +5371,7 @@
     },
     {
       "sourceId": "CE256D96F1F025D60468D8F0BC9EE64B",
-      "rank": 147,
+      "rank": 146,
       "title": "山风山风等等我",
       "artists": [
         "万海东"
@@ -5223,14 +5381,19 @@
       "url": "https://www.kugou.com/song/#hash=CE256D96F1F025D60468D8F0BC9EE64B",
       "sourceMovement": {
         "direction": "up",
-        "delta": 4,
-        "previousRank": 151,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 147,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 147,
           "last_sort": 151
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5246,7 +5409,7 @@
     },
     {
       "sourceId": "4BD20B3128CD16D408E9CF82E41386D3",
-      "rank": 148,
+      "rank": 147,
       "title": "我听人说思念像风一样 (宿命版)",
       "artists": [
         "顿珠拉姆"
@@ -5256,14 +5419,19 @@
       "url": "https://www.kugou.com/song/#hash=4BD20B3128CD16D408E9CF82E41386D3",
       "sourceMovement": {
         "direction": "up",
-        "delta": 8,
-        "previousRank": 156,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 148,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 148,
           "last_sort": 156
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5279,7 +5447,7 @@
     },
     {
       "sourceId": "F0B01830164E4974A2AC9E85DD446D45",
-      "rank": 149,
+      "rank": 148,
       "title": "樱花草",
       "artists": [
         "Sweety"
@@ -5289,14 +5457,19 @@
       "url": "https://www.kugou.com/song/#hash=F0B01830164E4974A2AC9E85DD446D45",
       "sourceMovement": {
         "direction": "up",
-        "delta": 6,
-        "previousRank": 155,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 149,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 149,
           "last_sort": 155
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5317,7 +5490,7 @@
     },
     {
       "sourceId": "0D7E8C11C961A17EB8779FEB0CA772E3",
-      "rank": 150,
+      "rank": 149,
       "title": "枫",
       "artists": [
         "周杰伦"
@@ -5326,15 +5499,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250125/20250125121901851911.jpg",
       "url": "https://www.kugou.com/song/#hash=0D7E8C11C961A17EB8779FEB0CA772E3",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -5,
-        "previousRank": 145,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 150,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 150,
           "last_sort": 145
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5355,7 +5533,7 @@
     },
     {
       "sourceId": "64A97CF5A13020E8B2475FD8C0B6BE93",
-      "rank": 151,
+      "rank": 150,
       "title": "不死鸟",
       "artists": [
         "霍尊"
@@ -5364,15 +5542,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20201027/20201027155208234545.jpg",
       "url": "https://www.kugou.com/song/#hash=64A97CF5A13020E8B2475FD8C0B6BE93",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -19,
-        "previousRank": 132,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 151,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 151,
           "last_sort": 132
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5388,7 +5571,7 @@
     },
     {
       "sourceId": "DD4D224BC3DBFD1A0F6E338928620E69",
-      "rank": 152,
+      "rank": 151,
       "title": "我们俩",
       "artists": [
         "郭顶"
@@ -5397,15 +5580,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20241029/20241029161103543086.jpg",
       "url": "https://www.kugou.com/song/#hash=DD4D224BC3DBFD1A0F6E338928620E69",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -8,
-        "previousRank": 144,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 152,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 152,
           "last_sort": 144
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5421,7 +5609,7 @@
     },
     {
       "sourceId": "BBFE9596615ADE83FF6B117831C45E4D",
-      "rank": 153,
+      "rank": 152,
       "title": "光辉岁月",
       "artists": [
         "BEYOND"
@@ -5431,14 +5619,19 @@
       "url": "https://www.kugou.com/song/#hash=BBFE9596615ADE83FF6B117831C45E4D",
       "sourceMovement": {
         "direction": "up",
-        "delta": 10,
-        "previousRank": 163,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 153,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 153,
           "last_sort": 163
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5459,7 +5652,7 @@
     },
     {
       "sourceId": "9ECFE2D7D2E817288EB4A58AE4265ED8",
-      "rank": 154,
+      "rank": 153,
       "title": "隔岸 (女版)",
       "artists": [
         "可楼"
@@ -5468,15 +5661,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261103/20261103163906385526.jpg",
       "url": "https://www.kugou.com/song/#hash=9ECFE2D7D2E817288EB4A58AE4265ED8",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -15,
-        "previousRank": 139,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 154,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 154,
           "last_sort": 139
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5492,7 +5690,7 @@
     },
     {
       "sourceId": "C9A5658204BD4E941F3DB2FB132D4968",
-      "rank": 155,
+      "rank": 154,
       "title": "人间共鸣",
       "artists": [
         "李健"
@@ -5502,14 +5700,19 @@
       "url": "https://www.kugou.com/song/#hash=C9A5658204BD4E941F3DB2FB132D4968",
       "sourceMovement": {
         "direction": "up",
-        "delta": 10,
-        "previousRank": 165,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 155,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 155,
           "last_sort": 165
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5530,7 +5733,7 @@
     },
     {
       "sourceId": "88C09F7371FB399EF0714C3F0B6CE9CB",
-      "rank": 156,
+      "rank": 155,
       "title": "如果有一天我不再等你",
       "artists": [
         "李宗斌"
@@ -5540,14 +5743,19 @@
       "url": "https://www.kugou.com/song/#hash=88C09F7371FB399EF0714C3F0B6CE9CB",
       "sourceMovement": {
         "direction": "up",
-        "delta": 85,
-        "previousRank": 241,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 156,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 156,
           "last_sort": 241
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5563,7 +5771,7 @@
     },
     {
       "sourceId": "98337BAF71354E6DDBC912AEF3FC6957",
-      "rank": 157,
+      "rank": 156,
       "title": "该怎么写我 (顿珠拉姆)",
       "artists": [
         "晴晚"
@@ -5572,15 +5780,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261207/20261207161853546278.jpg",
       "url": "https://www.kugou.com/song/#hash=98337BAF71354E6DDBC912AEF3FC6957",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 157,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 157,
@@ -5588,14 +5796,20 @@
         }
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19607170",
+            "hash": "5310C92D2C105680DA8BC2FD5E113950",
+            "url": null
+          }
+        ]
       },
       "songId": "188232b6e8d6f277fb6d"
     },
     {
       "sourceId": "CBFA7DDE592B23322E21E4BDAA9BE9F9",
-      "rank": 158,
+      "rank": 157,
       "title": "最佳损友",
       "artists": [
         "陈奕迅"
@@ -5604,15 +5818,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261125/20261125043021947579.jpg",
       "url": "https://www.kugou.com/song/#hash=CBFA7DDE592B23322E21E4BDAA9BE9F9",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -21,
-        "previousRank": 137,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 158,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 158,
           "last_sort": 137
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5633,7 +5852,7 @@
     },
     {
       "sourceId": "BF028083406F9A23E1F151A3116F7349",
-      "rank": 159,
+      "rank": 158,
       "title": "茉茉",
       "artists": [
         "Nzwin 黄跃成"
@@ -5642,15 +5861,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261014/20261014162021246790.jpg",
       "url": "https://www.kugou.com/song/#hash=BF028083406F9A23E1F151A3116F7349",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -28,
-        "previousRank": 131,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 159,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 159,
           "last_sort": 131
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5671,7 +5895,7 @@
     },
     {
       "sourceId": "8540EE0F1B04399D47D835ADEE9386E8",
-      "rank": 160,
+      "rank": 159,
       "title": "他一定很爱你 (Live)",
       "artists": [
         "陈楚生",
@@ -5681,15 +5905,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261204/20261204103751203730.jpg",
       "url": "https://www.kugou.com/song/#hash=8540EE0F1B04399D47D835ADEE9386E8",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -30,
-        "previousRank": 130,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 160,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 160,
           "last_sort": 130
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5705,7 +5934,7 @@
     },
     {
       "sourceId": "B78BA4062528E712B68C42DC6A4D9AAE",
-      "rank": 161,
+      "rank": 160,
       "title": "好想再爱你",
       "artists": [
         "潘广益"
@@ -5715,14 +5944,19 @@
       "url": "https://www.kugou.com/song/#hash=B78BA4062528E712B68C42DC6A4D9AAE",
       "sourceMovement": {
         "direction": "up",
-        "delta": 14,
-        "previousRank": 175,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 161,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 161,
           "last_sort": 175
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5743,7 +5977,7 @@
     },
     {
       "sourceId": "D4601C9FFEADB42961CE4E623FAFD279",
-      "rank": 162,
+      "rank": 161,
       "title": "天黑黑",
       "artists": [
         "孙燕姿"
@@ -5752,15 +5986,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20150714/20150714164952992389.jpg",
       "url": "https://www.kugou.com/song/#hash=D4601C9FFEADB42961CE4E623FAFD279",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -3,
-        "previousRank": 159,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 162,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 162,
           "last_sort": 159
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5776,7 +6015,7 @@
     },
     {
       "sourceId": "3A5C1D6CDABB2FDA813F8F8B7E4D08B0",
-      "rank": 163,
+      "rank": 162,
       "title": "年少有为",
       "artists": [
         "李荣浩"
@@ -5785,15 +6024,20 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20210113/20210113161427791277.jpg",
       "url": "https://www.kugou.com/song/#hash=3A5C1D6CDABB2FDA813F8F8B7E4D08B0",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -1,
-        "previousRank": 162,
-        "period": "previous-edition",
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 163,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 163,
           "last_sort": 162
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5814,7 +6058,7 @@
     },
     {
       "sourceId": "EEB13410D20DC8389357A460B3E93D8B",
-      "rank": 164,
+      "rank": 163,
       "title": "天下有情人 (合唱版)",
       "artists": [
         "澜雨临汀"
@@ -5824,14 +6068,19 @@
       "url": "https://www.kugou.com/song/#hash=EEB13410D20DC8389357A460B3E93D8B",
       "sourceMovement": {
         "direction": "up",
-        "delta": 59,
-        "previousRank": 223,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 164,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 164,
           "last_sort": 223
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5847,7 +6096,7 @@
     },
     {
       "sourceId": "AD91A2F11B2883DB46F4783B16C08E5B",
-      "rank": 165,
+      "rank": 164,
       "title": "次次",
       "artists": [
         "小阿七"
@@ -5857,14 +6106,19 @@
       "url": "https://www.kugou.com/song/#hash=AD91A2F11B2883DB46F4783B16C08E5B",
       "sourceMovement": {
         "direction": "up",
-        "delta": 241,
-        "previousRank": 406,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 165,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 165,
           "last_sort": 406
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5880,7 +6134,7 @@
     },
     {
       "sourceId": "FFB654A7E6FD5E2877797D2B8E064518",
-      "rank": 166,
+      "rank": 165,
       "title": "我是真的爱上你",
       "artists": [
         "王杰"
@@ -5890,14 +6144,19 @@
       "url": "https://www.kugou.com/song/#hash=FFB654A7E6FD5E2877797D2B8E064518",
       "sourceMovement": {
         "direction": "up",
-        "delta": 6,
-        "previousRank": 172,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 166,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 166,
           "last_sort": 172
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5918,7 +6177,7 @@
     },
     {
       "sourceId": "314A859902CA32E8888F0431D9F744B9",
-      "rank": 167,
+      "rank": 166,
       "title": "安和桥",
       "artists": [
         "宋冬野"
@@ -5928,14 +6187,19 @@
       "url": "https://www.kugou.com/song/#hash=314A859902CA32E8888F0431D9F744B9",
       "sourceMovement": {
         "direction": "up",
-        "delta": 7,
-        "previousRank": 174,
-        "period": "previous-edition",
+        "delta": 1,
+        "previousRank": 167,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 167,
           "last_sort": 174
-        },
-        "origin": "official"
+        }
       },
       "mv": {
         "status": "linked",
@@ -5955,40 +6219,8 @@
       "songId": "6f702e597c9f42f85994"
     },
     {
-      "sourceId": "1B052B11A62BD72C6653A8A5C16D08B4",
-      "rank": 168,
-      "title": "独看天上月",
-      "artists": [
-        "李赢潇"
-      ],
-      "album": null,
-      "artwork": "https://imge.kugou.com/stdmusic/400/20261207/20261207112413455250.jpg",
-      "url": "https://www.kugou.com/song/#hash=1B052B11A62BD72C6653A8A5C16D08B4",
-      "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-day",
-        "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
-        "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
-        "comparisonUsesCache": false,
-        "raw": {
-          "sort": 168,
-          "last_sort": 0
-        }
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "11abc57ef1c6a422b2f6"
-    },
-    {
       "sourceId": "18E9FC6CF97258B75D090188EDBAE95B",
-      "rank": 169,
+      "rank": 167,
       "title": "天亮以前说再见",
       "artists": [
         "何野"
@@ -5997,15 +6229,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20241224/20241224170023879442.jpg",
       "url": "https://www.kugou.com/song/#hash=18E9FC6CF97258B75D090188EDBAE95B",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 169,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 170,
@@ -6031,7 +6263,7 @@
     },
     {
       "sourceId": "00A24EC80BF2E1222B9AA814E441FA03",
-      "rank": 170,
+      "rank": 168,
       "title": "慢倍速",
       "artists": [
         "半吨姐妹"
@@ -6040,15 +6272,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261125/20261125183748959464.jpg",
       "url": "https://www.kugou.com/song/#hash=00A24EC80BF2E1222B9AA814E441FA03",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 170,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 171,
@@ -6069,7 +6301,7 @@
     },
     {
       "sourceId": "C8B6898AB9052512C547B092BF86E652",
-      "rank": 171,
+      "rank": 169,
       "title": "为你而来",
       "artists": [
         "萧泽x.z"
@@ -6079,14 +6311,14 @@
       "url": "https://www.kugou.com/song/#hash=C8B6898AB9052512C547B092BF86E652",
       "sourceMovement": {
         "direction": "up",
-        "delta": 18,
-        "previousRank": 189,
+        "delta": 2,
+        "previousRank": 171,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 172,
@@ -6107,7 +6339,7 @@
     },
     {
       "sourceId": "007A7A8EAFA3FF9EA51EF6A767AC3497",
-      "rank": 172,
+      "rank": 170,
       "title": "茶花开了",
       "artists": [
         "王睿卓"
@@ -6117,14 +6349,14 @@
       "url": "https://www.kugou.com/song/#hash=007A7A8EAFA3FF9EA51EF6A767AC3497",
       "sourceMovement": {
         "direction": "up",
-        "delta": 12,
-        "previousRank": 184,
+        "delta": 2,
+        "previousRank": 172,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 173,
@@ -6150,7 +6382,7 @@
     },
     {
       "sourceId": "644DC1F9C9DC60FAB9546C385B7CB34A",
-      "rank": 173,
+      "rank": 171,
       "title": "爱有奇迹 (回到他那里你不曾犹豫)",
       "artists": [
         "小镇音乐人"
@@ -6159,15 +6391,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261130/20261130180504148050.jpg",
       "url": "https://www.kugou.com/song/#hash=644DC1F9C9DC60FAB9546C385B7CB34A",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 173,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 174,
@@ -6188,7 +6420,7 @@
     },
     {
       "sourceId": "284173346DD3E03FA86D027025F50CC7",
-      "rank": 174,
+      "rank": 172,
       "title": "Lonely",
       "artists": [
         "Nana"
@@ -6197,15 +6429,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20241118/20241118160611406033.jpg",
       "url": "https://www.kugou.com/song/#hash=284173346DD3E03FA86D027025F50CC7",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -17,
-        "previousRank": 157,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 174,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 175,
@@ -6226,7 +6458,7 @@
     },
     {
       "sourceId": "8909E1809908CD8E3BF6CF85D98B93F0",
-      "rank": 175,
+      "rank": 173,
       "title": "稻香",
       "artists": [
         "周杰伦"
@@ -6236,14 +6468,14 @@
       "url": "https://www.kugou.com/song/#hash=8909E1809908CD8E3BF6CF85D98B93F0",
       "sourceMovement": {
         "direction": "up",
-        "delta": 1,
-        "previousRank": 176,
+        "delta": 2,
+        "previousRank": 175,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 176,
@@ -6269,7 +6501,7 @@
     },
     {
       "sourceId": "A13273016FC831407487BF77D7BBA3FB",
-      "rank": 176,
+      "rank": 174,
       "title": "隔岸",
       "artists": [
         "姚六一"
@@ -6278,15 +6510,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20260930/20260930155102236112.jpg",
       "url": "https://www.kugou.com/song/#hash=A13273016FC831407487BF77D7BBA3FB",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -16,
-        "previousRank": 160,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 176,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 177,
@@ -6307,7 +6539,7 @@
     },
     {
       "sourceId": "8016E9466321ABA3E8E97AB6CE9A9289",
-      "rank": 177,
+      "rank": 175,
       "title": "你这爱情的小麻花 (癞蛤蟆娶青蛙)",
       "artists": [
         "马耀火",
@@ -6317,15 +6549,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261202/20261202181602510367.jpg",
       "url": "https://www.kugou.com/song/#hash=8016E9466321ABA3E8E97AB6CE9A9289",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 177,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 178,
@@ -6346,7 +6578,7 @@
     },
     {
       "sourceId": "73BFA06BB0D52FAC8F8FBCC40F10D854",
-      "rank": 178,
+      "rank": 176,
       "title": "IVORY TOWER (feat. SennaRin)",
       "artists": [
         "澤野弘之",
@@ -6356,15 +6588,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20220817/20220817182104884477.jpg",
       "url": "https://www.kugou.com/song/#hash=73BFA06BB0D52FAC8F8FBCC40F10D854",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -33,
-        "previousRank": 145,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 178,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 179,
@@ -6390,7 +6622,7 @@
     },
     {
       "sourceId": "37A8F50A9EC3B267C3CC6BEC633D9C4A",
-      "rank": 179,
+      "rank": 177,
       "title": "青花瓷",
       "artists": [
         "周杰伦"
@@ -6399,15 +6631,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20220705/20220705143006989099.jpg",
       "url": "https://www.kugou.com/song/#hash=37A8F50A9EC3B267C3CC6BEC633D9C4A",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -9,
-        "previousRank": 170,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 179,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 180,
@@ -6433,7 +6665,7 @@
     },
     {
       "sourceId": "C0E4D361A67DE916D8A5990C0EF34479",
-      "rank": 180,
+      "rank": 178,
       "title": "Whatever Happens",
       "artists": [
         "Michael Jackson"
@@ -6442,15 +6674,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20200927/20200927170857990444.jpg",
       "url": "https://www.kugou.com/song/#hash=C0E4D361A67DE916D8A5990C0EF34479",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -29,
-        "previousRank": 151,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 180,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 181,
@@ -6476,7 +6708,7 @@
     },
     {
       "sourceId": "4476FAA4B6567CCC2292BFBBCA93CB9C",
-      "rank": 181,
+      "rank": 179,
       "title": "灰色轨迹",
       "artists": [
         "BEYOND"
@@ -6486,14 +6718,14 @@
       "url": "https://www.kugou.com/song/#hash=4476FAA4B6567CCC2292BFBBCA93CB9C",
       "sourceMovement": {
         "direction": "up",
-        "delta": 10,
-        "previousRank": 191,
+        "delta": 2,
+        "previousRank": 181,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 182,
@@ -6514,7 +6746,7 @@
     },
     {
       "sourceId": "B4EE7D20EADA2A043636B4E560663F29",
-      "rank": 182,
+      "rank": 180,
       "title": "你不该权衡利弊",
       "artists": [
         "李婷雪"
@@ -6523,15 +6755,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20260902/20260902165220427735.jpg",
       "url": "https://www.kugou.com/song/#hash=B4EE7D20EADA2A043636B4E560663F29",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 182,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 183,
@@ -6552,7 +6784,7 @@
     },
     {
       "sourceId": "AEC30C06392150FB0F3A8FAC4C57E784",
-      "rank": 183,
+      "rank": 181,
       "title": "人间",
       "artists": [
         "王菲"
@@ -6563,13 +6795,13 @@
       "sourceMovement": {
         "direction": "up",
         "delta": 2,
-        "previousRank": 185,
+        "previousRank": 183,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 184,
@@ -6595,7 +6827,7 @@
     },
     {
       "sourceId": "09319B4C16AD6B6CFC96F5B5BE7A6961",
-      "rank": 184,
+      "rank": 182,
       "title": "谁的人生能够没有遗憾",
       "artists": [
         "艺凌"
@@ -6605,14 +6837,14 @@
       "url": "https://www.kugou.com/song/#hash=09319B4C16AD6B6CFC96F5B5BE7A6961",
       "sourceMovement": {
         "direction": "up",
-        "delta": 3,
-        "previousRank": 187,
+        "delta": 2,
+        "previousRank": 184,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 185,
@@ -6633,7 +6865,7 @@
     },
     {
       "sourceId": "AB05B8F658851282DCB2CBAD548AEB9B",
-      "rank": 185,
+      "rank": 183,
       "title": "唯一",
       "artists": [
         "G.E.M.邓紫棋"
@@ -6643,14 +6875,14 @@
       "url": "https://www.kugou.com/song/#hash=AB05B8F658851282DCB2CBAD548AEB9B",
       "sourceMovement": {
         "direction": "up",
-        "delta": 12,
-        "previousRank": 197,
+        "delta": 2,
+        "previousRank": 185,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 186,
@@ -6676,7 +6908,7 @@
     },
     {
       "sourceId": "5D043EC8BF78A185A01CC45A6032DE1F",
-      "rank": 186,
+      "rank": 184,
       "title": "等你下课 (with 杨瑞代)",
       "artists": [
         "周杰伦"
@@ -6685,15 +6917,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20220714/20220714213006413283.jpg",
       "url": "https://www.kugou.com/song/#hash=5D043EC8BF78A185A01CC45A6032DE1F",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -18,
-        "previousRank": 168,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 186,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 187,
@@ -6719,7 +6951,7 @@
     },
     {
       "sourceId": "1A0815BEA8CB990B3F871080B389705B",
-      "rank": 187,
+      "rank": 185,
       "title": "爱的供养",
       "artists": [
         "杨幂"
@@ -6728,15 +6960,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250207/20250207161226545844.jpg",
       "url": "https://www.kugou.com/song/#hash=1A0815BEA8CB990B3F871080B389705B",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 187,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 188,
@@ -6757,7 +6989,7 @@
     },
     {
       "sourceId": "DF3462D3F9EEE94E1A254C1928AB5B92",
-      "rank": 188,
+      "rank": 186,
       "title": "你不懂我多累 (越深情越狼狈)",
       "artists": [
         "今夜微醺"
@@ -6766,15 +6998,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261103/20261103194617622271.jpg",
       "url": "https://www.kugou.com/song/#hash=DF3462D3F9EEE94E1A254C1928AB5B92",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 188,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 189,
@@ -6795,7 +7027,7 @@
     },
     {
       "sourceId": "F56A18324245793FBFFB0934E964350A",
-      "rank": 189,
+      "rank": 187,
       "title": "慢红尘 (微醺版)",
       "artists": [
         "江楠楠"
@@ -6804,15 +7036,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20260921/20260921173932910661.jpg",
       "url": "https://www.kugou.com/song/#hash=F56A18324245793FBFFB0934E964350A",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 189,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 190,
@@ -6833,7 +7065,7 @@
     },
     {
       "sourceId": "E2948B4513F34F7A4C7767EAD15BC4F8",
-      "rank": 190,
+      "rank": 188,
       "title": "茶汤",
       "artists": [
         "郁可唯"
@@ -6842,15 +7074,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20260930/20260930162931567347.jpg",
       "url": "https://www.kugou.com/song/#hash=E2948B4513F34F7A4C7767EAD15BC4F8",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 190,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 191,
@@ -6876,7 +7108,7 @@
     },
     {
       "sourceId": "0433F1A94FA162B20FB8AE576A951D6B",
-      "rank": 191,
+      "rank": 189,
       "title": "富士山下",
       "artists": [
         "陈奕迅"
@@ -6885,15 +7117,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250822/20250822164712115635.jpg",
       "url": "https://www.kugou.com/song/#hash=0433F1A94FA162B20FB8AE576A951D6B",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -10,
-        "previousRank": 181,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 191,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 192,
@@ -6919,7 +7151,7 @@
     },
     {
       "sourceId": "7ED7AB591160BC19D8034AD558ED1418",
-      "rank": 192,
+      "rank": 190,
       "title": "Talking to the Moon",
       "artists": [
         "Bruno Mars"
@@ -6928,15 +7160,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250125/20250125121628365887.jpg",
       "url": "https://www.kugou.com/song/#hash=7ED7AB591160BC19D8034AD558ED1418",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -9,
-        "previousRank": 183,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 192,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 193,
@@ -6962,7 +7194,7 @@
     },
     {
       "sourceId": "A1C8473857CFBCB06BB8F41CCA5DCEBB",
-      "rank": 193,
+      "rank": 191,
       "title": "江湖情难了 (Remix)",
       "artists": [
         "神明灵"
@@ -6971,15 +7203,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261110/20261110140904515065.jpg",
       "url": "https://www.kugou.com/song/#hash=A1C8473857CFBCB06BB8F41CCA5DCEBB",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 193,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 194,
@@ -7000,7 +7232,7 @@
     },
     {
       "sourceId": "D79E556C176AE1A3ADE8B532810C4CE8",
-      "rank": 194,
+      "rank": 192,
       "title": "有些",
       "artists": [
         "颜人中"
@@ -7009,15 +7241,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20251217/20251217184452437401.jpg",
       "url": "https://www.kugou.com/song/#hash=D79E556C176AE1A3ADE8B532810C4CE8",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 194,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 195,
@@ -7043,7 +7275,7 @@
     },
     {
       "sourceId": "055A804B8A3CCC05240D08F8FF1F7DE8",
-      "rank": 195,
+      "rank": 193,
       "title": "红色高跟鞋",
       "artists": [
         "蔡健雅"
@@ -7052,15 +7284,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20200620/20200620064627514694.jpg",
       "url": "https://www.kugou.com/song/#hash=055A804B8A3CCC05240D08F8FF1F7DE8",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -20,
-        "previousRank": 175,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 195,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 196,
@@ -7086,7 +7318,7 @@
     },
     {
       "sourceId": "16C8AB298231370293D16BCF9E5FF9B6",
-      "rank": 196,
+      "rank": 194,
       "title": "夜曲",
       "artists": [
         "周杰伦"
@@ -7095,15 +7327,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250125/20250125121901851911.jpg",
       "url": "https://www.kugou.com/song/#hash=16C8AB298231370293D16BCF9E5FF9B6",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 196,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 197,
@@ -7129,7 +7361,7 @@
     },
     {
       "sourceId": "CDAE8C7E2FAF7F08DC18E78A1D65117B",
-      "rank": 197,
+      "rank": 195,
       "title": "美人鱼",
       "artists": [
         "林俊杰"
@@ -7138,15 +7370,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250221/20250221180752107045.jpg",
       "url": "https://www.kugou.com/song/#hash=CDAE8C7E2FAF7F08DC18E78A1D65117B",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -45,
-        "previousRank": 152,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 197,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 198,
@@ -7172,7 +7404,7 @@
     },
     {
       "sourceId": "D8E857250D8EEA9C5FAFDAF7857640A5",
-      "rank": 198,
+      "rank": 196,
       "title": "爱情讯息",
       "artists": [
         "郭静"
@@ -7181,15 +7413,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20210114/20210114104940829988.jpg",
       "url": "https://www.kugou.com/song/#hash=D8E857250D8EEA9C5FAFDAF7857640A5",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -52,
-        "previousRank": 146,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 198,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 199,
@@ -7215,7 +7447,7 @@
     },
     {
       "sourceId": "BA9D67DAB59FA6DCE243F4B6B70ACA95",
-      "rank": 199,
+      "rank": 197,
       "title": "至少还有你",
       "artists": [
         "林忆莲"
@@ -7224,15 +7456,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250125/20250125121625606416.jpg",
       "url": "https://www.kugou.com/song/#hash=BA9D67DAB59FA6DCE243F4B6B70ACA95",
       "sourceMovement": {
-        "direction": "new",
-        "delta": null,
-        "previousRank": null,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 199,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 200,
@@ -7258,7 +7490,7 @@
     },
     {
       "sourceId": "0C57DE35C3CB2A32A8CF634E4F8309C4",
-      "rank": 200,
+      "rank": 198,
       "title": "带我走",
       "artists": [
         "杨丞琳"
@@ -7267,15 +7499,15 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20250125/20250125121758285156.jpg",
       "url": "https://www.kugou.com/song/#hash=0C57DE35C3CB2A32A8CF634E4F8309C4",
       "sourceMovement": {
-        "direction": "down",
-        "delta": -12,
-        "previousRank": 188,
+        "direction": "up",
+        "delta": 2,
+        "previousRank": 200,
         "period": "previous-day",
         "origin": "snapshot-comparison",
-        "comparisonDate": "2026-12-09",
+        "comparisonDate": "2026-12-10",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-10T04:09:09.898Z",
-        "previousObservedAt": "2026-12-09T12:45:22.934Z",
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
         "comparisonUsesCache": false,
         "raw": {
           "sort": 201,
@@ -7298,11 +7530,97 @@
         ]
       },
       "songId": "df980b820dedd19773b3"
+    },
+    {
+      "sourceId": "2EED7CAFB314100896FAA64E62D58192",
+      "rank": 199,
+      "title": "任天堂",
+      "artists": [
+        "G.E.M.邓紫棋"
+      ],
+      "album": null,
+      "artwork": "https://imge.kugou.com/stdmusic/400/20261118/20261118134043421703.jpg",
+      "url": "https://www.kugou.com/song/#hash=2EED7CAFB314100896FAA64E62D58192",
+      "sourceMovement": {
+        "direction": "new",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
+        "raw": {
+          "sort": 202,
+          "last_sort": 389
+        }
+      },
+      "mv": {
+        "status": "linked",
+        "items": [
+          {
+            "id": "19546000",
+            "hash": "1A52120D1433B891FC0252C9CA5CBB01",
+            "url": null
+          },
+          {
+            "id": null,
+            "hash": "8E4814052110C480E612DE121C4AB4A9",
+            "url": null
+          }
+        ]
+      },
+      "songId": "121cb1ac2086675f2650"
+    },
+    {
+      "sourceId": "472FF9D57BCE90288EC88CBE100BCB2A",
+      "rank": 200,
+      "title": "童话",
+      "artists": [
+        "光良"
+      ],
+      "album": null,
+      "artwork": "https://imge.kugou.com/stdmusic/400/20241118/20241118143502112425.jpg",
+      "url": "https://www.kugou.com/song/#hash=472FF9D57BCE90288EC88CBE100BCB2A",
+      "sourceMovement": {
+        "direction": "new",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-10",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-11T00:09:32.860Z",
+        "previousObservedAt": "2026-12-10T04:09:09.898Z",
+        "comparisonUsesCache": false,
+        "raw": {
+          "sort": 203,
+          "last_sort": 228
+        }
+      },
+      "mv": {
+        "status": "linked",
+        "items": [
+          {
+            "id": "8877",
+            "hash": "5DFEA526CAB677CB5C6D72CA6B04ABF3",
+            "url": null
+          },
+          {
+            "id": null,
+            "hash": "C39EEEF992BBDF8564DEBD5400198408",
+            "url": null
+          }
+        ]
+      },
+      "songId": "47340fa3f9ddef45c397"
     }
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-12-10T04:09:09.898Z",
+  "attemptedAt": "2026-12-11T00:09:32.860Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -7311,6 +7629,6 @@
   "scoringCount": 200,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T04:09:09.898Z"
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T00:09:32.860Z"
 }

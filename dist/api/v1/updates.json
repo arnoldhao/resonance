@@ -1,14 +1,461 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-10",
-  "revision": "d8d4ba2f6de9d49230919ef7a5ee6a208ac3edb1b590ea36f60ca42b861f2b66",
-  "updatedAt": "2026-12-10T04:09:09.898Z",
+  "date": "2026-12-11",
+  "revision": "85185ab2bc8fcaf851be5b0bc2cc3404d4fee0a33613020a96b0f59d1c36c548",
+  "updatedAt": "2026-12-11T00:09:32.860Z",
   "siteUrl": "https://resonance.dreamapp.cc",
   "feedUrl": "https://resonance.dreamapp.cc/feed.xml",
   "jsonFeedUrl": "https://resonance.dreamapp.cc/feed.json",
   "hubUrl": null,
   "entries": [
+    {
+      "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-11.json#live",
+      "kind": "daily",
+      "date": "2026-12-11",
+      "mode": "live",
+      "revision": "d9ea05a1610331d45b708f140db124cb765ae796357fd5324e1143810d730740",
+      "publishedAt": "2026-12-11T00:09:32.860Z",
+      "updatedAt": "2026-12-11T00:09:32.860Z",
+      "title": "共振 · 2026-12-11 综合热歌榜",
+      "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-11.json",
+      "coverage": {
+        "available": 6,
+        "fresh": 5,
+        "cached": 1,
+        "expected": 6,
+        "groups": 4,
+        "groupTotal": 4,
+        "status": "complete",
+        "comparisonAvailable": true,
+        "comparisonUsesCache": true
+      },
+      "methodologyVersion": "1.4",
+      "topTen": [
+        {
+          "rank": 1,
+          "id": "5d47cfe6c7e99d6278ff",
+          "title": "我不难过",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 89.0486
+        },
+        {
+          "rank": 2,
+          "id": "6995accbf8affee8f247",
+          "title": "天龙八部之宿敌",
+          "artists": [
+            "许嵩"
+          ],
+          "score": 68.5699
+        },
+        {
+          "rank": 3,
+          "id": "b4361e58e0661faae1fe",
+          "title": "愿与愁",
+          "artists": [
+            "林俊杰"
+          ],
+          "score": 63.4263
+        },
+        {
+          "rank": 4,
+          "id": "c0a308b7c67257d4ca15",
+          "title": "我不难过",
+          "artists": [
+            "李荣浩"
+          ],
+          "score": 59.773
+        },
+        {
+          "rank": 5,
+          "id": "2eb209c4773a35ffbc4a",
+          "title": "成全",
+          "artists": [
+            "江辰"
+          ],
+          "score": 55.1507
+        },
+        {
+          "rank": 6,
+          "id": "8c0daa3d1077edcbc6c8",
+          "title": "我怀念的",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 53.4326
+        },
+        {
+          "rank": 7,
+          "id": "1c4e1a4066e20511f7ab",
+          "title": "恋人",
+          "artists": [
+            "李荣浩"
+          ],
+          "score": 52.824
+        },
+        {
+          "rank": 8,
+          "id": "ee3fb8cfb3c189b59262",
+          "title": "谢谢一辈子",
+          "artists": [
+            "成龙"
+          ],
+          "score": 51.535
+        },
+        {
+          "rank": 9,
+          "id": "01ced140824e12244086",
+          "title": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+          "artists": [
+            "BESTie"
+          ],
+          "score": 49.0245
+        },
+        {
+          "rank": 10,
+          "id": "d73266fb90f6a9e901a7",
+          "title": "一眼万年",
+          "artists": [
+            "林俊杰"
+          ],
+          "score": 42.6501
+        }
+      ],
+      "summary": "已发布的每日综合热歌榜快照。\n覆盖 6/6 平台、4/4 来源组（complete）；方法 1.4。\n其中 1 个平台沿用有效窗口内的历史观察；来源时间和失败原因保存在 JSON。\n1. 我不难过 — 孙燕姿 · 89.05 分\n2. 天龙八部之宿敌 — 许嵩 · 68.57 分\n3. 愿与愁 — 林俊杰 · 63.43 分\n4. 我不难过 — 李荣浩 · 59.77 分\n5. 成全 — 江辰 · 55.15 分\n6. 我怀念的 — 孙燕姿 · 53.43 分\n7. 恋人 — 李荣浩 · 52.82 分\n8. 谢谢一辈子 — 成龙 · 51.53 分\n9. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 49.02 分\n10. 一眼万年 — 林俊杰 · 42.65 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-11.json"
+    },
+    {
+      "id": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json#live",
+      "kind": "monthly",
+      "month": "2026-12",
+      "monthStart": "2026-12-01",
+      "monthEnd": "2026-12-31",
+      "mode": "live",
+      "status": "provisional",
+      "revision": "0093945bde268c09fb93bb364d17347fedcc57c7bed029a6188c0c4951f03682",
+      "publishedAt": "2026-12-01T00:57:55.307Z",
+      "updatedAt": "2026-12-11T00:09:32.860Z",
+      "title": "共振 · 2026-12-01—2026-12-31 本月预览",
+      "jsonUrl": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json",
+      "coverage": {
+        "observedDays": 11,
+        "expectedDays": 31,
+        "includedDates": [
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06",
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "cachedDates": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "missingDates": [
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-19",
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "excludedDates": [],
+        "latestIncludedDate": "2026-12-11",
+        "mixedMethods": false,
+        "mixedSignatures": false,
+        "comparisonAvailable": true,
+        "comparisonUsesCache": true,
+        "comparisonUsesIncomplete": true,
+        "comparisonBaseline": {
+          "periodStart": "2026-11-01",
+          "status": "complete",
+          "observedDays": 30,
+          "expectedDays": 30
+        },
+        "sourceCoverage": {
+          "available": 6,
+          "fresh": 5,
+          "cached": 1,
+          "expected": 6,
+          "groups": 4,
+          "groupTotal": 4,
+          "status": "complete"
+        }
+      },
+      "methodologyVersion": "monthly-1.3",
+      "baseMethodologyVersion": "1.4",
+      "baseMethodologyVersions": [
+        "1.4"
+      ],
+      "topTen": [
+        {
+          "rank": 1,
+          "id": "5d47cfe6c7e99d6278ff",
+          "title": "我不难过",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 87.7958
+        },
+        {
+          "rank": 2,
+          "id": "6995accbf8affee8f247",
+          "title": "天龙八部之宿敌",
+          "artists": [
+            "许嵩"
+          ],
+          "score": 74.802
+        },
+        {
+          "rank": 3,
+          "id": "b4361e58e0661faae1fe",
+          "title": "愿与愁",
+          "artists": [
+            "林俊杰"
+          ],
+          "score": 60.4834
+        },
+        {
+          "rank": 4,
+          "id": "01ced140824e12244086",
+          "title": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+          "artists": [
+            "BESTie"
+          ],
+          "score": 57.8017
+        },
+        {
+          "rank": 5,
+          "id": "8c0daa3d1077edcbc6c8",
+          "title": "我怀念的",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 54.5001
+        },
+        {
+          "rank": 6,
+          "id": "6fbcc619ba99ed2ea546",
+          "title": "慌啥子嘛 (赵本山版)",
+          "artists": [
+            "赵本山"
+          ],
+          "score": 53.9676
+        },
+        {
+          "rank": 7,
+          "id": "1c4e1a4066e20511f7ab",
+          "title": "恋人",
+          "artists": [
+            "李荣浩"
+          ],
+          "score": 51.5249
+        },
+        {
+          "rank": 8,
+          "id": "487bb610752a82429d35",
+          "title": "甲乙丙丁 (你我怎么两清)",
+          "artists": [
+            "李佳薇"
+          ],
+          "score": 43.7654
+        },
+        {
+          "rank": 9,
+          "id": "2eb209c4773a35ffbc4a",
+          "title": "成全",
+          "artists": [
+            "江辰"
+          ],
+          "score": 40.7883
+        },
+        {
+          "rank": 10,
+          "id": "161752bf9ddec26f6c9c",
+          "title": "开始懂了",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 40.2806
+        }
+      ],
+      "summary": "本月预览：2026-12-01—2026-12-31。\n有效 11/31 天；20 天无日快照（含尚未来到的日期），排除 0 天；方法 monthly-1.3（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n其中 3 个有效日使用了平台历史观察：2026-12-09、2026-12-10、2026-12-11。\n1. 我不难过 — 孙燕姿 · 87.80 分\n2. 天龙八部之宿敌 — 许嵩 · 74.80 分\n3. 愿与愁 — 林俊杰 · 60.48 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 57.80 分\n5. 我怀念的 — 孙燕姿 · 54.50 分\n6. 慌啥子嘛 (赵本山版) — 赵本山 · 53.97 分\n7. 恋人 — 李荣浩 · 51.52 分\n8. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 43.77 分\n9. 成全 — 江辰 · 40.79 分\n10. 开始懂了 — 孙燕姿 · 40.28 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json"
+    },
+    {
+      "id": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-07.json#live",
+      "kind": "weekly",
+      "weekStart": "2026-12-07",
+      "weekEnd": "2026-12-13",
+      "mode": "live",
+      "status": "provisional",
+      "revision": "2ba685b110025fa23e32e952b86795e5071ceaefa4e95d87da23bbb4b5f198ed",
+      "publishedAt": "2026-12-06T21:16:41.607Z",
+      "updatedAt": "2026-12-11T00:09:32.860Z",
+      "title": "共振 · 2026-12-07—2026-12-13 本周预览",
+      "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-07.json",
+      "coverage": {
+        "observedDays": 5,
+        "expectedDays": 7,
+        "includedDates": [
+          "2026-12-07",
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "cachedDates": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "missingDates": [
+          "2026-12-12",
+          "2026-12-13"
+        ],
+        "excludedDates": [],
+        "latestIncludedDate": "2026-12-11",
+        "mixedMethods": false,
+        "mixedSignatures": false,
+        "comparisonAvailable": true,
+        "comparisonUsesCache": true,
+        "comparisonUsesIncomplete": true,
+        "comparisonBaseline": {
+          "periodStart": "2026-11-30",
+          "status": "complete",
+          "observedDays": 7,
+          "expectedDays": 7
+        },
+        "sourceCoverage": {
+          "available": 6,
+          "fresh": 5,
+          "cached": 1,
+          "expected": 6,
+          "groups": 4,
+          "groupTotal": 4,
+          "status": "complete"
+        }
+      },
+      "methodologyVersion": "weekly-1.4",
+      "baseMethodologyVersion": "1.4",
+      "baseMethodologyVersions": [
+        "1.4"
+      ],
+      "topTen": [
+        {
+          "rank": 1,
+          "id": "5d47cfe6c7e99d6278ff",
+          "title": "我不难过",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 88.0011
+        },
+        {
+          "rank": 2,
+          "id": "6995accbf8affee8f247",
+          "title": "天龙八部之宿敌",
+          "artists": [
+            "许嵩"
+          ],
+          "score": 71.95
+        },
+        {
+          "rank": 3,
+          "id": "b4361e58e0661faae1fe",
+          "title": "愿与愁",
+          "artists": [
+            "林俊杰"
+          ],
+          "score": 64.0158
+        },
+        {
+          "rank": 4,
+          "id": "8c0daa3d1077edcbc6c8",
+          "title": "我怀念的",
+          "artists": [
+            "孙燕姿"
+          ],
+          "score": 54.4288
+        },
+        {
+          "rank": 5,
+          "id": "2eb209c4773a35ffbc4a",
+          "title": "成全",
+          "artists": [
+            "江辰"
+          ],
+          "score": 53.2424
+        },
+        {
+          "rank": 6,
+          "id": "1c4e1a4066e20511f7ab",
+          "title": "恋人",
+          "artists": [
+            "李荣浩"
+          ],
+          "score": 52.0695
+        },
+        {
+          "rank": 7,
+          "id": "01ced140824e12244086",
+          "title": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+          "artists": [
+            "BESTie"
+          ],
+          "score": 51.7381
+        },
+        {
+          "rank": 8,
+          "id": "c0a308b7c67257d4ca15",
+          "title": "我不难过",
+          "artists": [
+            "李荣浩"
+          ],
+          "score": 46.4919
+        },
+        {
+          "rank": 9,
+          "id": "6fbcc619ba99ed2ea546",
+          "title": "慌啥子嘛 (赵本山版)",
+          "artists": [
+            "赵本山"
+          ],
+          "score": 46.2493
+        },
+        {
+          "rank": 10,
+          "id": "d73266fb90f6a9e901a7",
+          "title": "一眼万年",
+          "artists": [
+            "林俊杰"
+          ],
+          "score": 42.0303
+        }
+      ],
+      "summary": "本周预览：2026-12-07—2026-12-13。\n有效 5/7 天；2 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n其中 3 个有效日使用了平台历史观察：2026-12-09、2026-12-10、2026-12-11。\n1. 我不难过 — 孙燕姿 · 88.00 分\n2. 天龙八部之宿敌 — 许嵩 · 71.95 分\n3. 愿与愁 — 林俊杰 · 64.02 分\n4. 我怀念的 — 孙燕姿 · 54.43 分\n5. 成全 — 江辰 · 53.24 分\n6. 恋人 — 李荣浩 · 52.07 分\n7. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 51.74 分\n8. 我不难过 — 李荣浩 · 46.49 分\n9. 慌啥子嘛 (赵本山版) — 赵本山 · 46.25 分\n10. 一眼万年 — 林俊杰 · 42.03 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-07.json"
+    },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-10.json#live",
       "kind": "daily",
@@ -124,335 +571,6 @@
         }
       ],
       "summary": "已发布的每日综合热歌榜快照。\n覆盖 6/6 平台、4/4 来源组（complete）；方法 1.4。\n其中 1 个平台沿用有效窗口内的历史观察；来源时间和失败原因保存在 JSON。\n1. 我不难过 — 孙燕姿 · 88.86 分\n2. 天龙八部之宿敌 — 许嵩 · 68.64 分\n3. 愿与愁 — 林俊杰 · 63.44 分\n4. 我不难过 — 李荣浩 · 60.19 分\n5. 成全 — 江辰 · 55.15 分\n6. 我怀念的 — 孙燕姿 · 53.57 分\n7. 恋人 — 李荣浩 · 52.84 分\n8. 谢谢一辈子 — 成龙 · 51.53 分\n9. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 49.09 分\n10. 一眼万年 — 林俊杰 · 42.45 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-10.json"
-    },
-    {
-      "id": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json#live",
-      "kind": "monthly",
-      "month": "2026-12",
-      "monthStart": "2026-12-01",
-      "monthEnd": "2026-12-31",
-      "mode": "live",
-      "status": "provisional",
-      "revision": "2c1e6ed82813eb04da093f3e738df611c3836c0bd2f608ace44b0ea7e9781b4b",
-      "publishedAt": "2026-12-01T00:57:55.307Z",
-      "updatedAt": "2026-12-10T04:09:09.898Z",
-      "title": "共振 · 2026-12-01—2026-12-31 本月预览",
-      "jsonUrl": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json",
-      "coverage": {
-        "observedDays": 10,
-        "expectedDays": 31,
-        "includedDates": [
-          "2026-12-01",
-          "2026-12-02",
-          "2026-12-03",
-          "2026-12-04",
-          "2026-12-05",
-          "2026-12-06",
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10"
-        ],
-        "cachedDates": [
-          "2026-12-09",
-          "2026-12-10"
-        ],
-        "missingDates": [
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-14",
-          "2026-12-15",
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18",
-          "2026-12-19",
-          "2026-12-20",
-          "2026-12-21",
-          "2026-12-22",
-          "2026-12-23",
-          "2026-12-24",
-          "2026-12-25",
-          "2026-12-26",
-          "2026-12-27",
-          "2026-12-28",
-          "2026-12-29",
-          "2026-12-30",
-          "2026-12-31"
-        ],
-        "excludedDates": [],
-        "latestIncludedDate": "2026-12-10",
-        "mixedMethods": false,
-        "mixedSignatures": false,
-        "comparisonAvailable": true,
-        "comparisonUsesCache": true,
-        "comparisonUsesIncomplete": true,
-        "comparisonBaseline": {
-          "periodStart": "2026-11-01",
-          "status": "complete",
-          "observedDays": 30,
-          "expectedDays": 30
-        },
-        "sourceCoverage": {
-          "available": 6,
-          "fresh": 5,
-          "cached": 1,
-          "expected": 6,
-          "groups": 4,
-          "groupTotal": 4,
-          "status": "complete"
-        }
-      },
-      "methodologyVersion": "monthly-1.3",
-      "baseMethodologyVersion": "1.4",
-      "baseMethodologyVersions": [
-        "1.4"
-      ],
-      "topTen": [
-        {
-          "rank": 1,
-          "id": "5d47cfe6c7e99d6278ff",
-          "title": "我不难过",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 87.6706
-        },
-        {
-          "rank": 2,
-          "id": "6995accbf8affee8f247",
-          "title": "天龙八部之宿敌",
-          "artists": [
-            "许嵩"
-          ],
-          "score": 75.4252
-        },
-        {
-          "rank": 3,
-          "id": "b4361e58e0661faae1fe",
-          "title": "愿与愁",
-          "artists": [
-            "林俊杰"
-          ],
-          "score": 60.1892
-        },
-        {
-          "rank": 4,
-          "id": "01ced140824e12244086",
-          "title": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
-          "artists": [
-            "BESTie"
-          ],
-          "score": 58.6794
-        },
-        {
-          "rank": 5,
-          "id": "6fbcc619ba99ed2ea546",
-          "title": "慌啥子嘛 (赵本山版)",
-          "artists": [
-            "赵本山"
-          ],
-          "score": 55.3999
-        },
-        {
-          "rank": 6,
-          "id": "8c0daa3d1077edcbc6c8",
-          "title": "我怀念的",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 54.6068
-        },
-        {
-          "rank": 7,
-          "id": "1c4e1a4066e20511f7ab",
-          "title": "恋人",
-          "artists": [
-            "李荣浩"
-          ],
-          "score": 51.395
-        },
-        {
-          "rank": 8,
-          "id": "487bb610752a82429d35",
-          "title": "甲乙丙丁 (你我怎么两清)",
-          "artists": [
-            "李佳薇"
-          ],
-          "score": 44.0063
-        },
-        {
-          "rank": 9,
-          "id": "161752bf9ddec26f6c9c",
-          "title": "开始懂了",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 40.3166
-        },
-        {
-          "rank": 10,
-          "id": "2eb209c4773a35ffbc4a",
-          "title": "成全",
-          "artists": [
-            "江辰"
-          ],
-          "score": 39.3521
-        }
-      ],
-      "summary": "本月预览：2026-12-01—2026-12-31。\n有效 10/31 天；21 天无日快照（含尚未来到的日期），排除 0 天；方法 monthly-1.3（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n其中 2 个有效日使用了平台历史观察：2026-12-09、2026-12-10。\n1. 我不难过 — 孙燕姿 · 87.67 分\n2. 天龙八部之宿敌 — 许嵩 · 75.43 分\n3. 愿与愁 — 林俊杰 · 60.19 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 58.68 分\n5. 慌啥子嘛 (赵本山版) — 赵本山 · 55.40 分\n6. 我怀念的 — 孙燕姿 · 54.61 分\n7. 恋人 — 李荣浩 · 51.40 分\n8. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 44.01 分\n9. 开始懂了 — 孙燕姿 · 40.32 分\n10. 成全 — 江辰 · 39.35 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json"
-    },
-    {
-      "id": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-07.json#live",
-      "kind": "weekly",
-      "weekStart": "2026-12-07",
-      "weekEnd": "2026-12-13",
-      "mode": "live",
-      "status": "provisional",
-      "revision": "dc24f6791ca0d7c64cc17589a3f427f9ef3b9d11ce78d07e81e5a11fbd675d4d",
-      "publishedAt": "2026-12-06T21:16:41.607Z",
-      "updatedAt": "2026-12-10T04:09:09.898Z",
-      "title": "共振 · 2026-12-07—2026-12-13 本周预览",
-      "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-07.json",
-      "coverage": {
-        "observedDays": 4,
-        "expectedDays": 7,
-        "includedDates": [
-          "2026-12-07",
-          "2026-12-08",
-          "2026-12-09",
-          "2026-12-10"
-        ],
-        "cachedDates": [
-          "2026-12-09",
-          "2026-12-10"
-        ],
-        "missingDates": [
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13"
-        ],
-        "excludedDates": [],
-        "latestIncludedDate": "2026-12-10",
-        "mixedMethods": false,
-        "mixedSignatures": false,
-        "comparisonAvailable": true,
-        "comparisonUsesCache": true,
-        "comparisonUsesIncomplete": true,
-        "comparisonBaseline": {
-          "periodStart": "2026-11-30",
-          "status": "complete",
-          "observedDays": 7,
-          "expectedDays": 7
-        },
-        "sourceCoverage": {
-          "available": 6,
-          "fresh": 5,
-          "cached": 1,
-          "expected": 6,
-          "groups": 4,
-          "groupTotal": 4,
-          "status": "complete"
-        }
-      },
-      "methodologyVersion": "weekly-1.4",
-      "baseMethodologyVersion": "1.4",
-      "baseMethodologyVersions": [
-        "1.4"
-      ],
-      "topTen": [
-        {
-          "rank": 1,
-          "id": "5d47cfe6c7e99d6278ff",
-          "title": "我不难过",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 87.7392
-        },
-        {
-          "rank": 2,
-          "id": "6995accbf8affee8f247",
-          "title": "天龙八部之宿敌",
-          "artists": [
-            "许嵩"
-          ],
-          "score": 72.795
-        },
-        {
-          "rank": 3,
-          "id": "b4361e58e0661faae1fe",
-          "title": "愿与愁",
-          "artists": [
-            "林俊杰"
-          ],
-          "score": 64.1631
-        },
-        {
-          "rank": 4,
-          "id": "8c0daa3d1077edcbc6c8",
-          "title": "我怀念的",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 54.6779
-        },
-        {
-          "rank": 5,
-          "id": "2eb209c4773a35ffbc4a",
-          "title": "成全",
-          "artists": [
-            "江辰"
-          ],
-          "score": 52.7653
-        },
-        {
-          "rank": 6,
-          "id": "01ced140824e12244086",
-          "title": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
-          "artists": [
-            "BESTie"
-          ],
-          "score": 52.4165
-        },
-        {
-          "rank": 7,
-          "id": "1c4e1a4066e20511f7ab",
-          "title": "恋人",
-          "artists": [
-            "李荣浩"
-          ],
-          "score": 51.8808
-        },
-        {
-          "rank": 8,
-          "id": "6fbcc619ba99ed2ea546",
-          "title": "慌啥子嘛 (赵本山版)",
-          "artists": [
-            "赵本山"
-          ],
-          "score": 47.9005
-        },
-        {
-          "rank": 9,
-          "id": "c0a308b7c67257d4ca15",
-          "title": "我不难过",
-          "artists": [
-            "李荣浩"
-          ],
-          "score": 43.1717
-        },
-        {
-          "rank": 10,
-          "id": "d73266fb90f6a9e901a7",
-          "title": "一眼万年",
-          "artists": [
-            "林俊杰"
-          ],
-          "score": 41.8753
-        }
-      ],
-      "summary": "本周预览：2026-12-07—2026-12-13。\n有效 4/7 天；3 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n其中 2 个有效日使用了平台历史观察：2026-12-09、2026-12-10。\n1. 我不难过 — 孙燕姿 · 87.74 分\n2. 天龙八部之宿敌 — 许嵩 · 72.80 分\n3. 愿与愁 — 林俊杰 · 64.16 分\n4. 我怀念的 — 孙燕姿 · 54.68 分\n5. 成全 — 江辰 · 52.77 分\n6. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 52.42 分\n7. 恋人 — 李荣浩 · 51.88 分\n8. 慌啥子嘛 (赵本山版) — 赵本山 · 47.90 分\n9. 我不难过 — 李荣浩 · 43.17 分\n10. 一眼万年 — 林俊杰 · 41.88 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-07.json"
     },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-09.json#live",
@@ -4488,122 +4606,6 @@
         }
       ],
       "summary": "已发布的每日综合热歌榜快照。\n覆盖 6/6 平台、4/4 来源组（complete）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 90.16 分\n2. 天龙八部之宿敌 — 许嵩 · 80.35 分\n3. Hong Kong (feat. 王菲季候风) — The Weeknd · 73.20 分\n4. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 66.41 分\n5. 时过境迁 — 苏艺馨Chency · 58.14 分\n6. 我好像在哪见过你 — 薛之谦 · 56.75 分\n7. 我怀念的 — 孙燕姿 · 54.25 分\n8. 恋人 — 李荣浩 · 51.61 分\n9. 发如雪 — 周杰伦 · 42.91 分\n10. 雨爱 — 杨丞琳 · 42.00 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-11-12.json"
-    },
-    {
-      "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-11.json#live",
-      "kind": "daily",
-      "date": "2026-11-11",
-      "mode": "live",
-      "revision": "91e76341c8a049754b3958040882873d7c5c03606ad51bc22a96bfdf88728205",
-      "publishedAt": "2026-11-10T20:27:52.016Z",
-      "updatedAt": "2026-12-07T04:13:25.978Z",
-      "title": "共振 · 2026-11-11 综合热歌榜",
-      "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-11.json",
-      "coverage": {
-        "available": 6,
-        "fresh": 6,
-        "cached": 0,
-        "expected": 6,
-        "groups": 4,
-        "groupTotal": 4,
-        "status": "complete",
-        "comparisonAvailable": true,
-        "comparisonUsesCache": false
-      },
-      "methodologyVersion": "1.4",
-      "topTen": [
-        {
-          "rank": 1,
-          "id": "5d47cfe6c7e99d6278ff",
-          "title": "我不难过",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 89.3047
-        },
-        {
-          "rank": 2,
-          "id": "6995accbf8affee8f247",
-          "title": "天龙八部之宿敌",
-          "artists": [
-            "许嵩"
-          ],
-          "score": 80.5656
-        },
-        {
-          "rank": 3,
-          "id": "7b2499dcbf49017954cd",
-          "title": "Hong Kong (feat. 王菲季候风)",
-          "artists": [
-            "The Weeknd"
-          ],
-          "score": 70.8991
-        },
-        {
-          "rank": 4,
-          "id": "487bb610752a82429d35",
-          "title": "甲乙丙丁 (你我怎么两清)",
-          "artists": [
-            "李佳薇"
-          ],
-          "score": 65.4699
-        },
-        {
-          "rank": 5,
-          "id": "7940601b57e83658b527",
-          "title": "我好像在哪见过你",
-          "artists": [
-            "薛之谦"
-          ],
-          "score": 57.5832
-        },
-        {
-          "rank": 6,
-          "id": "cea514c84596f8d5cb19",
-          "title": "时过境迁",
-          "artists": [
-            "苏艺馨Chency"
-          ],
-          "score": 55.5062
-        },
-        {
-          "rank": 7,
-          "id": "8c0daa3d1077edcbc6c8",
-          "title": "我怀念的",
-          "artists": [
-            "孙燕姿"
-          ],
-          "score": 52.7505
-        },
-        {
-          "rank": 8,
-          "id": "1c4e1a4066e20511f7ab",
-          "title": "恋人",
-          "artists": [
-            "李荣浩"
-          ],
-          "score": 50.5556
-        },
-        {
-          "rank": 9,
-          "id": "5dd6817b1effe50d2027",
-          "title": "发如雪",
-          "artists": [
-            "周杰伦"
-          ],
-          "score": 42.6608
-        },
-        {
-          "rank": 10,
-          "id": "61c8815b55293dd4a3cd",
-          "title": "雨爱",
-          "artists": [
-            "杨丞琳"
-          ],
-          "score": 41.5083
-        }
-      ],
-      "summary": "已发布的每日综合热歌榜快照。\n覆盖 6/6 平台、4/4 来源组（complete）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 89.30 分\n2. 天龙八部之宿敌 — 许嵩 · 80.57 分\n3. Hong Kong (feat. 王菲季候风) — The Weeknd · 70.90 分\n4. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 65.47 分\n5. 我好像在哪见过你 — 薛之谦 · 57.58 分\n6. 时过境迁 — 苏艺馨Chency · 55.51 分\n7. 我怀念的 — 孙燕姿 · 52.75 分\n8. 恋人 — 李荣浩 · 50.56 分\n9. 发如雪 — 周杰伦 · 42.66 分\n10. 雨爱 — 杨丞琳 · 41.51 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-11-11.json"
     },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/weekly/2026-11-02.json#live",

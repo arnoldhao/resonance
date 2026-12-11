@@ -1412,20 +1412,20 @@
       "songId": "a6d0352a195f1557130d"
     }
   ],
-  "attemptedAt": "2026-12-10T04:09:09.898Z",
-  "collectionError": "Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"20261210120911F02638AE56C4374998AD\",\"now\":1796875751,\"now_ts_ms\":1796875751688})",
+  "attemptedAt": "2026-12-11T00:09:32.860Z",
+  "collectionError": "Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"20261211080935BEC67ACC95EA999E08C2\",\"now\":1796947775,\"now_ts_ms\":1796947775219})",
   "cacheOrigin": {
     "date": "2026-12-09",
     "generatedAt": "2026-12-08T19:30:28.512Z",
     "path": "data/runs/2026-12-09/2026-12-08T19-30-28-512Z.json",
     "ingestion": "public"
   },
-  "message": "采集失败，沿用 2026-12-08T19:30:28.512Z 的成功观察（仍在有效窗口内）；Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"20261210120911F02638AE56C4374998AD\",\"now\":1796875751,\"now_ts_ms\":1796875751688})",
+  "message": "采集失败，沿用 2026-12-08T19:30:28.512Z 的成功观察（仍在有效窗口内）；Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"20261211080935BEC67ACC95EA999E08C2\",\"now\":1796947775,\"now_ts_ms\":1796947775219})",
   "weight": 0.1,
   "count": 50,
   "scoringCount": 50,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T04:09:09.898Z"
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T00:09:32.860Z"
 }
