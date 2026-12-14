@@ -1,12 +1,18 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "weeks": [
+    {
+      "weekStart": "2026-12-14",
+      "weekEnd": "2026-12-20",
+      "status": "provisional",
+      "observedDays": 1
+    },
     {
       "weekStart": "2026-12-07",
       "weekEnd": "2026-12-13",
-      "status": "provisional",
+      "status": "complete",
       "observedDays": 7
     },
     {
