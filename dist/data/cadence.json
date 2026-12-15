@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:38:34.918Z",
-  "sinceDate": "2026-11-15",
+  "generatedAt": "2026-12-15T20:19:14.244Z",
+  "sinceDate": "2026-11-17",
   "timeZone": "Asia/Shanghai",
   "policy": "仅比较真实成功观察中的歌曲 ID 与名次；变化发生于两次观察之间，不将采集时间或 RSS 时间推定为固定发榜时间。",
   "sources": [
@@ -10,31 +10,17 @@
       "name": "QQ 音乐",
       "frequency": "每日更新",
       "updatePolicy": "榜单说明为每日更新；未确认固定公布时刻。",
-      "observations": 78,
-      "firstObservedAt": "2026-11-14T18:44:07.191Z",
-      "latestObservedAt": "2026-12-14T15:38:18.928Z",
+      "observations": 72,
+      "firstObservedAt": "2026-11-16T22:53:08.424Z",
+      "latestObservedAt": "2026-12-15T20:19:02.243Z",
       "latestContentChange": {
-        "after": "2026-12-13T14:26:15.478Z",
-        "by": "2026-12-14T15:38:18.928Z",
-        "previousPeriod": "2026-12-13",
-        "sourcePeriod": "2026-12-14",
+        "after": "2026-12-14T15:38:18.928Z",
+        "by": "2026-12-15T20:19:02.243Z",
+        "previousPeriod": "2026-12-14",
+        "sourcePeriod": "2026-12-15",
         "sourceUpdatedAt": null
       },
       "changes": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousPeriod": "2026-11-14",
-          "sourcePeriod": "2026-11-15",
-          "sourceUpdatedAt": null
-        },
-        {
-          "after": "2026-11-15T19:22:40.460Z",
-          "by": "2026-11-16T04:10:31.658Z",
-          "previousPeriod": "2026-11-15",
-          "sourcePeriod": "2026-11-16",
-          "sourceUpdatedAt": null
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -230,23 +216,16 @@
           "previousPeriod": "2026-12-13",
           "sourcePeriod": "2026-12-14",
           "sourceUpdatedAt": null
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousPeriod": "2026-12-14",
+          "sourcePeriod": "2026-12-15",
+          "sourceUpdatedAt": null
         }
       ],
       "editionChanges": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousEdition": "2026-11-14",
-          "edition": "2026-11-15",
-          "rankChanged": true
-        },
-        {
-          "after": "2026-11-15T19:22:40.460Z",
-          "by": "2026-11-16T04:10:31.658Z",
-          "previousEdition": "2026-11-15",
-          "edition": "2026-11-16",
-          "rankChanged": true
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -442,21 +421,16 @@
           "previousEdition": "2026-12-13",
           "edition": "2026-12-14",
           "rankChanged": true
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousEdition": "2026-12-14",
+          "edition": "2026-12-15",
+          "rankChanged": true
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-15",
-          "observations": 3,
-          "changes": 1,
-          "editionChanges": 1
-        },
-        {
-          "date": "2026-11-16",
-          "observations": 4,
-          "changes": 1,
-          "editionChanges": 1
-        },
         {
           "date": "2026-11-17",
           "observations": 3,
@@ -624,6 +598,12 @@
           "observations": 1,
           "changes": 0,
           "editionChanges": 0
+        },
+        {
+          "date": "2026-12-16",
+          "observations": 1,
+          "changes": 0,
+          "editionChanges": 0
         }
       ],
       "maxDailyChanges": 1,
@@ -634,45 +614,17 @@
       "name": "网易云音乐",
       "frequency": "每日更新",
       "updatePolicy": "一周内热度统计，当前官方说明为每日更新；未确认固定公布时刻。",
-      "observations": 77,
-      "firstObservedAt": "2026-11-14T18:44:07.191Z",
-      "latestObservedAt": "2026-12-14T15:38:18.928Z",
+      "observations": 71,
+      "firstObservedAt": "2026-11-16T22:53:08.424Z",
+      "latestObservedAt": "2026-12-15T20:19:02.243Z",
       "latestContentChange": {
-        "after": "2026-12-13T14:26:15.478Z",
-        "by": "2026-12-14T15:38:18.928Z",
+        "after": "2026-12-14T15:38:18.928Z",
+        "by": "2026-12-15T20:19:02.243Z",
         "previousPeriod": null,
         "sourcePeriod": null,
-        "sourceUpdatedAt": "2026-12-14T00:51:26.808Z"
+        "sourceUpdatedAt": "2026-12-15T00:21:06.034Z"
       },
       "changes": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-15T00:35:49.525Z"
-        },
-        {
-          "after": "2026-11-15T04:10:29.704Z",
-          "by": "2026-11-15T07:50:19.503Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-15T05:29:32.075Z"
-        },
-        {
-          "after": "2026-11-15T07:50:19.503Z",
-          "by": "2026-11-15T18:00:34.354Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-15T08:08:57.863Z"
-        },
-        {
-          "after": "2026-11-15T19:22:40.460Z",
-          "by": "2026-11-16T04:10:31.658Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-16T00:42:07.115Z"
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -868,37 +820,16 @@
           "previousPeriod": null,
           "sourcePeriod": null,
           "sourceUpdatedAt": "2026-12-14T00:51:26.808Z"
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousPeriod": null,
+          "sourcePeriod": null,
+          "sourceUpdatedAt": "2026-12-15T00:21:06.034Z"
         }
       ],
       "editionChanges": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousEdition": "2026-11-14T00:47:40.661Z",
-          "edition": "2026-11-15T00:35:49.525Z",
-          "rankChanged": true
-        },
-        {
-          "after": "2026-11-15T04:10:29.704Z",
-          "by": "2026-11-15T07:50:19.503Z",
-          "previousEdition": "2026-11-15T00:35:49.525Z",
-          "edition": "2026-11-15T05:29:32.075Z",
-          "rankChanged": true
-        },
-        {
-          "after": "2026-11-15T07:50:19.503Z",
-          "by": "2026-11-15T18:00:34.354Z",
-          "previousEdition": "2026-11-15T05:29:32.075Z",
-          "edition": "2026-11-15T08:08:57.863Z",
-          "rankChanged": true
-        },
-        {
-          "after": "2026-11-15T19:22:40.460Z",
-          "by": "2026-11-16T04:10:31.658Z",
-          "previousEdition": "2026-11-15T08:08:57.863Z",
-          "edition": "2026-11-16T00:42:07.115Z",
-          "rankChanged": true
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -1094,21 +1025,16 @@
           "previousEdition": "2026-12-13T00:34:30.812Z",
           "edition": "2026-12-14T00:51:26.808Z",
           "rankChanged": true
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousEdition": "2026-12-14T00:51:26.808Z",
+          "edition": "2026-12-15T00:21:06.034Z",
+          "rankChanged": true
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-15",
-          "observations": 3,
-          "changes": 2,
-          "editionChanges": 2
-        },
-        {
-          "date": "2026-11-16",
-          "observations": 4,
-          "changes": 1,
-          "editionChanges": 1
-        },
         {
           "date": "2026-11-17",
           "observations": 3,
@@ -1276,41 +1202,33 @@
           "observations": 1,
           "changes": 0,
           "editionChanges": 0
+        },
+        {
+          "date": "2026-12-16",
+          "observations": 1,
+          "changes": 0,
+          "editionChanges": 0
         }
       ],
-      "maxDailyChanges": 2,
-      "conclusion": "同一自然日内已观察到多次排名变化，次数为观测下限"
+      "maxDailyChanges": 1,
+      "conclusion": "已观察到排名变化，采样不足以断言每日只更新一次"
     },
     {
       "id": "kugou",
       "name": "酷狗音乐",
       "frequency": "每日更新",
       "updatePolicy": "每日榜期包含源站未注明时区的时刻；榜期时间不等于接口实际可见时间，固定刷新时刻仍待持续观察。",
-      "observations": 76,
-      "firstObservedAt": "2026-11-14T18:44:07.191Z",
-      "latestObservedAt": "2026-12-14T15:38:18.928Z",
+      "observations": 70,
+      "firstObservedAt": "2026-11-16T22:53:08.424Z",
+      "latestObservedAt": "2026-12-15T20:19:02.243Z",
       "latestContentChange": {
-        "after": "2026-12-13T14:26:15.478Z",
-        "by": "2026-12-14T15:38:18.928Z",
-        "previousPeriod": "2026-12-13 08:30:00",
-        "sourcePeriod": "2026-12-14 08:30:00",
+        "after": "2026-12-14T15:38:18.928Z",
+        "by": "2026-12-15T20:19:02.243Z",
+        "previousPeriod": "2026-12-14 08:30:00",
+        "sourcePeriod": "2026-12-15 08:30:00",
         "sourceUpdatedAt": null
       },
       "changes": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousPeriod": "2026-11-14 08:30:00",
-          "sourcePeriod": "2026-11-15 08:30:00",
-          "sourceUpdatedAt": null
-        },
-        {
-          "after": "2026-11-15T19:22:40.460Z",
-          "by": "2026-11-16T04:10:31.658Z",
-          "previousPeriod": "2026-11-15 08:30:00",
-          "sourcePeriod": "2026-11-16 08:30:01",
-          "sourceUpdatedAt": null
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -1548,23 +1466,16 @@
           "previousPeriod": "2026-12-13 08:30:00",
           "sourcePeriod": "2026-12-14 08:30:00",
           "sourceUpdatedAt": null
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousPeriod": "2026-12-14 08:30:00",
+          "sourcePeriod": "2026-12-15 08:30:00",
+          "sourceUpdatedAt": null
         }
       ],
       "editionChanges": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousEdition": "2026-11-14 08:30:00",
-          "edition": "2026-11-15 08:30:00",
-          "rankChanged": true
-        },
-        {
-          "after": "2026-11-15T19:22:40.460Z",
-          "by": "2026-11-16T04:10:31.658Z",
-          "previousEdition": "2026-11-15 08:30:00",
-          "edition": "2026-11-16 08:30:01",
-          "rankChanged": true
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -1760,21 +1671,16 @@
           "previousEdition": "2026-12-13 08:30:00",
           "edition": "2026-12-14 08:30:00",
           "rankChanged": true
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousEdition": "2026-12-14 08:30:00",
+          "edition": "2026-12-15 08:30:00",
+          "rankChanged": true
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-15",
-          "observations": 3,
-          "changes": 1,
-          "editionChanges": 1
-        },
-        {
-          "date": "2026-11-16",
-          "observations": 4,
-          "changes": 1,
-          "editionChanges": 1
-        },
         {
           "date": "2026-11-17",
           "observations": 3,
@@ -1942,6 +1848,12 @@
           "observations": 1,
           "changes": 0,
           "editionChanges": 0
+        },
+        {
+          "date": "2026-12-16",
+          "observations": 1,
+          "changes": 0,
+          "editionChanges": 0
         }
       ],
       "maxDailyChanges": 2,
@@ -1952,31 +1864,17 @@
       "name": "酷我音乐",
       "frequency": "每日更新（官网说明）",
       "updatePolicy": "官网热歌榜说明为每日更新，未公开固定公布时刻；官方未更新时保留原榜期继续计分，不因榜期较旧排除。",
-      "observations": 78,
-      "firstObservedAt": "2026-11-14T18:44:07.191Z",
-      "latestObservedAt": "2026-12-14T15:38:18.928Z",
+      "observations": 72,
+      "firstObservedAt": "2026-11-16T22:53:08.424Z",
+      "latestObservedAt": "2026-12-15T20:19:02.243Z",
       "latestContentChange": {
-        "after": "2026-12-13T14:26:15.478Z",
-        "by": "2026-12-14T15:38:18.928Z",
-        "previousPeriod": "2026-12-13",
-        "sourcePeriod": "2026-12-14",
+        "after": "2026-12-14T15:38:18.928Z",
+        "by": "2026-12-15T20:19:02.243Z",
+        "previousPeriod": "2026-12-14",
+        "sourcePeriod": "2026-12-15",
         "sourceUpdatedAt": null
       },
       "changes": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousPeriod": "2026-11-14",
-          "sourcePeriod": "2026-11-15",
-          "sourceUpdatedAt": null
-        },
-        {
-          "after": "2026-11-16T07:58:08.717Z",
-          "by": "2026-11-16T22:53:08.424Z",
-          "previousPeriod": "2026-11-15",
-          "sourcePeriod": "2026-11-16",
-          "sourceUpdatedAt": null
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -2165,23 +2063,16 @@
           "previousPeriod": "2026-12-13",
           "sourcePeriod": "2026-12-14",
           "sourceUpdatedAt": null
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousPeriod": "2026-12-14",
+          "sourcePeriod": "2026-12-15",
+          "sourceUpdatedAt": null
         }
       ],
       "editionChanges": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousEdition": "2026-11-14",
-          "edition": "2026-11-15",
-          "rankChanged": true
-        },
-        {
-          "after": "2026-11-16T07:58:08.717Z",
-          "by": "2026-11-16T22:53:08.424Z",
-          "previousEdition": "2026-11-15",
-          "edition": "2026-11-16",
-          "rankChanged": true
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -2370,21 +2261,16 @@
           "previousEdition": "2026-12-13",
           "edition": "2026-12-14",
           "rankChanged": true
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousEdition": "2026-12-14",
+          "edition": "2026-12-15",
+          "rankChanged": true
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-15",
-          "observations": 3,
-          "changes": 1,
-          "editionChanges": 1
-        },
-        {
-          "date": "2026-11-16",
-          "observations": 4,
-          "changes": 0,
-          "editionChanges": 0
-        },
         {
           "date": "2026-11-17",
           "observations": 3,
@@ -2552,6 +2438,12 @@
           "observations": 1,
           "changes": 0,
           "editionChanges": 0
+        },
+        {
+          "date": "2026-12-16",
+          "observations": 1,
+          "changes": 0,
+          "editionChanges": 0
         }
       ],
       "maxDailyChanges": 1,
@@ -2562,59 +2454,17 @@
       "name": "Apple Music",
       "frequency": "未公开固定时点",
       "updatePolicy": "官方 CN most-played RSS；updated 曾随读取刷新，不能单独作为排名更新时间。实测存在日内多次排名变化；与 Top 100：中国大陆歌单不同，不套用其他产品的刷新承诺。",
-      "observations": 77,
-      "firstObservedAt": "2026-11-14T18:44:07.191Z",
-      "latestObservedAt": "2026-12-14T15:38:18.928Z",
+      "observations": 71,
+      "firstObservedAt": "2026-11-16T22:53:08.424Z",
+      "latestObservedAt": "2026-12-15T20:19:02.243Z",
       "latestContentChange": {
-        "after": "2026-12-13T14:26:15.478Z",
-        "by": "2026-12-14T15:38:18.928Z",
+        "after": "2026-12-14T15:38:18.928Z",
+        "by": "2026-12-15T20:19:02.243Z",
         "previousPeriod": null,
         "sourcePeriod": null,
-        "sourceUpdatedAt": "2026-12-14T15:38:21.000Z"
+        "sourceUpdatedAt": "2026-12-15T20:19:05.000Z"
       },
       "changes": [
-        {
-          "after": "2026-11-14T18:44:07.191Z",
-          "by": "2026-11-15T04:10:29.704Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-15T04:10:31.000Z"
-        },
-        {
-          "after": "2026-11-15T04:10:29.704Z",
-          "by": "2026-11-15T07:50:19.503Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-15T07:50:57.000Z"
-        },
-        {
-          "after": "2026-11-15T07:50:19.503Z",
-          "by": "2026-11-15T18:00:34.354Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-15T18:00:36.000Z"
-        },
-        {
-          "after": "2026-11-15T19:22:40.460Z",
-          "by": "2026-11-16T04:10:31.658Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-16T04:10:33.000Z"
-        },
-        {
-          "after": "2026-11-16T04:10:31.658Z",
-          "by": "2026-11-16T07:58:08.717Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-16T07:58:10.000Z"
-        },
-        {
-          "after": "2026-11-16T07:58:08.717Z",
-          "by": "2026-11-16T22:53:08.424Z",
-          "previousPeriod": null,
-          "sourcePeriod": null,
-          "sourceUpdatedAt": "2026-11-16T22:53:10.000Z"
-        },
         {
           "after": "2026-11-16T22:53:08.424Z",
           "by": "2026-11-17T04:10:29.446Z",
@@ -3083,22 +2933,17 @@
           "previousPeriod": null,
           "sourcePeriod": null,
           "sourceUpdatedAt": "2026-12-14T15:38:21.000Z"
+        },
+        {
+          "after": "2026-12-14T15:38:18.928Z",
+          "by": "2026-12-15T20:19:02.243Z",
+          "previousPeriod": null,
+          "sourcePeriod": null,
+          "sourceUpdatedAt": "2026-12-15T20:19:05.000Z"
         }
       ],
       "editionChanges": [],
       "daily": [
-        {
-          "date": "2026-11-15",
-          "observations": 3,
-          "changes": 2,
-          "editionChanges": 0
-        },
-        {
-          "date": "2026-11-16",
-          "observations": 4,
-          "changes": 2,
-          "editionChanges": 0
-        },
         {
           "date": "2026-11-17",
           "observations": 3,
@@ -3266,6 +3111,12 @@
           "observations": 1,
           "changes": 0,
           "editionChanges": 0
+        },
+        {
+          "date": "2026-12-16",
+          "observations": 1,
+          "changes": 0,
+          "editionChanges": 0
         }
       ],
       "maxDailyChanges": 3,
@@ -3276,8 +3127,8 @@
       "name": "汽水音乐",
       "frequency": "每周更新",
       "updatePolicy": "官方响应 period=weekly，共 50 首；本次源发布时间为北京时间周四 16:00，固定时刻尚无长期承诺。每日保存周榜快照。",
-      "observations": 71,
-      "firstObservedAt": "2026-11-14T18:44:07.191Z",
+      "observations": 64,
+      "firstObservedAt": "2026-11-16T22:53:08.424Z",
       "latestObservedAt": "2026-12-08T19:30:28.512Z",
       "latestContentChange": {
         "after": "2026-12-04T08:17:45.577Z",
@@ -3354,18 +3205,6 @@
         }
       ],
       "daily": [
-        {
-          "date": "2026-11-15",
-          "observations": 3,
-          "changes": 0,
-          "editionChanges": 0
-        },
-        {
-          "date": "2026-11-16",
-          "observations": 4,
-          "changes": 0,
-          "editionChanges": 0
-        },
         {
           "date": "2026-11-17",
           "observations": 3,
