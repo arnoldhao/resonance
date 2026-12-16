@@ -13,12 +13,12 @@
   ],
   "items": [
     {
-      "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-16.json#live",
-      "url": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-16.json",
-      "title": "共振 · 2026-12-16 综合热歌榜",
-      "content_text": "已发布的每日综合热歌榜快照。\n覆盖 5/6 平台、3/4 来源组（partial）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 78.27 分\n2. 尘埃 — 王菲 · 74.00 分\n3. 愿与愁 — 林俊杰 · 65.65 分\n4. 谢谢一辈子 — 成龙 · 61.48 分\n5. 天龙八部之宿敌 — 许嵩 · 60.34 分\n6. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 57.58 分\n7. 嗯 — 王菲 · 54.77 分\n8. 成全 — 江辰 · 51.01 分\n9. 一眼万年 — 林俊杰 · 50.04 分\n10. 我还想她 — 林俊杰 · 47.62 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-16.json",
-      "date_published": "2026-12-15T20:19:02.243Z",
-      "date_modified": "2026-12-16T12:22:03.568Z",
+      "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-17.json#live",
+      "url": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-17.json",
+      "title": "共振 · 2026-12-17 综合热歌榜",
+      "content_text": "已发布的每日综合热歌榜快照。\n覆盖 5/6 平台、3/4 来源组（partial）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 78.27 分\n2. 尘埃 — 王菲 · 74.00 分\n3. 愿与愁 — 林俊杰 · 65.61 分\n4. 谢谢一辈子 — 成龙 · 61.48 分\n5. 天龙八部之宿敌 — 许嵩 · 60.38 分\n6. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 57.58 分\n7. 嗯 — 王菲 · 55.39 分\n8. 成全 — 江辰 · 51.01 分\n9. 一眼万年 — 林俊杰 · 50.01 分\n10. 我还想她 — 林俊杰 · 47.62 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-17.json",
+      "date_published": "2026-12-16T21:42:37.948Z",
+      "date_modified": "2026-12-16T21:42:37.948Z",
       "tags": [
         "live",
         "daily",
@@ -26,8 +26,8 @@
       ],
       "_resonance": {
         "kind": "daily",
-        "date": "2026-12-16",
-        "revision": "b50854fac56ee116b1051168c57b42128fcb3e58ef1167eb9a0ec40b3cf25bc3",
+        "date": "2026-12-17",
+        "revision": "2fbd8b28027b83ab707659afd82254d45251cb38acc5169528e43f7e56cb3a86",
         "methodologyVersion": "1.4",
         "coverage": {
           "available": 5,
@@ -37,19 +37,19 @@
           "groups": 3,
           "groupTotal": 4,
           "status": "partial",
-          "comparisonAvailable": false,
+          "comparisonAvailable": true,
           "comparisonUsesCache": false
         },
-        "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-16.json"
+        "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-17.json"
       }
     },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json#live",
       "url": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json",
       "title": "共振 · 2026-12-01—2026-12-31 本月预览",
-      "content_text": "本月预览：2026-12-01—2026-12-31。\n有效 15/31 天；16 天无日快照（含尚未来到的日期），排除 0 天；方法 monthly-1.3（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n其中 3 个有效日使用了平台历史观察：2026-12-09、2026-12-10、2026-12-11。\n1. 我不难过 — 孙燕姿 · 87.74 分\n2. 天龙八部之宿敌 — 许嵩 · 72.95 分\n3. 愿与愁 — 林俊杰 · 62.11 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 56.05 分\n5. 我怀念的 — 孙燕姿 · 53.58 分\n6. 慌啥子嘛 (赵本山版) — 赵本山 · 50.73 分\n7. 恋人 — 李荣浩 · 50.70 分\n8. 成全 — 江辰 · 43.50 分\n9. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 42.05 分\n10. 一眼万年 — 林俊杰 · 41.48 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json",
+      "content_text": "本月预览：2026-12-01—2026-12-31。\n有效 16/31 天；15 天无日快照（含尚未来到的日期），排除 0 天；方法 monthly-1.3（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n其中 3 个有效日使用了平台历史观察：2026-12-09、2026-12-10、2026-12-11。\n1. 我不难过 — 孙燕姿 · 87.15 分\n2. 天龙八部之宿敌 — 许嵩 · 72.16 分\n3. 愿与愁 — 林俊杰 · 62.33 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 56.15 分\n5. 我怀念的 — 孙燕姿 · 53.00 分\n6. 恋人 — 李荣浩 · 50.31 分\n7. 慌啥子嘛 (赵本山版) — 赵本山 · 49.54 分\n8. 成全 — 江辰 · 43.97 分\n9. 一眼万年 — 林俊杰 · 42.01 分\n10. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 41.72 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json",
       "date_published": "2026-12-01T00:57:55.307Z",
-      "date_modified": "2026-12-16T12:22:03.568Z",
+      "date_modified": "2026-12-16T21:42:37.948Z",
       "tags": [
         "live",
         "monthly",
@@ -61,14 +61,14 @@
         "monthStart": "2026-12-01",
         "monthEnd": "2026-12-31",
         "status": "provisional",
-        "revision": "6d7c62fe11dc345d606ef30a4d8b88dbc22114d922dec0e0b711ba9cf15b203c",
+        "revision": "5527106b34fc04415c7ca4ca49bcdcaaa4dda4c478c8f9c697e9304e5eaeab40",
         "methodologyVersion": "monthly-1.3",
         "baseMethodologyVersion": "1.4",
         "baseMethodologyVersions": [
           "1.4"
         ],
         "coverage": {
-          "observedDays": 15,
+          "observedDays": 16,
           "expectedDays": 31,
           "includedDates": [
             "2026-12-01",
@@ -85,7 +85,8 @@
             "2026-12-12",
             "2026-12-13",
             "2026-12-14",
-            "2026-12-16"
+            "2026-12-16",
+            "2026-12-17"
           ],
           "cachedDates": [
             "2026-12-09",
@@ -94,7 +95,6 @@
           ],
           "missingDates": [
             "2026-12-15",
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20",
@@ -111,7 +111,7 @@
             "2026-12-31"
           ],
           "excludedDates": [],
-          "latestIncludedDate": "2026-12-16",
+          "latestIncludedDate": "2026-12-17",
           "mixedMethods": false,
           "mixedSignatures": true,
           "comparisonAvailable": true,
@@ -140,9 +140,9 @@
       "id": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-14.json#live",
       "url": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-14.json",
       "title": "共振 · 2026-12-14—2026-12-20 本周预览",
-      "content_text": "本周预览：2026-12-14—2026-12-20。\n有效 2/7 天；5 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n1. 我不难过 — 孙燕姿 · 84.60 分\n2. 愿与愁 — 林俊杰 · 66.85 分\n3. 天龙八部之宿敌 — 许嵩 · 65.62 分\n4. 谢谢一辈子 — 成龙 · 61.34 分\n5. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 54.77 分\n6. 我还想她 — 林俊杰 · 51.57 分\n7. 一眼万年 — 林俊杰 · 51.52 分\n8. 成全 — 江辰 · 50.45 分\n9. 我怀念的 — 孙燕姿 · 49.98 分\n10. 恋人 — 李荣浩 · 47.36 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-14.json",
+      "content_text": "本周预览：2026-12-14—2026-12-20。\n有效 3/7 天；4 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n1. 我不难过 — 孙燕姿 · 82.49 分\n2. 愿与愁 — 林俊杰 · 66.43 分\n3. 天龙八部之宿敌 — 许嵩 · 63.88 分\n4. 谢谢一辈子 — 成龙 · 61.39 分\n5. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 55.70 分\n6. 一眼万年 — 林俊杰 · 51.01 分\n7. 成全 — 江辰 · 50.64 分\n8. 我还想她 — 林俊杰 · 50.25 分\n9. 尘埃 — 王菲 · 49.33 分\n10. 我怀念的 — 孙燕姿 · 48.11 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-14.json",
       "date_published": "2026-12-14T15:38:18.928Z",
-      "date_modified": "2026-12-16T12:22:03.568Z",
+      "date_modified": "2026-12-16T21:42:37.948Z",
       "tags": [
         "live",
         "weekly",
@@ -153,29 +153,29 @@
         "weekStart": "2026-12-14",
         "weekEnd": "2026-12-20",
         "status": "provisional",
-        "revision": "af4a5294762992e18629e1feb0a8c218cd27ca71c6d788ee9db59283ffb61550",
+        "revision": "a3dd6127c3eb81096aeacb00aae9119cbd0f7ce838fad4a0b533d54dfeef183f",
         "methodologyVersion": "weekly-1.4",
         "baseMethodologyVersion": "1.4",
         "baseMethodologyVersions": [
           "1.4"
         ],
         "coverage": {
-          "observedDays": 2,
+          "observedDays": 3,
           "expectedDays": 7,
           "includedDates": [
             "2026-12-14",
-            "2026-12-16"
+            "2026-12-16",
+            "2026-12-17"
           ],
           "cachedDates": [],
           "missingDates": [
             "2026-12-15",
-            "2026-12-17",
             "2026-12-18",
             "2026-12-19",
             "2026-12-20"
           ],
           "excludedDates": [],
-          "latestIncludedDate": "2026-12-16",
+          "latestIncludedDate": "2026-12-17",
           "mixedMethods": false,
           "mixedSignatures": false,
           "comparisonAvailable": true,
@@ -198,6 +198,37 @@
           }
         },
         "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-14.json"
+      }
+    },
+    {
+      "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-16.json#live",
+      "url": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-16.json",
+      "title": "共振 · 2026-12-16 综合热歌榜",
+      "content_text": "已发布的每日综合热歌榜快照。\n覆盖 5/6 平台、3/4 来源组（partial）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 78.27 分\n2. 尘埃 — 王菲 · 74.00 分\n3. 愿与愁 — 林俊杰 · 65.65 分\n4. 谢谢一辈子 — 成龙 · 61.48 分\n5. 天龙八部之宿敌 — 许嵩 · 60.34 分\n6. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 57.58 分\n7. 嗯 — 王菲 · 54.77 分\n8. 成全 — 江辰 · 51.01 分\n9. 一眼万年 — 林俊杰 · 50.04 分\n10. 我还想她 — 林俊杰 · 47.62 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-16.json",
+      "date_published": "2026-12-15T20:19:02.243Z",
+      "date_modified": "2026-12-16T12:22:03.568Z",
+      "tags": [
+        "live",
+        "daily",
+        "partial"
+      ],
+      "_resonance": {
+        "kind": "daily",
+        "date": "2026-12-16",
+        "revision": "b50854fac56ee116b1051168c57b42128fcb3e58ef1167eb9a0ec40b3cf25bc3",
+        "methodologyVersion": "1.4",
+        "coverage": {
+          "available": 5,
+          "fresh": 5,
+          "cached": 0,
+          "expected": 6,
+          "groups": 3,
+          "groupTotal": 4,
+          "status": "partial",
+          "comparisonAvailable": false,
+          "comparisonUsesCache": false
+        },
+        "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-16.json"
       }
     },
     {
@@ -1413,37 +1444,6 @@
           "comparisonUsesCache": false
         },
         "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-17.json"
-      }
-    },
-    {
-      "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-16.json#live",
-      "url": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-16.json",
-      "title": "共振 · 2026-11-16 综合热歌榜",
-      "content_text": "已发布的每日综合热歌榜快照。\n覆盖 6/6 平台、4/4 来源组（complete）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 88.20 分\n2. 天龙八部之宿敌 — 许嵩 · 83.81 分\n3. 甲乙丙丁 (你我怎么两清) — 李佳薇 · 60.84 分\n4. Hong Kong (feat. 王菲季候风) — The Weeknd · 59.08 分\n5. 我怀念的 — 孙燕姿 · 56.50 分\n6. 恋人 — 李荣浩 · 55.06 分\n7. 我好像在哪见过你 — 薛之谦 · 53.99 分\n8. 烂奇迹 (不小心惹了上帝) — 杨羊烊 · 49.24 分\n9. 慌啥子嘛 (赵本山版) — 赵本山 · 49.12 分\n10. 雨爱 — 杨丞琳 · 46.32 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-11-16.json",
-      "date_published": "2026-11-15T18:00:34.354Z",
-      "date_modified": "2026-12-07T04:13:26.898Z",
-      "tags": [
-        "live",
-        "daily",
-        "complete"
-      ],
-      "_resonance": {
-        "kind": "daily",
-        "date": "2026-11-16",
-        "revision": "ffbc0362be867ce1173b58be5e41ba709a839dcefd77678bb2664f2b8ad000e2",
-        "methodologyVersion": "1.4",
-        "coverage": {
-          "available": 6,
-          "fresh": 6,
-          "cached": 0,
-          "expected": 6,
-          "groups": 4,
-          "groupTotal": 4,
-          "status": "complete",
-          "comparisonAvailable": true,
-          "comparisonUsesCache": false
-        },
-        "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-11-16.json"
       }
     },
     {

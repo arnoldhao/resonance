@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T12:22:03.568Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T21:42:37.948Z",
   "providerId": "kugou",
   "name": "酷狗音乐",
   "dates": [
+    "2026-12-17",
     "2026-12-16",
     "2026-12-14",
     "2026-12-13",
@@ -92,6 +93,18 @@
     "2026-09-23"
   ],
   "editions": [
+    {
+      "date": "2026-12-17",
+      "mode": "live",
+      "ingestion": "public",
+      "sourcePeriod": "2026-12-16 08:30:00",
+      "sourceUpdatedAt": null,
+      "fetchedAt": "2026-12-16T21:42:37.948Z",
+      "attemptedAt": "2026-12-16T21:42:37.948Z",
+      "collectionError": null,
+      "cacheOrigin": null,
+      "status": "ok"
+    },
     {
       "date": "2026-12-16",
       "mode": "live",

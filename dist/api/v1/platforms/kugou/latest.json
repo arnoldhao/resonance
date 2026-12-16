@@ -12,7 +12,7 @@
   "access": "官方榜单 JSON · 单次完整前 200 首（原榜 500 首）",
   "providerId": "kugou",
   "declaredCount": 500,
-  "fetchedAt": "2026-12-16T12:22:03.568Z",
+  "fetchedAt": "2026-12-16T21:42:37.948Z",
   "sourceUpdatedAt": null,
   "sourcePeriod": "2026-12-16 08:30:00",
   "entries": [
@@ -1628,10 +1628,16 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261215/20261215090405827740.jpg",
       "url": "https://www.kugou.com/song/#hash=06C6CC417FC9AF62408EE4A0254ACB9F",
       "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 47,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-16",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-16T21:42:37.948Z",
+        "previousObservedAt": "2026-12-16T12:22:03.568Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 47,
           "last_sort": 0
@@ -2390,10 +2396,16 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261215/20261215090405827740.jpg",
       "url": "https://www.kugou.com/song/#hash=5F809CD59C5A13C2412C6302C1F083F9",
       "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 69,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-16",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-16T21:42:37.948Z",
+        "previousObservedAt": "2026-12-16T12:22:03.568Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 69,
           "last_sort": 0
@@ -4204,10 +4216,16 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261215/20261215090405827740.jpg",
       "url": "https://www.kugou.com/song/#hash=C696F08E2EF3AE47792AF5FFFC50E408",
       "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 119,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-16",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-16T21:42:37.948Z",
+        "previousObservedAt": "2026-12-16T12:22:03.568Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 119,
           "last_sort": 0
@@ -6455,10 +6473,16 @@
       "artwork": "https://imge.kugou.com/stdmusic/400/20261209/20261209013105170286.jpg",
       "url": "https://www.kugou.com/song/#hash=70CBF71C2772B787898A018DD70DDB80",
       "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
+        "direction": "same",
+        "delta": 0,
+        "previousRank": 180,
+        "period": "previous-day",
+        "origin": "snapshot-comparison",
+        "comparisonDate": "2026-12-16",
+        "comparisonDepth": 200,
+        "currentObservedAt": "2026-12-16T21:42:37.948Z",
+        "previousObservedAt": "2026-12-16T12:22:03.568Z",
+        "comparisonUsesCache": false,
         "raw": {
           "sort": 180,
           "last_sort": 0
@@ -7220,7 +7244,7 @@
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-12-16T12:22:03.568Z",
+  "attemptedAt": "2026-12-16T21:42:37.948Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -7229,6 +7253,6 @@
   "scoringCount": 200,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T12:22:03.568Z"
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T21:42:37.948Z"
 }
