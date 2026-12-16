@@ -12,8 +12,8 @@
   "access": "官方 RSS · 中国区热门歌曲",
   "providerId": "apple",
   "declaredCount": 100,
-  "fetchedAt": "2026-12-15T20:19:02.243Z",
-  "sourceUpdatedAt": "2026-12-15T20:19:05.000Z",
+  "fetchedAt": "2026-12-16T12:22:03.568Z",
+  "sourceUpdatedAt": "2026-12-16T12:22:06.000Z",
   "sourcePeriod": null,
   "entries": [
     {
@@ -63,29 +63,6 @@
       "songId": "86c4b8b6e1c2bcf8d9bd"
     },
     {
-      "sourceId": "913803072",
-      "title": "Love Options",
-      "artists": [
-        "BESTie"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/love-options/913802950?i=913803072",
-      "rank": 3,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "778b1f5c071aea7c1e2e"
-    },
-    {
       "sourceId": "536115199",
       "title": "搁浅",
       "artists": [
@@ -94,7 +71,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%90%81%E6%B5%85/536114662?i=536115199",
-      "rank": 4,
+      "rank": 3,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -109,29 +86,6 @@
       "songId": "f6f657a1b486aa9826b3"
     },
     {
-      "sourceId": "536009644",
-      "title": "发如雪",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/35/ad/9e35ad1e-749e-75b6-0539-1e80cea1817b/JAY11.jpg/100x109bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%8F%91%E5%A6%82%E9%9B%AA/536009641?i=536009644",
-      "rank": 5,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "5dd6817b1effe50d2027"
-    },
-    {
       "sourceId": "536115195",
       "title": "七里香",
       "artists": [
@@ -140,7 +94,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
       "url": "https://music.apple.com/cn/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195",
-      "rank": 6,
+      "rank": 4,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -153,6 +107,52 @@
         "items": []
       },
       "songId": "05db1463ac4d3768c09b"
+    },
+    {
+      "sourceId": "913803072",
+      "title": "Love Options",
+      "artists": [
+        "BESTie"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/love-options/913802950?i=913803072",
+      "rank": 5,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "778b1f5c071aea7c1e2e"
+    },
+    {
+      "sourceId": "536009644",
+      "title": "发如雪",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/35/ad/9e35ad1e-749e-75b6-0539-1e80cea1817b/JAY11.jpg/100x109bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%8F%91%E5%A6%82%E9%9B%AA/536009641?i=536009644",
+      "rank": 6,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "5dd6817b1effe50d2027"
     },
     {
       "sourceId": "905226305",
@@ -178,6 +178,29 @@
       "songId": "8c0daa3d1077edcbc6c8"
     },
     {
+      "sourceId": "1806248202",
+      "title": "尘埃",
+      "artists": [
+        "王菲"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/a3/ac/f9a3acd3-252b-e9b6-34a5-02e5f3948b12/704537426028.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%B0%98%E5%9F%83/1806248200?i=1806248202",
+      "rank": 8,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "7bc5d0b406e8171e78d0"
+    },
+    {
       "sourceId": "587743637",
       "title": "明明就",
       "artists": [
@@ -186,7 +209,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/81/83/e6/8183e6c0-7137-7009-347e-326b53cb4a3b/2000x2000pix.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%98%8E%E6%98%8E%E5%B0%B1/587743633?i=587743637",
-      "rank": 8,
+      "rank": 9,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -209,7 +232,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/4a/77/be4a7730-c144-a39e-c7b6-9d26ea0ebff3/1400X1400.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%88%B1%E9%94%99/1134344345?i=1134344911",
-      "rank": 9,
+      "rank": 10,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -232,7 +255,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
       "url": "https://music.apple.com/cn/album/%E8%8A%B1%E6%B5%B7/1624000713?i=1624001317",
-      "rank": 10,
+      "rank": 11,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -255,7 +278,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/f2/f0/a4f2f0d4-cc80-d1a0-7f20-a0cc842a523c/JAY.jpg/100x115bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%88%B1%E5%9C%A8%E8%A5%BF%E5%85%83%E5%89%8D/535739206?i=535739349",
-      "rank": 11,
+      "rank": 12,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -278,7 +301,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/0f/99/a7/mzi.zsimusvk.jpg/100x89bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%BC%80%E5%A7%8B%E6%87%82%E4%BA%86/298837646?i=298837675",
-      "rank": 12,
+      "rank": 13,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -301,7 +324,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/35/ad/9e35ad1e-749e-75b6-0539-1e80cea1817b/JAY11.jpg/100x109bb.jpg",
       "url": "https://music.apple.com/cn/album/%E4%B8%80%E8%B7%AF%E5%90%91%E5%8C%97-bonus-track/536009641?i=536009753",
-      "rank": 13,
+      "rank": 14,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -324,7 +347,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/a5/52/85a55237-6d96-a656-21cf-715b72be15a9/cover.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AF%BE-with-%E6%9D%A8%E7%91%9E%E4%BB%A3/1336404440?i=1336404847",
-      "rank": 14,
+      "rank": 15,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -347,7 +370,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324",
-      "rank": 15,
+      "rank": 16,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -370,7 +393,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b2/81/0bb281a4-14af-a403-4af4-c39aa3f0d872/ticket.kusbehtm.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414",
-      "rank": 16,
+      "rank": 17,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -393,7 +416,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bf/f0/11/bff01142-f4f0-f9c4-f497-007f43e42783/BD0018-_-_Fall_In_Love_Songs.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%83%85%E6%AD%8C/1095630068?i=1095630246",
-      "rank": 17,
+      "rank": 18,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -408,15 +431,15 @@
       "songId": "0547bcb2d1b36134ce08"
     },
     {
-      "sourceId": "536009642",
-      "title": "夜曲",
+      "sourceId": "6843855163",
+      "title": "嗯",
       "artists": [
-        "周杰伦"
+        "王菲"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/35/ad/9e35ad1e-749e-75b6-0539-1e80cea1817b/JAY11.jpg/100x109bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%A4%9C%E6%9B%B2/536009641?i=536009642",
-      "rank": 18,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%97%AF/6843855160?i=6843855163",
+      "rank": 19,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -428,7 +451,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "9f7fea265f04bf1dd969"
+      "songId": "15515e96cc4b888bcdfa"
     },
     {
       "sourceId": "1579903651",
@@ -439,7 +462,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/d7/2a/35d72a0a-7e0c-fc2d-b2da-4bd030219997/190296501159.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%89%B9%E5%88%AB%E7%9A%84%E4%BA%BA/1579903639?i=1579903651",
-      "rank": 19,
+      "rank": 20,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -454,6 +477,29 @@
       "songId": "800b0aab3d68808e892e"
     },
     {
+      "sourceId": "536009642",
+      "title": "夜曲",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/35/ad/9e35ad1e-749e-75b6-0539-1e80cea1817b/JAY11.jpg/100x109bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%A4%9C%E6%9B%B2/536009641?i=536009642",
+      "rank": 21,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "9f7fea265f04bf1dd969"
+    },
+    {
       "sourceId": "905206660",
       "title": "爱我还是他",
       "artists": [
@@ -462,7 +508,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/ad/e7/feade7c8-826b-0379-fbf4-e59606db8e4c/825646245406.jpg/100x115bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%88%B1%E6%88%91%E8%BF%98%E6%98%AF%E4%BB%96/905206649?i=905206660",
-      "rank": 20,
+      "rank": 22,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -485,52 +531,6 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/c8/a1/96c8a1d8-8077-b8a7-8600-80b2abf1fe20/JAY.jpg/100x113bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%8D%8A%E5%B2%9B%E9%93%81%E7%9B%92/536161722?i=536162079",
-      "rank": 21,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "d0fcaedec624b497406f"
-    },
-    {
-      "sourceId": "6820428730",
-      "title": "NEON",
-      "artists": [
-        "A2O & A2O LITE"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/neon/6820428726?i=6820428730",
-      "rank": 22,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "e1244c31f553568a40f7"
-    },
-    {
-      "sourceId": "6771326799",
-      "title": "那天下雨了",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/56/90/ce5690ac-67d8-49e7-b047-a01afacfd1d2/4000x4000_fa.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86/6771326786?i=6771326799",
       "rank": 23,
       "sourceMovement": {
         "direction": "unknown",
@@ -543,7 +543,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "671d08976b56470bbd3e"
+      "songId": "d0fcaedec624b497406f"
     },
     {
       "sourceId": "1443352465",
@@ -569,6 +569,52 @@
       "songId": "3f569ffa0f9c22e7cf2d"
     },
     {
+      "sourceId": "6771326799",
+      "title": "那天下雨了",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/56/90/ce5690ac-67d8-49e7-b047-a01afacfd1d2/4000x4000_fa.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86/6771326786?i=6771326799",
+      "rank": 25,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "671d08976b56470bbd3e"
+    },
+    {
+      "sourceId": "6820428730",
+      "title": "NEON",
+      "artists": [
+        "A2O & A2O LITE"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/9c/af/479caf36-9941-3b8e-51f5-98e761463502/888272190403_Cover.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/neon/6820428726?i=6820428730",
+      "rank": 26,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "e1244c31f553568a40f7"
+    },
+    {
       "sourceId": "6769327013",
       "title": "玻璃",
       "artists": [
@@ -577,7 +623,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/1a/be/1c1abe3a-2eb6-216c-9040-797bb98464d1/827568024145.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%8E%BB%E7%92%83/6769327003?i=6769327013",
-      "rank": 25,
+      "rank": 27,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -592,6 +638,29 @@
       "songId": "6fc75d05e1e3314a888e"
     },
     {
+      "sourceId": "542922095",
+      "title": "十年",
+      "artists": [
+        "陈奕迅"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/e6/66/56e6661d-e570-782f-fbc8-e7b12e38f1a7/EEG3035V1-_-.jpg/100x114bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%8D%81%E5%B9%B4/542922079?i=542922095",
+      "rank": 28,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "a4fe35e43ba7b8f1f9f8"
+    },
+    {
       "sourceId": "1053567928",
       "title": "多远都要在一起",
       "artists": [
@@ -600,7 +669,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/bb/c7/55bbc782-299e-7f24-bc4a-ae129e6d8030/mzm.rpqttxch.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%A4%9A%E8%BF%9C%E9%83%BD%E8%A6%81%E5%9C%A8%E4%B8%80%E8%B5%B7/1053567923?i=1053567928",
-      "rank": 26,
+      "rank": 29,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -615,6 +684,52 @@
       "songId": "42e486853e2871a39a53"
     },
     {
+      "sourceId": "1118757877",
+      "title": "告白气球",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83/1118757859?i=1118757877",
+      "rank": 30,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "f3de5361714d7b05d57f"
+    },
+    {
+      "sourceId": "6843855164",
+      "title": "嘿",
+      "artists": [
+        "王菲"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%98%BF/6843855160?i=6843855164",
+      "rank": 31,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "63a76ae8a9588bb55fee"
+    },
+    {
       "sourceId": "535739351",
       "title": "简单爱",
       "artists": [
@@ -623,7 +738,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/f2/f0/a4f2f0d4-cc80-d1a0-7f20-a0cc842a523c/JAY.jpg/100x115bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%AE%80%E5%8D%95%E7%88%B1/535739206?i=535739351",
-      "rank": 27,
+      "rank": 32,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -646,7 +761,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/26/4d/41264d25-c463-6870-0462-4556e91e17e5/196871647434.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%94%AF%E4%B8%80/1717030435?i=1717030438",
-      "rank": 28,
+      "rank": 33,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -661,98 +776,6 @@
       "songId": "44a84462f6a0527b7c01"
     },
     {
-      "sourceId": "1118757877",
-      "title": "告白气球",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83/1118757859?i=1118757877",
-      "rank": 29,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "f3de5361714d7b05d57f"
-    },
-    {
-      "sourceId": "542922095",
-      "title": "十年",
-      "artists": [
-        "陈奕迅"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/e6/66/56e6661d-e570-782f-fbc8-e7b12e38f1a7/EEG3035V1-_-.jpg/100x114bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%8D%81%E5%B9%B4/542922079?i=542922095",
-      "rank": 30,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "a4fe35e43ba7b8f1f9f8"
-    },
-    {
-      "sourceId": "6819551082",
-      "title": "DEPENDS",
-      "artists": [
-        "XG"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/85/52/84855254-f857-8155-a5c4-8520d313663e/ANTCD-A0000021223.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/depends/6819551081?i=6819551082",
-      "rank": 31,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "cde05086c91223e978b8"
-    },
-    {
-      "sourceId": "280911996",
-      "title": "遇见",
-      "artists": [
-        "孙燕姿"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/15/ca/82/mzi.fsgrhyyg.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E9%81%87%E8%A7%81/280911988?i=280911996",
-      "rank": 32,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "4a3eddf0605cf5c78d0b"
-    },
-    {
       "sourceId": "1871400641",
       "title": "关键词",
       "artists": [
@@ -761,29 +784,6 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d8/71/3dd8711e-41ec-29ee-72b6-0a2a480031d0/4711720281483.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%85%B3%E9%94%AE%E8%AF%8D/1871400633?i=1871400641",
-      "rank": 33,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "c578a94d6a0a7f4ce1d0"
-    },
-    {
-      "sourceId": "347295290",
-      "title": "雨爱",
-      "artists": [
-        "杨丞琳"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/bc/e0/e5/mzi.mzfgcpgj.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E9%9B%A8%E7%88%B1/347295255?i=347295290",
       "rank": 34,
       "sourceMovement": {
         "direction": "unknown",
@@ -796,7 +796,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "61c8815b55293dd4a3cd"
+      "songId": "c578a94d6a0a7f4ce1d0"
     },
     {
       "sourceId": "1528146380",
@@ -845,6 +845,75 @@
       "songId": "6e468d40aa9e2af201df"
     },
     {
+      "sourceId": "280911996",
+      "title": "遇见",
+      "artists": [
+        "孙燕姿"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/15/ca/82/mzi.fsgrhyyg.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%81%87%E8%A7%81/280911988?i=280911996",
+      "rank": 37,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "4a3eddf0605cf5c78d0b"
+    },
+    {
+      "sourceId": "6819551082",
+      "title": "DEPENDS",
+      "artists": [
+        "XG"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/85/52/84855254-f857-8155-a5c4-8520d313663e/ANTCD-A0000021223.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/depends/6819551081?i=6819551082",
+      "rank": 38,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "cde05086c91223e978b8"
+    },
+    {
+      "sourceId": "347295290",
+      "title": "雨爱",
+      "artists": [
+        "杨丞琳"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/bc/e0/e5/mzi.mzfgcpgj.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%9B%A8%E7%88%B1/347295255?i=347295290",
+      "rank": 39,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "61c8815b55293dd4a3cd"
+    },
+    {
       "sourceId": "1752810526",
       "title": "恋人",
       "artists": [
@@ -853,7 +922,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/96/d6/4d96d6ea-0181-fd91-9fa0-6f102bd5c7dc/196872225358.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%81%8B%E4%BA%BA/1752810525?i=1752810526",
-      "rank": 37,
+      "rank": 40,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -868,15 +937,15 @@
       "songId": "1c4e1a4066e20511f7ab"
     },
     {
-      "sourceId": "587743642",
-      "title": "红尘客栈",
+      "sourceId": "547173705",
+      "title": "说谎",
       "artists": [
-        "周杰伦"
+        "林宥嘉"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/81/83/e6/8183e6c0-7137-7009-347e-326b53cb4a3b/2000x2000pix.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E7%BA%A2%E5%B0%98%E5%AE%A2%E6%A0%88/587743633?i=587743642",
-      "rank": 38,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/e5/9b/57e59bd6-3564-e4c4-1add-e3dbbf4d8ab1/asset.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E8%AF%B4%E8%B0%8E/547158777?i=547173705",
+      "rank": 41,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -888,7 +957,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "b399d1f14dbd73d2a91d"
+      "songId": "29fd1faada25a4800ddd"
     },
     {
       "sourceId": "1118757873",
@@ -899,7 +968,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/28/f4/5828f491-62ab-61b6-25b4-23838e4f1dcf/dj.sxbqzong.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E4%B8%8D%E8%AF%A5-with-%E5%BC%A0%E6%83%A0%E5%A6%B9/1118757859?i=1118757873",
-      "rank": 39,
+      "rank": 42,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -914,6 +983,75 @@
       "songId": "290926085fb84950c505"
     },
     {
+      "sourceId": "587743642",
+      "title": "红尘客栈",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/81/83/e6/8183e6c0-7137-7009-347e-326b53cb4a3b/2000x2000pix.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E7%BA%A2%E5%B0%98%E5%AE%A2%E6%A0%88/587743633?i=587743642",
+      "rank": 43,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "b399d1f14dbd73d2a91d"
+    },
+    {
+      "sourceId": "744963040",
+      "title": "你就不要想起我",
+      "artists": [
+        "田馥甄"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
+      "rank": 44,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "27a7870e4fc6745739a9"
+    },
+    {
+      "sourceId": "1443783507",
+      "title": "孤独患者",
+      "artists": [
+        "陈奕迅"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/2c/29/a12c2947-faea-f1c4-24e0-6612fc50ea13/00602488980715.rgb.jpg/100x142bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%AD%A4%E7%8B%AC%E6%82%A3%E8%80%85/1443783500?i=1443783507",
+      "rank": 45,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "9651874a04929a16a62e"
+    },
+    {
       "sourceId": "6763656876",
       "title": "hate that i made you love me",
       "artists": [
@@ -922,7 +1060,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/hate-that-i-made-you-love-me/1895420989?i=6763656876",
-      "rank": 40,
+      "rank": 46,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -945,7 +1083,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/2d/dd/532dddf0-87d7-b9eb-7d8b-4eb194c84252/asset.jpg/100x133bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7/536247746?i=536248196",
-      "rank": 41,
+      "rank": 47,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -960,15 +1098,15 @@
       "songId": "e52a3f950251fb45a8c7"
     },
     {
-      "sourceId": "547173705",
-      "title": "说谎",
+      "sourceId": "6843855166",
+      "title": "雾",
       "artists": [
-        "林宥嘉"
+        "王菲"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/e5/9b/57e59bd6-3564-e4c4-1add-e3dbbf4d8ab1/asset.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E8%AF%B4%E8%B0%8E/547158777?i=547173705",
-      "rank": 42,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%9B%BE/6843855160?i=6843855166",
+      "rank": 48,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -980,30 +1118,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "29fd1faada25a4800ddd"
-    },
-    {
-      "sourceId": "1443783507",
-      "title": "孤独患者",
-      "artists": [
-        "陈奕迅"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/2c/29/a12c2947-faea-f1c4-24e0-6612fc50ea13/00602488980715.rgb.jpg/100x142bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%AD%A4%E7%8B%AC%E6%82%A3%E8%80%85/1443783500?i=1443783507",
-      "rank": 43,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "9651874a04929a16a62e"
+      "songId": "b3167c4dd8c0230907d6"
     },
     {
       "sourceId": "1788007696",
@@ -1014,7 +1129,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/5a/1b/575a1bc9-ca86-7549-e873-b55663ba6276/4711508105925.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%8F%AF%E6%83%9C%E6%B2%A1%E5%A6%82%E6%9E%9C/1788007687?i=1788007696",
-      "rank": 44,
+      "rank": 49,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1029,29 +1144,6 @@
       "songId": "35305a9c6b838e4c4af4"
     },
     {
-      "sourceId": "744963040",
-      "title": "你就不要想起我",
-      "artists": [
-        "田馥甄"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/12/31/75/123175fd-d416-da11-ea2f-39a5b113c3f8/dj.zyncqluo.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E4%BD%A0%E5%B0%B1%E4%B8%8D%E8%A6%81%E6%83%B3%E8%B5%B7%E6%88%91/744962939?i=744963040",
-      "rank": 45,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "27a7870e4fc6745739a9"
-    },
-    {
       "sourceId": "1071753628",
       "title": "江南",
       "artists": [
@@ -1060,7 +1152,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/9b/98/eb/9b98ebae-69b1-8009-678c-65e94124e0a8/dj.cqtiyqmo.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%B1%9F%E5%8D%97/1071753622?i=1071753628",
-      "rank": 46,
+      "rank": 50,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1075,29 +1167,6 @@
       "songId": "9bf2b492e5c0e3e66c28"
     },
     {
-      "sourceId": "1624001320",
-      "title": "兰亭序",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%85%B0%E4%BA%AD%E5%BA%8F/1624000713?i=1624001320",
-      "rank": 47,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "1cedca71f4d8f7b581fd"
-    },
-    {
       "sourceId": "220365871",
       "title": "爱爱爱",
       "artists": [
@@ -1106,7 +1175,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/d0/e5/mzi.kdgffvqb.jpg/100x110bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%88%B1%E7%88%B1%E7%88%B1/220365864?i=220365871",
-      "rank": 48,
+      "rank": 51,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1121,38 +1190,15 @@
       "songId": "61736a45d949e38e4581"
     },
     {
-      "sourceId": "1440650961",
-      "title": "Beauty and a Beat (feat. Nicki Minaj)",
-      "artists": [
-        "Justin Bieber"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961",
-      "rank": 49,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "70dd966cdd63e3d26e31"
-    },
-    {
-      "sourceId": "536162080",
-      "title": "暗号",
+      "sourceId": "1624001320",
+      "title": "兰亭序",
       "artists": [
         "周杰伦"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/c8/a1/96c8a1d8-8077-b8a7-8600-80b2abf1fe20/JAY.jpg/100x113bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E6%9A%97%E5%8F%B7/536161722?i=536162080",
-      "rank": 50,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%85%B0%E4%BA%AD%E5%BA%8F/1624000713?i=1624001320",
+      "rank": 52,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1164,7 +1210,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "a95925ccd111b43522ba"
+      "songId": "1cedca71f4d8f7b581fd"
     },
     {
       "sourceId": "1443352455",
@@ -1175,7 +1221,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%B7%98%E6%B1%B0/1443352354?i=1443352455",
-      "rank": 51,
+      "rank": 53,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1190,15 +1236,15 @@
       "songId": "b7d70fa2b5a824eeae69"
     },
     {
-      "sourceId": "535791118",
-      "title": "反方向的钟",
+      "sourceId": "965771855",
+      "title": "红豆",
       "artists": [
-        "周杰伦"
+        "王菲"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/4c/f3/604cf3da-2be3-f55e-9b6d-cf0792d9d870/JAY.jpg/100x114bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%8F%8D%E6%96%B9%E5%90%91%E7%9A%84%E9%92%9F/535790918?i=535791118",
-      "rank": 52,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/0e/51/580e517e-69a0-decc-96a4-b39fee54945c/Untitled.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E7%BA%A2%E8%B1%86/965771664?i=965771855",
+      "rank": 54,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1210,7 +1256,53 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "99eb15ea47e90f3b5755"
+      "songId": "3cc191ffb3899152f802"
+    },
+    {
+      "sourceId": "1440650961",
+      "title": "Beauty and a Beat (feat. Nicki Minaj)",
+      "artists": [
+        "Justin Bieber"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961",
+      "rank": 55,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "70dd966cdd63e3d26e31"
+    },
+    {
+      "sourceId": "6843855230",
+      "title": "不无非",
+      "artists": [
+        "王菲"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E4%B8%8D%E6%97%A0%E9%9D%9E/6843855160?i=6843855230",
+      "rank": 56,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "b30051009c0058720187"
     },
     {
       "sourceId": "1682208067",
@@ -1221,7 +1313,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/28/54/c1/2854c169-bbd6-8625-d0c5-d00027ab781b/4711099723065.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%84%BF%E4%B8%8E%E6%84%81/1682208066?i=1682208067",
-      "rank": 53,
+      "rank": 57,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1236,6 +1328,29 @@
       "songId": "b4361e58e0661faae1fe"
     },
     {
+      "sourceId": "1722205331",
+      "title": "忽然之间",
+      "artists": [
+        "莫文蔚"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/eb/22/39/eb223900-0182-c49c-6c82-ee342cbd6c22/4710149707703_cover.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%BF%BD%E7%84%B6%E4%B9%8B%E9%97%B4/1722205323?i=1722205331",
+      "rank": 58,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "92e822a313a659b1836e"
+    },
+    {
       "sourceId": "1097016179",
       "title": "会呼吸的痛",
       "artists": [
@@ -1244,7 +1359,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c4/6c/9f/c46c9ffa-dffd-37d9-8bd7-129b24f880ba/BD0009-_-_J_ADORE.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E4%BC%9A%E5%91%BC%E5%90%B8%E7%9A%84%E7%97%9B/1097016060?i=1097016179",
-      "rank": 54,
+      "rank": 59,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1267,7 +1382,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/81/cc/52/81cc5224-3ace-5e3c-468a-17b4b71da831/dj.aqolbuce.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E9%98%B4%E5%A4%A9/200469374?i=200473135",
-      "rank": 55,
+      "rank": 60,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1282,15 +1397,15 @@
       "songId": "5641582cb246b3774f24"
     },
     {
-      "sourceId": "541857036",
-      "title": "天黑黑",
+      "sourceId": "536162080",
+      "title": "暗号",
       "artists": [
-        "孙燕姿"
+        "周杰伦"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/91/d7/8a91d731-cdb1-01b5-17a9-c88cf66d6e01/5050466855725.jpg/100x90bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%A4%A9%E9%BB%91%E9%BB%91/541856819?i=541857036",
-      "rank": 56,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/c8/a1/96c8a1d8-8077-b8a7-8600-80b2abf1fe20/JAY.jpg/100x113bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E6%9A%97%E5%8F%B7/536161722?i=536162080",
+      "rank": 61,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1302,7 +1417,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "497492be54d23050e871"
+      "songId": "a95925ccd111b43522ba"
     },
     {
       "sourceId": "1871400637",
@@ -1313,7 +1428,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d8/71/3dd8711e-41ec-29ee-72b6-0a2a480031d0/4711720281483.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E4%B8%8D%E4%B8%BA%E8%B0%81%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C/1871400633?i=1871400637",
-      "rank": 57,
+      "rank": 62,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1328,6 +1443,52 @@
       "songId": "5eb136a4d9f6210cc870"
     },
     {
+      "sourceId": "541857036",
+      "title": "天黑黑",
+      "artists": [
+        "孙燕姿"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/91/d7/8a91d731-cdb1-01b5-17a9-c88cf66d6e01/5050466855725.jpg/100x90bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%A4%A9%E9%BB%91%E9%BB%91/541856819?i=541857036",
+      "rank": 63,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "497492be54d23050e871"
+    },
+    {
+      "sourceId": "535791118",
+      "title": "反方向的钟",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/4c/f3/604cf3da-2be3-f55e-9b6d-cf0792d9d870/JAY.jpg/100x114bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%8F%8D%E6%96%B9%E5%90%91%E7%9A%84%E9%92%9F/535790918?i=535791118",
+      "rank": 64,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "99eb15ea47e90f3b5755"
+    },
+    {
       "sourceId": "1442913348",
       "title": "最佳损友",
       "artists": [
@@ -1336,7 +1497,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a4/fa/86/a4fa86d6-c23a-c37f-1251-00376ff144cd/00602498378830.rgb.jpg/100x99bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%9C%80%E4%BD%B3%E6%8D%9F%E5%8F%8B/1442912707?i=1442913348",
-      "rank": 58,
+      "rank": 65,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1351,52 +1512,6 @@
       "songId": "a6d0352a195f1557130d"
     },
     {
-      "sourceId": "1531323101",
-      "title": "交换余生",
-      "artists": [
-        "林俊杰"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8d/dd/ce/8dddceba-2a33-d936-680d-eb7c32aa54c6/190295140731.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E4%BA%A4%E6%8D%A2%E4%BD%99%E7%94%9F/1531323100?i=1531323101",
-      "rank": 59,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "396e8435ed98bb16452d"
-    },
-    {
-      "sourceId": "1443346107",
-      "title": "富士山下",
-      "artists": [
-        "陈奕迅"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/d3/57/44d35752-0906-6a22-ebc4-32d9553fa0fb/00602517176997.rgb.jpg/100x93bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E4%B8%8B/1443345687?i=1443346107",
-      "rank": 60,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "1637db17294d398b3b6b"
-    },
-    {
       "sourceId": "1624001319",
       "title": "说好的幸福呢",
       "artists": [
@@ -1405,7 +1520,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
       "url": "https://music.apple.com/cn/album/%E8%AF%B4%E5%A5%BD%E7%9A%84%E5%B9%B8%E7%A6%8F%E5%91%A2/1624000713?i=1624001319",
-      "rank": 61,
+      "rank": 66,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1420,15 +1535,38 @@
       "songId": "06fdf66e8285062d5222"
     },
     {
-      "sourceId": "965771855",
-      "title": "红豆",
+      "sourceId": "1531323101",
+      "title": "交换余生",
+      "artists": [
+        "林俊杰"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8d/dd/ce/8dddceba-2a33-d936-680d-eb7c32aa54c6/190295140731.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E4%BA%A4%E6%8D%A2%E4%BD%99%E7%94%9F/1531323100?i=1531323101",
+      "rank": 67,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "396e8435ed98bb16452d"
+    },
+    {
+      "sourceId": "6843855165",
+      "title": "Interlude 1",
       "artists": [
         "王菲"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/0e/51/580e517e-69a0-decc-96a4-b39fee54945c/Untitled.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E7%BA%A2%E8%B1%86/965771664?i=965771855",
-      "rank": 62,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/interlude-1/6843855160?i=6843855165",
+      "rank": 68,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1440,18 +1578,18 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "3cc191ffb3899152f802"
+      "songId": "5759a74a3cbb9606a213"
     },
     {
-      "sourceId": "536248201",
-      "title": "我落泪 . 情绪零碎",
+      "sourceId": "1443346107",
+      "title": "富士山下",
       "artists": [
-        "周杰伦"
+        "陈奕迅"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/2d/dd/532dddf0-87d7-b9eb-7d8b-4eb194c84252/asset.jpg/100x133bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E6%88%91%E8%90%BD%E6%B3%AA-%E6%83%85%E7%BB%AA%E9%9B%B6%E7%A2%8E/536247746?i=536248201",
-      "rank": 63,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/d3/57/44d35752-0906-6a22-ebc4-32d9553fa0fb/00602517176997.rgb.jpg/100x93bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E4%B8%8B/1443345687?i=1443346107",
+      "rank": 69,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1463,30 +1601,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "9e7bc83df3faa0a5cf46"
-    },
-    {
-      "sourceId": "1722205331",
-      "title": "忽然之间",
-      "artists": [
-        "莫文蔚"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/eb/22/39/eb223900-0182-c49c-6c82-ee342cbd6c22/4710149707703_cover.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%BF%BD%E7%84%B6%E4%B9%8B%E9%97%B4/1722205323?i=1722205331",
-      "rank": 64,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "92e822a313a659b1836e"
+      "songId": "1637db17294d398b3b6b"
     },
     {
       "sourceId": "152197590",
@@ -1497,7 +1612,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3c/a2/21/3ca22123-14d6-57f4-9e52-aa4573a05b07/mzm.clkcarof.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%A4%AA%E8%81%AA%E6%98%8E/152197399?i=152197590",
-      "rank": 65,
+      "rank": 70,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1512,144 +1627,6 @@
       "songId": "66763f0406bfd0290606"
     },
     {
-      "sourceId": "1480230401",
-      "title": "说好不哭",
-      "artists": [
-        "周杰伦 & 五月天 阿信"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/61/e0/8961e064-110e-e5fc-e531-3719bc4224c0/wont_cry.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD/1480230399?i=1480230401",
-      "rank": 66,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "6bb1363ab6147c14d09e"
-    },
-    {
-      "sourceId": "1071506933",
-      "title": "一眼万年",
-      "artists": [
-        "林俊杰"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/55/6d/4f556da8-f58c-982d-6dd9-3515d33b354f/mzm.awewpcjt.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E4%B8%80%E7%9C%BC%E4%B8%87%E5%B9%B4/1071506928?i=1071506933",
-      "rank": 67,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "d73266fb90f6a9e901a7"
-    },
-    {
-      "sourceId": "6842293487",
-      "title": "我不难过",
-      "artists": [
-        "李荣浩"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/91/0e/34910e9c-40d6-0aea-6a35-050f861aa43f/1200220581672.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87/6842293486?i=6842293487",
-      "rank": 68,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "c0a308b7c67257d4ca15"
-    },
-    {
-      "sourceId": "536285261",
-      "title": "退后",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6a/a3/8d/6aa38da9-3fc1-427c-59a7-fcd0cf21832d/JAY.jpg/100x134bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E9%80%80%E5%90%8E/536285027?i=536285261",
-      "rank": 69,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "c09bcca2553f615603b3"
-    },
-    {
-      "sourceId": "536030695",
-      "title": "青花瓷",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/83/7f/b8837f2a-324a-f6ad-ff5a-0805e9210181/JAY.jpg/100x134bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E9%9D%92%E8%8A%B1%E7%93%B7/536030690?i=536030695",
-      "rank": 70,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "e243a6b6f1ecd8ef4783"
-    },
-    {
-      "sourceId": "1463501764",
-      "title": "季候风",
-      "artists": [
-        "王菲"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/af/27/64/af276484-cb7a-b6ab-f937-6809c6ccfb16/06UMGIM27796.rgb.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%AD%A3%E5%80%99%E9%A3%8E/1463501453?i=1463501764",
-      "rank": 71,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "7407243b4cef78bd77c6"
-    },
-    {
       "sourceId": "1694849138",
       "title": "修炼爱情",
       "artists": [
@@ -1658,7 +1635,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/86/80/48/86804834-eb90-62a1-2170-cd96f9963cac/4711099729722.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E4%BF%AE%E7%82%BC%E7%88%B1%E6%83%85/1694849133?i=1694849138",
-      "rank": 72,
+      "rank": 71,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1673,6 +1650,52 @@
       "songId": "f0666b46e4eb5027ba8e"
     },
     {
+      "sourceId": "536248201",
+      "title": "我落泪 . 情绪零碎",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/2d/dd/532dddf0-87d7-b9eb-7d8b-4eb194c84252/asset.jpg/100x133bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E6%88%91%E8%90%BD%E6%B3%AA-%E6%83%85%E7%BB%AA%E9%9B%B6%E7%A2%8E/536247746?i=536248201",
+      "rank": 72,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "9e7bc83df3faa0a5cf46"
+    },
+    {
+      "sourceId": "1071506933",
+      "title": "一眼万年",
+      "artists": [
+        "林俊杰"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/55/6d/4f556da8-f58c-982d-6dd9-3515d33b354f/mzm.awewpcjt.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E4%B8%80%E7%9C%BC%E4%B8%87%E5%B9%B4/1071506928?i=1071506933",
+      "rank": 73,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "d73266fb90f6a9e901a7"
+    },
+    {
       "sourceId": "1134353955",
       "title": "大城小爱",
       "artists": [
@@ -1681,7 +1704,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/82/88/f98288eb-ea32-6c8c-7919-357c31a4b437/1400X1400.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%A4%A7%E5%9F%8E%E5%B0%8F%E7%88%B1/1134353291?i=1134353955",
-      "rank": 73,
+      "rank": 74,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1696,37 +1719,14 @@
       "songId": "2daffdc9968a6962c754"
     },
     {
-      "sourceId": "535824741",
-      "title": "你听得到",
+      "sourceId": "1480230401",
+      "title": "说好不哭",
       "artists": [
-        "周杰伦"
+        "周杰伦 & 五月天 阿信"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E4%BD%A0%E5%90%AC%E5%BE%97%E5%88%B0/535824731?i=535824741",
-      "rank": 74,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "41ba7bfd5f377cd60065"
-    },
-    {
-      "sourceId": "1692291089",
-      "title": "勇气",
-      "artists": [
-        "梁静茹"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/d7/93/55d793f9-1cbd-51d2-780a-b14b085111d0/4710149701770_cover.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%8B%87%E6%B0%94/1692291088?i=1692291089",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/61/e0/8961e064-110e-e5fc-e531-3719bc4224c0/wont_cry.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD/1480230399?i=1480230401",
       "rank": 75,
       "sourceMovement": {
         "direction": "unknown",
@@ -1739,53 +1739,7 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "301be28bf32a05037ce8"
-    },
-    {
-      "sourceId": "1443375474",
-      "title": "葡萄成熟时",
-      "artists": [
-        "陈奕迅"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/52/5c/62525cbe-f9cd-90ee-820e-db3f75d29c80/00602498308905.rgb.jpg/100x89bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6/1443374875?i=1443375474",
-      "rank": 76,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "b4c9cf11053b320b9e7a"
-    },
-    {
-      "sourceId": "535391944",
-      "title": "下一个天亮",
-      "artists": [
-        "郭静"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/49/46/054946ac-9e38-f5b0-9778-cbcd4d844687/4717398702336.jpg/100x115bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%A4%A9%E4%BA%AE/535391943?i=535391944",
-      "rank": 77,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "624064ca2d176aa7abf0"
+      "songId": "6bb1363ab6147c14d09e"
     },
     {
       "sourceId": "1071506929",
@@ -1796,7 +1750,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/55/6d/4f556da8-f58c-982d-6dd9-3515d33b354f/mzm.awewpcjt.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E5%A5%B9%E8%AF%B4/1071506928?i=1071506929",
-      "rank": 78,
+      "rank": 76,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1811,6 +1765,121 @@
       "songId": "75914ef9a55f0bc266f4"
     },
     {
+      "sourceId": "1692291089",
+      "title": "勇气",
+      "artists": [
+        "梁静茹"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/55/d7/93/55d793f9-1cbd-51d2-780a-b14b085111d0/4710149701770_cover.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%8B%87%E6%B0%94/1692291088?i=1692291089",
+      "rank": 77,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "301be28bf32a05037ce8"
+    },
+    {
+      "sourceId": "536030695",
+      "title": "青花瓷",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/83/7f/b8837f2a-324a-f6ad-ff5a-0805e9210181/JAY.jpg/100x134bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%9D%92%E8%8A%B1%E7%93%B7/536030690?i=536030695",
+      "rank": 78,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "e243a6b6f1ecd8ef4783"
+    },
+    {
+      "sourceId": "6843855169",
+      "title": "亲爱",
+      "artists": [
+        "王菲"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E4%BA%B2%E7%88%B1/6843855160?i=6843855169",
+      "rank": 79,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "53177f48672b77a53d12"
+    },
+    {
+      "sourceId": "1443375474",
+      "title": "葡萄成熟时",
+      "artists": [
+        "陈奕迅"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/52/5c/62525cbe-f9cd-90ee-820e-db3f75d29c80/00602498308905.rgb.jpg/100x89bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6/1443374875?i=1443375474",
+      "rank": 80,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "b4c9cf11053b320b9e7a"
+    },
+    {
+      "sourceId": "536285261",
+      "title": "退后",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6a/a3/8d/6aa38da9-3fc1-427c-59a7-fcd0cf21832d/JAY.jpg/100x134bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%80%80%E5%90%8E/536285027?i=536285261",
+      "rank": 81,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "c09bcca2553f615603b3"
+    },
+    {
       "sourceId": "536009751",
       "title": "珊瑚海 (feat. 梁心颐)",
       "artists": [
@@ -1819,7 +1888,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/35/ad/9e35ad1e-749e-75b6-0539-1e80cea1817b/JAY11.jpg/100x109bb.jpg",
       "url": "https://music.apple.com/cn/album/%E7%8F%8A%E7%91%9A%E6%B5%B7-feat-%E6%A2%81%E5%BF%83%E9%A2%90/536009641?i=536009751",
-      "rank": 79,
+      "rank": 82,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1834,52 +1903,6 @@
       "songId": "2c5973d8e56a4b1e6754"
     },
     {
-      "sourceId": "933803606",
-      "title": "天龙八部之宿敌",
-      "artists": [
-        "许嵩"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/6d/cb/97/6dcb973e-2620-4c15-b7f6-ba20c38dbd72/sudi.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%A4%A9%E9%BE%99%E5%85%AB%E9%83%A8%E4%B9%8B%E5%AE%BF%E6%95%8C/933803600?i=933803606",
-      "rank": 80,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "6995accbf8affee8f247"
-    },
-    {
-      "sourceId": "1416149929",
-      "title": "飞机场的10:30",
-      "artists": [
-        "陶喆"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/bb/bd/ddbbbda1-9408-72b2-4c0b-943e648be6c1/190295574086.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E9%A3%9E%E6%9C%BA%E5%9C%BA%E7%9A%8410-30/1416149926?i=1416149929",
-      "rank": 81,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "797ae53e9117defcf124"
-    },
-    {
       "sourceId": "1834199249",
       "title": "连名带姓",
       "artists": [
@@ -1888,7 +1911,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/ea/32/4aea3283-2bcf-c075-ad2d-c48bf6e19dcd/cover.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E8%BF%9E%E5%90%8D%E5%B8%A6%E5%A7%93/1834198554?i=1834199249",
-      "rank": 82,
+      "rank": 83,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1903,6 +1926,190 @@
       "songId": "1a4d64345a067d017971"
     },
     {
+      "sourceId": "535824741",
+      "title": "你听得到",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/8a/e4/458ae484-dc8b-5683-ce04-8d2948346462/JAY.jpg/100x109bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E4%BD%A0%E5%90%AC%E5%BE%97%E5%88%B0/535824731?i=535824741",
+      "rank": 84,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "41ba7bfd5f377cd60065"
+    },
+    {
+      "sourceId": "1463501764",
+      "title": "季候风",
+      "artists": [
+        "王菲"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/af/27/64/af276484-cb7a-b6ab-f937-6809c6ccfb16/06UMGIM27796.rgb.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%AD%A3%E5%80%99%E9%A3%8E/1463501453?i=1463501764",
+      "rank": 85,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "7407243b4cef78bd77c6"
+    },
+    {
+      "sourceId": "6843855167",
+      "title": "Interlude 2",
+      "artists": [
+        "王菲"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/interlude-2/6843855160?i=6843855167",
+      "rank": 86,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "54ec1a479e80589d6061"
+    },
+    {
+      "sourceId": "535391944",
+      "title": "下一个天亮",
+      "artists": [
+        "郭静"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/49/46/054946ac-9e38-f5b0-9778-cbcd4d844687/4717398702336.jpg/100x115bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%A4%A9%E4%BA%AE/535391943?i=535391944",
+      "rank": 87,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "624064ca2d176aa7abf0"
+    },
+    {
+      "sourceId": "6842293487",
+      "title": "我不难过",
+      "artists": [
+        "李荣浩"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/91/0e/34910e9c-40d6-0aea-6a35-050f861aa43f/1200220581672.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87/6842293486?i=6842293487",
+      "rank": 88,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "c0a308b7c67257d4ca15"
+    },
+    {
+      "sourceId": "1416149929",
+      "title": "飞机场的10:30",
+      "artists": [
+        "陶喆"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/bb/bd/ddbbbda1-9408-72b2-4c0b-943e648be6c1/190295574086.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%A3%9E%E6%9C%BA%E5%9C%BA%E7%9A%8410-30/1416149926?i=1416149929",
+      "rank": 89,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "797ae53e9117defcf124"
+    },
+    {
+      "sourceId": "933803606",
+      "title": "天龙八部之宿敌",
+      "artists": [
+        "许嵩"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/6d/cb/97/6dcb973e-2620-4c15-b7f6-ba20c38dbd72/sudi.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E5%A4%A9%E9%BE%99%E5%85%AB%E9%83%A8%E4%B9%8B%E5%AE%BF%E6%95%8C/933803600?i=933803606",
+      "rank": 90,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "6995accbf8affee8f247"
+    },
+    {
+      "sourceId": "1321045197",
+      "title": "黑夜问白天",
+      "artists": [
+        "林俊杰"
+      ],
+      "album": null,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4e/44/6b/4e446b65-5d35-b9ab-f585-b438f3892541/190295706760.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%BB%91%E5%A4%9C%E9%97%AE%E7%99%BD%E5%A4%A9/1321044887?i=1321045197",
+      "rank": 91,
+      "sourceMovement": {
+        "direction": "unknown",
+        "delta": null,
+        "previousRank": null,
+        "period": "previous-edition",
+        "raw": {}
+      },
+      "mv": {
+        "status": "unknown",
+        "items": []
+      },
+      "songId": "771eef57b1d2e79c89c4"
+    },
+    {
       "sourceId": "536248195",
       "title": "说了再见",
       "artists": [
@@ -1911,7 +2118,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/2d/dd/532dddf0-87d7-b9eb-7d8b-4eb194c84252/asset.jpg/100x133bb.jpg",
       "url": "https://music.apple.com/cn/album/%E8%AF%B4%E4%BA%86%E5%86%8D%E8%A7%81/536247746?i=536248195",
-      "rank": 83,
+      "rank": 92,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -1926,52 +2133,6 @@
       "songId": "93352c0aea6daa67afc2"
     },
     {
-      "sourceId": "1624000715",
-      "title": "给我一首歌的时间",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E7%BB%99%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%97%B6%E9%97%B4/1624000713?i=1624000715",
-      "rank": 84,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "c5255757affdd0fd7db2"
-    },
-    {
-      "sourceId": "536030697",
-      "title": "蒲公英的约定",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/83/7f/b8837f2a-324a-f6ad-ff5a-0805e9210181/JAY.jpg/100x134bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E8%92%B2%E5%85%AC%E8%8B%B1%E7%9A%84%E7%BA%A6%E5%AE%9A/536030690?i=536030697",
-      "rank": 85,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "84a8c85cf72ef10d7588"
-    },
-    {
       "sourceId": "1072339996",
       "title": "不将就 (电影《何以笙箫默》片尾曲)",
       "artists": [
@@ -1980,7 +2141,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/17/4a/4c174aec-80a7-c039-54cd-4be73cb090d3/dj.fagjndon.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E4%B8%8D%E5%B0%86%E5%B0%B1-%E7%94%B5%E5%BD%B1-%E4%BD%95%E4%BB%A5%E7%AC%99%E7%AE%AB%E9%BB%98-%E7%89%87%E5%B0%BE%E6%9B%B2/1072339647?i=1072339996",
-      "rank": 86,
+      "rank": 93,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -2003,7 +2164,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%89%8B%E5%86%99%E7%9A%84%E4%BB%8E%E5%89%8D/944321428?i=944321446",
-      "rank": 87,
+      "rank": 94,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -2018,75 +2179,6 @@
       "songId": "27e48b2b0967a4bb8218"
     },
     {
-      "sourceId": "1321045197",
-      "title": "黑夜问白天",
-      "artists": [
-        "林俊杰"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4e/44/6b/4e446b65-5d35-b9ab-f585-b438f3892541/190295706760.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E9%BB%91%E5%A4%9C%E9%97%AE%E7%99%BD%E5%A4%A9/1321044887?i=1321045197",
-      "rank": 88,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "771eef57b1d2e79c89c4"
-    },
-    {
-      "sourceId": "6785801848",
-      "title": "甲乙丙丁Strangers",
-      "artists": [
-        "李佳薇"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/e6/a5/b6e6a5ec-a86c-aece-ca1f-ee5ca56b3caf/196874568842.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81strangers/6785801843?i=6785801848",
-      "rank": 89,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "c73f0f22bc9d13e5583d"
-    },
-    {
-      "sourceId": "577983297",
-      "title": "麦恩莉",
-      "artists": [
-        "方大同"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/91/41/8c/91418cce-4b5b-a7a7-cf54-858af87966e3/dj.munrszcb.jpg/100x93bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E9%BA%A6%E6%81%A9%E8%8E%89/577983280?i=577983297",
-      "rank": 90,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "585aca6334182b43d67c"
-    },
-    {
       "sourceId": "1071517710",
       "title": "背对背拥抱",
       "artists": [
@@ -2095,7 +2187,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/84/a2/4a84a274-3678-533c-c1e1-5fd9216b7f1d/dj.kxuxixwe.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E8%83%8C%E5%AF%B9%E8%83%8C%E6%8B%A5%E6%8A%B1/1071517704?i=1071517710",
-      "rank": 91,
+      "rank": 95,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -2110,52 +2202,6 @@
       "songId": "759347971b57151b546e"
     },
     {
-      "sourceId": "1342141668",
-      "title": "几分之几 (电影《花甲大人转男孩》主题曲)",
-      "artists": [
-        "卢广仲"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5d/4e/36/5d4e360a-10c8-f695-858b-47cfa9ec5969/4713108186427.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%87%A0%E5%88%86%E4%B9%8B%E5%87%A0-%E7%94%B5%E5%BD%B1-%E8%8A%B1%E7%94%B2%E5%A4%A7%E4%BA%BA%E8%BD%AC%E7%94%B7%E5%AD%A9-%E4%B8%BB%E9%A2%98%E6%9B%B2/1342141662?i=1342141668",
-      "rank": 92,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "8c44d45bf00c0aecc947"
-    },
-    {
-      "sourceId": "536030702",
-      "title": "最长的电影",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/83/7f/b8837f2a-324a-f6ad-ff5a-0805e9210181/JAY.jpg/100x134bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E6%9C%80%E9%95%BF%E7%9A%84%E7%94%B5%E5%BD%B1/536030690?i=536030702",
-      "rank": 93,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "ccb02695213c3dae3c8e"
-    },
-    {
       "sourceId": "1787929825",
       "title": "演员",
       "artists": [
@@ -2164,7 +2210,7 @@
       "album": null,
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/1e/51/ba1e5106-db66-af4a-f704-cb0bfd2b3063/9787798506518.jpg/100x100bb.jpg",
       "url": "https://music.apple.com/cn/album/%E6%BC%94%E5%91%98/1787929823?i=1787929825",
-      "rank": 94,
+      "rank": 96,
       "sourceMovement": {
         "direction": "unknown",
         "delta": null,
@@ -2179,60 +2225,14 @@
       "songId": "5a116a5750ca7bd1b1d1"
     },
     {
-      "sourceId": "672994663",
-      "title": "Letting Go",
-      "artists": [
-        "蔡健雅"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/6d/51/5d6d5168-5b14-da04-d7d4-4ce6e34ac177/4000x4000.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/letting-go/672994651?i=672994663",
-      "rank": 95,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "51f0d6e620b1ae2f7d0b"
-    },
-    {
-      "sourceId": "536108122",
-      "title": "轨迹",
+      "sourceId": "1624000715",
+      "title": "给我一首歌的时间",
       "artists": [
         "周杰伦"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b4/71/b7/b471b7ed-b2f9-506d-e3a8-5bd1f682b540/V4HttpAssetRepositoryClient-ticket.ltkivcwd.jpg-7656027117847706395.jpg/100x109bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E8%BD%A8%E8%BF%B9/536108118?i=536108122",
-      "rank": 96,
-      "sourceMovement": {
-        "direction": "unknown",
-        "delta": null,
-        "previousRank": null,
-        "period": "previous-edition",
-        "raw": {}
-      },
-      "mv": {
-        "status": "unknown",
-        "items": []
-      },
-      "songId": "1e6a10d52faf10e1e014"
-    },
-    {
-      "sourceId": "536162088",
-      "title": "回到过去",
-      "artists": [
-        "周杰伦"
-      ],
-      "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/c8/a1/96c8a1d8-8077-b8a7-8600-80b2abf1fe20/JAY.jpg/100x113bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E5%9B%9E%E5%88%B0%E8%BF%87%E5%8E%BB/536161722?i=536162088",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/63/9e/1b639e5b-f8ca-a6e1-8612-6396bc9ff0eb/4711448407424.jpg/100x134bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E7%BB%99%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%97%B6%E9%97%B4/1624000713?i=1624000715",
       "rank": 97,
       "sourceMovement": {
         "direction": "unknown",
@@ -2245,17 +2245,17 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "670aa6eeae52cf16d0dc"
+      "songId": "c5255757affdd0fd7db2"
     },
     {
-      "sourceId": "1071752119",
-      "title": "Always Online",
+      "sourceId": "536030697",
+      "title": "蒲公英的约定",
       "artists": [
-        "林俊杰"
+        "周杰伦"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/e8/4f/99e84f72-3c26-0617-86a7-8e3f250f8c98/fengmain.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/always-online/1071752047?i=1071752119",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/83/7f/b8837f2a-324a-f6ad-ff5a-0805e9210181/JAY.jpg/100x134bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E8%92%B2%E5%85%AC%E8%8B%B1%E7%9A%84%E7%BA%A6%E5%AE%9A/536030690?i=536030697",
       "rank": 98,
       "sourceMovement": {
         "direction": "unknown",
@@ -2268,17 +2268,17 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "9c5f89dfb6e015855e29"
+      "songId": "84a8c85cf72ef10d7588"
     },
     {
-      "sourceId": "1854813611",
-      "title": "趁早",
+      "sourceId": "577983297",
+      "title": "麦恩莉",
       "artists": [
-        "张惠妹"
+        "方大同"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/b2/00/f4b200e4-d9ab-bed6-7ab6-b13af8ae2e7a/4715202201433.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E8%B6%81%E6%97%A9/1854813605?i=1854813611",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/91/41/8c/91418cce-4b5b-a7a7-cf54-858af87966e3/dj.munrszcb.jpg/100x93bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E9%BA%A6%E6%81%A9%E8%8E%89/577983280?i=577983297",
       "rank": 99,
       "sourceMovement": {
         "direction": "unknown",
@@ -2291,17 +2291,17 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "c4530f588762f034ae7f"
+      "songId": "585aca6334182b43d67c"
     },
     {
-      "sourceId": "1791923800",
-      "title": "世界赠予我的",
+      "sourceId": "6785801848",
+      "title": "甲乙丙丁Strangers",
       "artists": [
-        "王菲"
+        "李佳薇"
       ],
       "album": null,
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/74/0b/75740b1c-8ecb-cae5-2f29-1d192376044e/704537426011.jpg/100x100bb.jpg",
-      "url": "https://music.apple.com/cn/album/%E4%B8%96%E7%95%8C%E8%B5%A0%E4%BA%88%E6%88%91%E7%9A%84/1791923799?i=1791923800",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/e6/a5/b6e6a5ec-a86c-aece-ca1f-ee5ca56b3caf/196874568842.jpg/100x100bb.jpg",
+      "url": "https://music.apple.com/cn/album/%E7%94%B2%E4%B9%99%E4%B8%99%E4%B8%81strangers/6785801843?i=6785801848",
       "rank": 100,
       "sourceMovement": {
         "direction": "unknown",
@@ -2314,12 +2314,12 @@
         "status": "unknown",
         "items": []
       },
-      "songId": "99a3452c5d9725ea9d17"
+      "songId": "c73f0f22bc9d13e5583d"
     }
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-12-15T20:19:02.243Z",
+  "attemptedAt": "2026-12-16T12:22:03.568Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -2329,5 +2329,5 @@
   "schemaVersion": 1,
   "mode": "live",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T20:19:02.243Z"
+  "generatedAt": "2026-12-16T12:22:03.568Z"
 }
