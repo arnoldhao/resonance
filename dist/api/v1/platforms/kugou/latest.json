@@ -12,7 +12,7 @@
   "access": "官方榜单 JSON · 单次完整前 200 首（原榜 500 首）",
   "providerId": "kugou",
   "declaredCount": 500,
-  "fetchedAt": "2026-12-17T07:17:05.264Z",
+  "fetchedAt": "2026-12-17T14:26:33.279Z",
   "sourceUpdatedAt": null,
   "sourcePeriod": "2026-12-17 08:30:00",
   "entries": [
@@ -4168,8 +4168,14 @@
         "origin": "official"
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19717218",
+            "hash": "CEB2523F00CCDF17A1EF002DAEBD41BF",
+            "url": null
+          }
+        ]
       },
       "songId": "63a76ae8a9588bb55fee"
     },
@@ -6856,8 +6862,14 @@
         "origin": "official"
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19717167",
+            "hash": "44B9F77573843CFA86E940E036580A63",
+            "url": null
+          }
+        ]
       },
       "songId": "53177f48672b77a53d12"
     },
@@ -7192,7 +7204,7 @@
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-12-17T07:17:05.264Z",
+  "attemptedAt": "2026-12-17T14:26:33.279Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -7202,5 +7214,5 @@
   "schemaVersion": 1,
   "mode": "live",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T07:17:05.264Z"
+  "generatedAt": "2026-12-17T14:26:33.279Z"
 }
