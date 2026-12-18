@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T14:26:33.279Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T06:33:25.466Z",
   "providerId": "apple",
   "name": "Apple Music",
   "dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-14",
@@ -68,6 +69,18 @@
     "2026-09-28"
   ],
   "editions": [
+    {
+      "date": "2026-12-18",
+      "mode": "live",
+      "ingestion": "public",
+      "sourcePeriod": null,
+      "sourceUpdatedAt": "2026-12-18T06:33:26.000Z",
+      "fetchedAt": "2026-12-18T06:33:25.466Z",
+      "attemptedAt": "2026-12-18T06:33:25.466Z",
+      "collectionError": null,
+      "cacheOrigin": null,
+      "status": "ok"
+    },
     {
       "date": "2026-12-17",
       "mode": "live",
