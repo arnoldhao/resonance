@@ -14,9 +14,9 @@
   "providerId": "qishui",
   "status": "error",
   "ingestion": null,
-  "message": "Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"20261218215037FF44156D7B98B4B2797A\",\"now\":1797601837,\"now_ts_ms\":1797601837423})；没有有效窗口内的完整成功观察，暂停计分",
-  "attemptedAt": "2026-12-18T13:50:35.333Z",
-  "collectionError": "Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"20261218215037FF44156D7B98B4B2797A\",\"now\":1797601837,\"now_ts_ms\":1797601837423})",
+  "message": "Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"20261219121032DBF97C75F49AB1584BE1\",\"now\":1797653433,\"now_ts_ms\":1797653433056})；没有有效窗口内的完整成功观察，暂停计分",
+  "attemptedAt": "2026-12-19T04:10:30.950Z",
+  "collectionError": "Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"20261219121032DBF97C75F49AB1584BE1\",\"now\":1797653433,\"now_ts_ms\":1797653433056})",
   "cacheOrigin": null,
   "entries": [],
   "count": 0,
@@ -27,6 +27,6 @@
   "scoringCount": 0,
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T13:50:35.333Z"
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T04:10:30.950Z"
 }
