@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T13:14:06.188Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T17:38:55.519Z",
   "providerId": "qishui",
   "name": "汽水音乐",
   "dates": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
@@ -65,6 +66,18 @@
     "2026-10-23"
   ],
   "editions": [
+    {
+      "date": "2026-12-20",
+      "mode": "live",
+      "ingestion": null,
+      "sourcePeriod": null,
+      "sourceUpdatedAt": null,
+      "fetchedAt": null,
+      "attemptedAt": "2026-12-19T17:38:55.519Z",
+      "collectionError": "Qishui returned a different chart or period (id=\"7036274230471712007\", period=\"daily\", status_info={\"log_id\":\"2026122001385764FF1103DF66B216369E\",\"now\":1797701938,\"now_ts_ms\":1797701938121})",
+      "cacheOrigin": null,
+      "status": "error"
+    },
     {
       "date": "2026-12-19",
       "mode": "live",
