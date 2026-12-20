@@ -12,7 +12,7 @@
   "access": "官方榜单 JSON · 单次完整前 200 首（原榜 500 首）",
   "providerId": "kugou",
   "declaredCount": 500,
-  "fetchedAt": "2026-12-20T06:17:09.677Z",
+  "fetchedAt": "2026-12-20T13:17:04.959Z",
   "sourceUpdatedAt": null,
   "sourcePeriod": "2026-12-20 08:30:00",
   "entries": [
@@ -1473,7 +1473,7 @@
         "origin": "snapshot-comparison",
         "comparisonDate": "2026-12-19",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-20T06:17:09.677Z",
+        "currentObservedAt": "2026-12-20T13:17:04.959Z",
         "previousObservedAt": "2026-12-19T13:14:06.188Z",
         "comparisonUsesCache": false,
         "raw": {
@@ -1482,8 +1482,14 @@
         }
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19740870",
+            "hash": "D1317B2D899FEB005D842456DF4BE2CE",
+            "url": null
+          }
+        ]
       },
       "songId": "eb61299574c9674f3d39"
     },
@@ -4968,8 +4974,14 @@
         "origin": "official"
       },
       "mv": {
-        "status": "unknown",
-        "items": []
+        "status": "linked",
+        "items": [
+          {
+            "id": "19740835",
+            "hash": "8CE51849BD47EAECD40D21040009BEE0",
+            "url": null
+          }
+        ]
       },
       "songId": "a058a048238f7d5a6598"
     },
@@ -6165,7 +6177,7 @@
         "origin": "snapshot-comparison",
         "comparisonDate": "2026-12-19",
         "comparisonDepth": 200,
-        "currentObservedAt": "2026-12-20T06:17:09.677Z",
+        "currentObservedAt": "2026-12-20T13:17:04.959Z",
         "previousObservedAt": "2026-12-19T13:14:06.188Z",
         "comparisonUsesCache": false,
         "raw": {
@@ -7192,7 +7204,7 @@
   ],
   "status": "ok",
   "ingestion": "public",
-  "attemptedAt": "2026-12-20T06:17:09.677Z",
+  "attemptedAt": "2026-12-20T13:17:04.959Z",
   "collectionError": null,
   "cacheOrigin": null,
   "message": null,
@@ -7202,5 +7214,5 @@
   "schemaVersion": 1,
   "mode": "live",
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T06:17:09.677Z"
+  "generatedAt": "2026-12-20T13:17:04.959Z"
 }
