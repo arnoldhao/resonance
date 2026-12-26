@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "mode": "live",
   "date": "2026-12-26",
-  "revision": "dd9a3b294c390df959143ee776a5f7d1b3e22e2b6988c12094a9343fc8920e4e",
-  "updatedAt": "2026-12-26T07:16:05.105Z",
+  "revision": "6f6cb90778ac46527536311c2823bc2ff58bf61a2009f47e412cfa6be5bf39b6",
+  "updatedAt": "2026-12-26T14:14:04.817Z",
   "siteUrl": "https://resonance.dreamapp.cc",
   "feedUrl": "https://resonance.dreamapp.cc/feed.xml",
   "jsonFeedUrl": "https://resonance.dreamapp.cc/feed.json",
@@ -14,9 +14,9 @@
       "kind": "daily",
       "date": "2026-12-26",
       "mode": "live",
-      "revision": "8d1a03fec8af9b5d8354a84dbec99f7495aaa4b2050dfc389ae92e33d8ce6420",
+      "revision": "7a0e519556ed39791c95d6c1e0c6e1f32a66589ffdb108102b186db641de8a9b",
       "publishedAt": "2026-12-25T19:18:39.493Z",
-      "updatedAt": "2026-12-26T07:16:05.105Z",
+      "updatedAt": "2026-12-26T14:14:04.817Z",
       "title": "共振 · 2026-12-26 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-26.json",
       "coverage": {
@@ -34,15 +34,6 @@
       "topTen": [
         {
           "rank": 1,
-          "id": "3404b4671744309ff583",
-          "title": "圣诞结",
-          "artists": [
-            "陈奕迅"
-          ],
-          "score": 74.7576
-        },
-        {
-          "rank": 2,
           "id": "5d47cfe6c7e99d6278ff",
           "title": "我不难过",
           "artists": [
@@ -51,22 +42,31 @@
           "score": 73.0787
         },
         {
-          "rank": 3,
-          "id": "b4c9cf11053b320b9e7a",
-          "title": "葡萄成熟时",
+          "rank": 2,
+          "id": "3404b4671744309ff583",
+          "title": "圣诞结",
           "artists": [
             "陈奕迅"
           ],
-          "score": 62.9924
+          "score": 72.0523
         },
         {
-          "rank": 4,
+          "rank": 3,
           "id": "b4361e58e0661faae1fe",
           "title": "愿与愁",
           "artists": [
             "林俊杰"
           ],
-          "score": 62.8837
+          "score": 62.7636
+        },
+        {
+          "rank": 4,
+          "id": "b4c9cf11053b320b9e7a",
+          "title": "葡萄成熟时",
+          "artists": [
+            "陈奕迅"
+          ],
+          "score": 61.8749
         },
         {
           "rank": 5,
@@ -84,7 +84,7 @@
           "artists": [
             "许嵩"
           ],
-          "score": 53.4335
+          "score": 53.4092
         },
         {
           "rank": 7,
@@ -102,7 +102,7 @@
           "artists": [
             "Mariah Carey"
           ],
-          "score": 52.0348
+          "score": 49.9115
         },
         {
           "rank": 9,
@@ -120,10 +120,10 @@
           "artists": [
             "林俊杰"
           ],
-          "score": 47.5795
+          "score": 47.5146
         }
       ],
-      "summary": "已发布的每日综合热歌榜快照。\n覆盖 5/6 平台、3/4 来源组（partial）；方法 1.4。\n1. 圣诞结 — 陈奕迅 · 74.76 分\n2. 我不难过 — 孙燕姿 · 73.08 分\n3. 葡萄成熟时 — 陈奕迅 · 62.99 分\n4. 愿与愁 — 林俊杰 · 62.88 分\n5. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 55.96 分\n6. 天龙八部之宿敌 — 许嵩 · 53.43 分\n7. 伞 — 江辰 · 52.64 分\n8. All I Want For Christmas Is You — Mariah Carey · 52.03 分\n9. 白日梦醒 — 陈小春 · 47.96 分\n10. 一眼万年 — 林俊杰 · 47.58 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-26.json"
+      "summary": "已发布的每日综合热歌榜快照。\n覆盖 5/6 平台、3/4 来源组（partial）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 73.08 分\n2. 圣诞结 — 陈奕迅 · 72.05 分\n3. 愿与愁 — 林俊杰 · 62.76 分\n4. 葡萄成熟时 — 陈奕迅 · 61.87 分\n5. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 55.96 分\n6. 天龙八部之宿敌 — 许嵩 · 53.41 分\n7. 伞 — 江辰 · 52.64 分\n8. All I Want For Christmas Is You — Mariah Carey · 49.91 分\n9. 白日梦醒 — 陈小春 · 47.96 分\n10. 一眼万年 — 林俊杰 · 47.51 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-26.json"
     },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json#live",
@@ -133,9 +133,9 @@
       "monthEnd": "2026-12-31",
       "mode": "live",
       "status": "provisional",
-      "revision": "c5c0b6b9d5c8d6e59995321dab499008318113a982ae20e0d1119fcc07c01860",
+      "revision": "856d79f72cd9280d2b8178f5624107c098b43f83df460e2b600c83300b202a2a",
       "publishedAt": "2026-12-01T00:57:55.307Z",
-      "updatedAt": "2026-12-26T07:16:05.105Z",
+      "updatedAt": "2026-12-26T14:14:04.817Z",
       "title": "共振 · 2026-12-01—2026-12-31 本月预览",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json",
       "coverage": {
@@ -226,7 +226,7 @@
           "artists": [
             "许嵩"
           ],
-          "score": 67.7683
+          "score": 67.7674
         },
         {
           "rank": 3,
@@ -235,7 +235,7 @@
           "artists": [
             "林俊杰"
           ],
-          "score": 63.9519
+          "score": 63.9471
         },
         {
           "rank": 4,
@@ -262,7 +262,7 @@
           "artists": [
             "李荣浩"
           ],
-          "score": 49.841
+          "score": 49.8443
         },
         {
           "rank": 7,
@@ -280,7 +280,7 @@
           "artists": [
             "林俊杰"
           ],
-          "score": 44.8037
+          "score": 44.8012
         },
         {
           "rank": 9,
@@ -310,9 +310,9 @@
       "weekEnd": "2026-12-27",
       "mode": "live",
       "status": "provisional",
-      "revision": "7172b948125edf60f5f2c2910bb77e262a68f5629dd65d0484aeec82aa7f40ee",
+      "revision": "13863ae34306c7a21987d2612285e17d5e2ad3d020ba02a5b376ff958c3b51a5",
       "publishedAt": "2026-12-20T17:49:18.550Z",
-      "updatedAt": "2026-12-26T07:16:05.105Z",
+      "updatedAt": "2026-12-26T14:14:04.817Z",
       "title": "共振 · 2026-12-21—2026-12-27 本周预览",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-21.json",
       "coverage": {
@@ -366,7 +366,7 @@
           "artists": [
             "陈奕迅"
           ],
-          "score": 79.445
+          "score": 79.2587
         },
         {
           "rank": 2,
@@ -384,7 +384,7 @@
           "artists": [
             "林俊杰"
           ],
-          "score": 65.5497
+          "score": 65.5297
         },
         {
           "rank": 4,
@@ -402,7 +402,7 @@
           "artists": [
             "许嵩"
           ],
-          "score": 57.7911
+          "score": 57.7871
         },
         {
           "rank": 6,
@@ -438,7 +438,7 @@
           "artists": [
             "林俊杰"
           ],
-          "score": 48.6272
+          "score": 48.6163
         },
         {
           "rank": 10,
@@ -450,7 +450,7 @@
           "score": 48.4924
         }
       ],
-      "summary": "本周预览：2026-12-21—2026-12-27。\n有效 6/7 天；1 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n1. 葡萄成熟时 — 陈奕迅 · 79.44 分\n2. 我不难过 — 孙燕姿 · 76.97 分\n3. 愿与愁 — 林俊杰 · 65.55 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 58.03 分\n5. 天龙八部之宿敌 — 许嵩 · 57.79 分\n6. 谢谢一辈子 — 成龙 · 54.72 分\n7. 伞 — 江辰 · 54.59 分\n8. 我还想她 — 林俊杰 · 51.18 分\n9. 一眼万年 — 林俊杰 · 48.63 分\n10. 白日梦醒 — 周太初 · 48.49 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-21.json"
+      "summary": "本周预览：2026-12-21—2026-12-27。\n有效 6/7 天；1 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n1. 葡萄成熟时 — 陈奕迅 · 79.26 分\n2. 我不难过 — 孙燕姿 · 76.97 分\n3. 愿与愁 — 林俊杰 · 65.53 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 58.03 分\n5. 天龙八部之宿敌 — 许嵩 · 57.79 分\n6. 谢谢一辈子 — 成龙 · 54.72 分\n7. 伞 — 江辰 · 54.59 分\n8. 我还想她 — 林俊杰 · 51.18 分\n9. 一眼万年 — 林俊杰 · 48.62 分\n10. 白日梦醒 — 周太初 · 48.49 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-21.json"
     },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-25.json#live",
