@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "mode": "live",
   "date": "2026-12-27",
-  "revision": "3b05840e3be883122464836ac0da6b998ea5c521dce4eb613e19b83f95e09040",
-  "updatedAt": "2026-12-27T07:11:51.580Z",
+  "revision": "5837c93e6e58e23af8a17ebaedae06632729de01e9e8669f665f38eb0a08ba1f",
+  "updatedAt": "2026-12-27T14:32:55.374Z",
   "siteUrl": "https://resonance.dreamapp.cc",
   "feedUrl": "https://resonance.dreamapp.cc/feed.xml",
   "jsonFeedUrl": "https://resonance.dreamapp.cc/feed.json",
@@ -14,9 +14,9 @@
       "kind": "daily",
       "date": "2026-12-27",
       "mode": "live",
-      "revision": "8e17dc771879823507be4f4d1442d975105cdfc3650af4458f3f8cebd41b496c",
+      "revision": "48c51760dfbb6904278fb83c506979f7b135be23f7715264746a180275ac7b73",
       "publishedAt": "2026-12-27T07:11:51.580Z",
-      "updatedAt": "2026-12-27T07:11:51.580Z",
+      "updatedAt": "2026-12-27T14:32:55.374Z",
       "title": "共振 · 2026-12-27 综合热歌榜",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-27.json",
       "coverage": {
@@ -48,7 +48,7 @@
           "artists": [
             "林俊杰"
           ],
-          "score": 67.8648
+          "score": 67.6964
         },
         {
           "rank": 3,
@@ -111,7 +111,7 @@
           "artists": [
             "李荣浩"
           ],
-          "score": 44.7261
+          "score": 44.819
         },
         {
           "rank": 10,
@@ -120,10 +120,10 @@
           "artists": [
             "薛之谦"
           ],
-          "score": 43.6512
+          "score": 43.6325
         }
       ],
-      "summary": "已发布的每日综合热歌榜快照。\n覆盖 5/6 平台、3/4 来源组（partial）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 74.45 分\n2. 愿与愁 — 林俊杰 · 67.86 分\n3. 天龙八部之宿敌 — 许嵩 · 58.31 分\n4. 伞 — 江辰 · 52.65 分\n5. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 49.06 分\n6. 我怀念的 — 孙燕姿 · 47.27 分\n7. 我还想她 — 林俊杰 · 46.47 分\n8. 一眼万年 — 林俊杰 · 45.36 分\n9. 恋人 — 李荣浩 · 44.73 分\n10. 我好像在哪见过你 — 薛之谦 · 43.65 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-27.json"
+      "summary": "已发布的每日综合热歌榜快照。\n覆盖 5/6 平台、3/4 来源组（partial）；方法 1.4。\n1. 我不难过 — 孙燕姿 · 74.45 分\n2. 愿与愁 — 林俊杰 · 67.70 分\n3. 天龙八部之宿敌 — 许嵩 · 58.31 分\n4. 伞 — 江辰 · 52.65 分\n5. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 49.06 分\n6. 我怀念的 — 孙燕姿 · 47.27 分\n7. 我还想她 — 林俊杰 · 46.47 分\n8. 一眼万年 — 林俊杰 · 45.36 分\n9. 恋人 — 李荣浩 · 44.82 分\n10. 我好像在哪见过你 — 薛之谦 · 43.63 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/charts/2026-12-27.json"
     },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json#live",
@@ -133,9 +133,9 @@
       "monthEnd": "2026-12-31",
       "mode": "live",
       "status": "provisional",
-      "revision": "31836a5ec24b40fd71dbc503996d048685d2c9ec9501249ebeda4e853934f22c",
+      "revision": "16ccbca17318e28a0464905847b2c59a131413b427d0166b5141b670dac15ae1",
       "publishedAt": "2026-12-01T00:57:55.307Z",
-      "updatedAt": "2026-12-27T07:11:51.580Z",
+      "updatedAt": "2026-12-27T14:32:55.374Z",
       "title": "共振 · 2026-12-01—2026-12-31 本月预览",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json",
       "coverage": {
@@ -235,7 +235,7 @@
           "artists": [
             "林俊杰"
           ],
-          "score": 64.0978
+          "score": 64.0913
         },
         {
           "rank": 4,
@@ -262,7 +262,7 @@
           "artists": [
             "李荣浩"
           ],
-          "score": 49.6475
+          "score": 49.651
         },
         {
           "rank": 7,
@@ -301,7 +301,7 @@
           "score": 42.0344
         }
       ],
-      "summary": "本月预览：2026-12-01—2026-12-31。\n有效 26/31 天；5 天无日快照（含尚未来到的日期），排除 0 天；方法 monthly-1.3（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n其中 3 个有效日使用了平台历史观察：2026-12-09、2026-12-10、2026-12-11。\n1. 我不难过 — 孙燕姿 · 83.52 分\n2. 天龙八部之宿敌 — 许嵩 · 67.40 分\n3. 愿与愁 — 林俊杰 · 64.10 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 56.90 分\n5. 我怀念的 — 孙燕姿 · 50.96 分\n6. 恋人 — 李荣浩 · 49.65 分\n7. 成全 — 江辰 · 46.43 分\n8. 一眼万年 — 林俊杰 · 44.82 分\n9. 谢谢一辈子 — 成龙 · 42.04 分\n10. 我还想她 — 林俊杰 · 42.03 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json"
+      "summary": "本月预览：2026-12-01—2026-12-31。\n有效 26/31 天；5 天无日快照（含尚未来到的日期），排除 0 天；方法 monthly-1.3（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n其中 3 个有效日使用了平台历史观察：2026-12-09、2026-12-10、2026-12-11。\n1. 我不难过 — 孙燕姿 · 83.52 分\n2. 天龙八部之宿敌 — 许嵩 · 67.40 分\n3. 愿与愁 — 林俊杰 · 64.09 分\n4. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 56.90 分\n5. 我怀念的 — 孙燕姿 · 50.96 分\n6. 恋人 — 李荣浩 · 49.65 分\n7. 成全 — 江辰 · 46.43 分\n8. 一眼万年 — 林俊杰 · 44.82 分\n9. 谢谢一辈子 — 成龙 · 42.04 分\n10. 我还想她 — 林俊杰 · 42.03 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/monthly/2026-12.json"
     },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-21.json#live",
@@ -310,9 +310,9 @@
       "weekEnd": "2026-12-27",
       "mode": "live",
       "status": "provisional",
-      "revision": "867c3d023b1a0d0c72f29f2bf7f64b9fe3a33ca195639f950eb9f92b1438d491",
+      "revision": "33bc947d48c9e194dff87e500c4806a4427e620a9ad9e4a89185461aff59b9bf",
       "publishedAt": "2026-12-20T17:49:18.550Z",
-      "updatedAt": "2026-12-27T07:11:51.580Z",
+      "updatedAt": "2026-12-27T14:32:55.374Z",
       "title": "共振 · 2026-12-21—2026-12-27 本周预览",
       "jsonUrl": "https://resonance.dreamapp.cc/api/v1/weekly/2026-12-21.json",
       "coverage": {
@@ -374,7 +374,7 @@
           "artists": [
             "陈奕迅"
           ],
-          "score": 74.0274
+          "score": 73.9621
         },
         {
           "rank": 3,
@@ -383,7 +383,7 @@
           "artists": [
             "林俊杰"
           ],
-          "score": 65.8633
+          "score": 65.8392
         },
         {
           "rank": 4,
@@ -446,10 +446,10 @@
           "artists": [
             "李荣浩"
           ],
-          "score": 47.5523
+          "score": 47.5656
         }
       ],
-      "summary": "本周预览：2026-12-21—2026-12-27。\n有效 7/7 天；0 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n1. 我不难过 — 孙燕姿 · 76.61 分\n2. 葡萄成熟时 — 陈奕迅 · 74.03 分\n3. 愿与愁 — 林俊杰 · 65.86 分\n4. 天龙八部之宿敌 — 许嵩 · 57.86 分\n5. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 56.75 分\n6. 伞 — 江辰 · 54.31 分\n7. 谢谢一辈子 — 成龙 · 52.84 分\n8. 我还想她 — 林俊杰 · 50.51 分\n9. 一眼万年 — 林俊杰 · 48.15 分\n10. 恋人 — 李荣浩 · 47.55 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-21.json"
+      "summary": "本周预览：2026-12-21—2026-12-27。\n有效 7/7 天；0 天无日快照（含尚未来到的日期），排除 0 天；方法 weekly-1.4（日榜 1.4）。\n各有效日按当时保存的公式计分，公式升级前的历史日期继续参与汇总。\n1. 我不难过 — 孙燕姿 · 76.61 分\n2. 葡萄成熟时 — 陈奕迅 · 73.96 分\n3. 愿与愁 — 林俊杰 · 65.84 分\n4. 天龙八部之宿敌 — 许嵩 · 57.86 分\n5. 연애의 조건 (LOVE OPTIONS) (恋爱的条件) — BESTie · 56.75 分\n6. 伞 — 江辰 · 54.31 分\n7. 谢谢一辈子 — 成龙 · 52.84 分\n8. 我还想她 — 林俊杰 · 50.51 分\n9. 一眼万年 — 林俊杰 · 48.15 分\n10. 恋人 — 李荣浩 · 47.57 分\n完整 JSON：https://resonance.dreamapp.cc/api/v1/weekly/2026-12-21.json"
     },
     {
       "id": "https://resonance.dreamapp.cc/api/v1/charts/2026-12-26.json#live",
