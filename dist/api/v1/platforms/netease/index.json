@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T14:14:04.817Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T07:11:51.580Z",
   "providerId": "netease",
   "name": "网易云音乐",
   "dates": [
+    "2026-12-27",
     "2026-12-26",
     "2026-12-25",
     "2026-12-24",
@@ -73,6 +74,18 @@
     "2026-10-10"
   ],
   "editions": [
+    {
+      "date": "2026-12-27",
+      "mode": "live",
+      "ingestion": "public",
+      "sourcePeriod": null,
+      "sourceUpdatedAt": "2026-12-27T00:51:09.034Z",
+      "fetchedAt": "2026-12-27T07:11:51.580Z",
+      "attemptedAt": "2026-12-27T07:11:51.580Z",
+      "collectionError": null,
+      "cacheOrigin": null,
+      "status": "ok"
+    },
     {
       "date": "2026-12-26",
       "mode": "live",
