@@ -1,0 +1,3527 @@
+{
+  "schemaVersion": 1,
+  "mode": "live",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T20:13:55.624Z",
+  "methodology": {
+    "version": "movement-1.1",
+    "basis": "combined-rank",
+    "scope": "current-top-100",
+    "formula": "昨日综合名次 − 今日综合名次；上升、下降分别按变化幅度降序，同幅度按今日综合名次升序；首次入榜与重返榜单分别单列"
+  },
+  "entryHistoryStart": "2026-10-23",
+  "comparisonDate": "2026-12-30",
+  "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200",
+  "coverage": {
+    "available": 5,
+    "fresh": 5,
+    "cached": 0,
+    "expected": 6,
+    "groups": 3,
+    "groupTotal": 4,
+    "status": "partial",
+    "comparisonAvailable": true,
+    "comparisonUsesCache": false
+  },
+  "rising": [
+    {
+      "id": "0a85c38cf94cd9b6bbd7",
+      "title": "Smile",
+      "artists": [
+        "周深"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004cbkZ94Dt0hS.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 3,
+          "eligible": true,
+          "score": 93.0805,
+          "contribution": 25.8557,
+          "url": "https://y.qq.com/n/ryqq/songDetail/004bUcap4FpUzi",
+          "sourceId": "004bUcap4FpUzi",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 3,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "cur_count": "3",
+              "old_count": "0"
+            }
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 69,
+          "eligible": true,
+          "score": 15.5081,
+          "contribution": 3.4462,
+          "url": "https://www.kugou.com/song/#hash=9F9E18D74BB6E0D36EFCAEEB90698CB0",
+          "sourceId": "9F9E18D74BB6E0D36EFCAEEB90698CB0",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 69,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 70,
+              "last_sort": 0
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "19972571",
+                "hash": "E8F80C60F7FF43AF0C7E5DF41D252409",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30 08:30:00",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kuwo",
+          "name": "酷我音乐",
+          "rank": 27,
+          "eligible": true,
+          "score": 41.8109,
+          "contribution": 2.3228,
+          "url": "https://www.kuwo.cn/play_detail/685593496",
+          "sourceId": "685593496",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 27,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "rank_change": "0",
+              "trend": "e0",
+              "isnew": "1",
+              "highest_rank": "27"
+            }
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 31.6248,
+      "rank": 25,
+      "appearances": 3,
+      "scoringAppearances": 3,
+      "previousRank": 26,
+      "delta": 1,
+      "combinedMovement": {
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 26,
+        "firstEntryDate": "2026-12-30",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-30",
+          "rank": 26,
+          "score": 31.6248,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 25,
+          "score": 31.6248,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 1
+    },
+    {
+      "id": "6fc75d05e1e3314a888e",
+      "title": "玻璃",
+      "artists": [
+        "Gareth.T"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002kIED92uw8L5.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 79,
+          "eligible": true,
+          "score": 12.697,
+          "contribution": 3.5269,
+          "url": "https://y.qq.com/n/ryqq/songDetail/001brxL63DYjSr",
+          "sourceId": "001brxL63DYjSr",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -13,
+            "previousRank": 66,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "79",
+              "old_count": "66"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 16,
+          "eligible": true,
+          "score": 59.393,
+          "contribution": 19.7977,
+          "url": "https://music.163.com/#/song?id=3382908505",
+          "sourceId": "3382908505",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 16,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 15
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "34759031",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 16,
+          "eligible": true,
+          "score": 59.393,
+          "contribution": 6.5992,
+          "url": "https://music.apple.com/cn/album/%E7%8E%BB%E7%92%83/6769327003?i=6769327013",
+          "sourceId": "6769327013",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 7,
+            "previousRank": 23,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 29.9238,
+      "rank": 31,
+      "appearances": 3,
+      "scoringAppearances": 3,
+      "previousRank": 32,
+      "delta": 1,
+      "combinedMovement": {
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 32,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 17,
+          "score": 33.6701,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 19,
+          "score": 32.9933,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 26,
+          "score": 30.2249,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 23,
+          "score": 31.4201,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 29,
+          "score": 28.1428,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 33,
+          "score": 25.754,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 35,
+          "score": 25.4661,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 30,
+          "score": 26.1305,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 30,
+          "score": 27.7005,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 30,
+          "score": 27.5921,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 27,
+          "score": 28.4186,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 29,
+          "score": 28.6178,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 32,
+          "score": 28.5836,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 31,
+          "score": 29.9238,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 2
+    },
+    {
+      "id": "c4530f588762f034ae7f",
+      "title": "趁早",
+      "artists": [
+        "张惠妹"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000iHM083qltkN.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 20,
+          "eligible": true,
+          "score": 52.09,
+          "contribution": 14.4694,
+          "url": "https://y.qq.com/n/ryqq/songDetail/002Wvw4J1bEUqe",
+          "sourceId": "002Wvw4J1bEUqe",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 4,
+            "previousRank": 24,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "20",
+              "old_count": "24"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 130,
+          "eligible": true,
+          "score": 4.5785,
+          "contribution": 1.5262,
+          "url": "https://music.163.com/#/song?id=327367",
+          "sourceId": "327367",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 22,
+            "previousRank": 152,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 151
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "5327309",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 24,
+          "eligible": true,
+          "score": 45.8667,
+          "contribution": 10.1926,
+          "url": "https://www.kugou.com/song/#hash=D10DBCC3B9B0B88ED0632453C8611A75",
+          "sourceId": "D10DBCC3B9B0B88ED0632453C8611A75",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 24,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 25,
+              "last_sort": 30
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "10268831",
+                "hash": "381A6A936E36E30727F4982E363D1BDB",
+                "url": null
+              },
+              {
+                "id": null,
+                "hash": "18AC3C57AB1DD6FBC097CC8764347C21",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30 08:30:00",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 69,
+          "eligible": true,
+          "score": 15.5081,
+          "contribution": 1.7231,
+          "url": "https://music.apple.com/cn/album/%E8%B6%81%E6%97%A9/1854813605?i=1854813611",
+          "sourceId": "1854813611",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 4,
+            "previousRank": 73,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 27.9113,
+      "rank": 34,
+      "appearances": 4,
+      "scoringAppearances": 4,
+      "previousRank": 35,
+      "delta": 1,
+      "combinedMovement": {
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 35,
+        "firstEntryDate": "2026-11-07",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 75,
+          "score": 12.9039,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 66,
+          "score": 13.8522,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 61,
+          "score": 14.1597,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 56,
+          "score": 15.1273,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 45,
+          "score": 18.5289,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 60,
+          "score": 14.4674,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 60,
+          "score": 15.3967,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 52,
+          "score": 18.7822,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 62,
+          "score": 15.5162,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 61,
+          "score": 16.1219,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 59,
+          "score": 17.3393,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 43,
+          "score": 24.0064,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 35,
+          "score": 27.7788,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 34,
+          "score": 27.9113,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 3
+    },
+    {
+      "id": "8a8b8ec8dd5b568bc6a2",
+      "title": "爱错",
+      "artists": [
+        "王力宏"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002ElVxf43rOue.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 22,
+          "eligible": true,
+          "score": 48.8539,
+          "contribution": 13.5705,
+          "url": "https://y.qq.com/n/ryqq/songDetail/004fneUm24gD2c",
+          "sourceId": "004fneUm24gD2c",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -1,
+            "previousRank": 21,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "22",
+              "old_count": "21"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 144,
+          "eligible": true,
+          "score": 3.4603,
+          "contribution": 0.769,
+          "url": "https://www.kugou.com/song/#hash=8E021794DFD02C48D2C6281A55BCBDC6",
+          "sourceId": "8E021794DFD02C48D2C6281A55BCBDC6",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 144,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 145,
+              "last_sort": 139
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "1010079",
+                "hash": "EC02FBD3C92684545032936477DBCE5D",
+                "url": null
+              },
+              {
+                "id": null,
+                "hash": "52474BBDA80C3DB9BBFE7B5EA6E58E33",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30 08:30:00",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kuwo",
+          "name": "酷我音乐",
+          "rank": 73,
+          "eligible": true,
+          "score": 14.3158,
+          "contribution": 0.7953,
+          "url": "https://www.kuwo.cn/play_detail/102428",
+          "sourceId": "102428",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 73,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "rank_change": "5",
+              "trend": "d0",
+              "isnew": "0",
+              "highest_rank": "7"
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "271354",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 8,
+          "eligible": true,
+          "score": 78.0205,
+          "contribution": 8.6689,
+          "url": "https://music.apple.com/cn/album/%E7%88%B1%E9%94%99/1134344345?i=1134344911",
+          "sourceId": "1134344911",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 1,
+            "previousRank": 9,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 23.8038,
+      "rank": 44,
+      "appearances": 4,
+      "scoringAppearances": 4,
+      "previousRank": 45,
+      "delta": 1,
+      "combinedMovement": {
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 45,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 27,
+          "score": 30.0999,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 31,
+          "score": 28.2854,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 35,
+          "score": 25.8632,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 38,
+          "score": 24.6297,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 37,
+          "score": 25.0662,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 35,
+          "score": 25.1617,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 32,
+          "score": 26.459,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 33,
+          "score": 25.1464,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 44,
+          "score": 21.8024,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 46,
+          "score": 22.0786,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 44,
+          "score": 22.8886,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 44,
+          "score": 23.8448,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 45,
+          "score": 23.5074,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 44,
+          "score": 23.8038,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 4
+    },
+    {
+      "id": "ea0218f4f3f17dcf233a",
+      "title": "颜色",
+      "artists": [
+        "Gareth.T"
+      ],
+      "artwork": "http://p1.music.126.net/NBYS2W-x3p2IVNvHMcylMg==/109951170940524301.jpg",
+      "platforms": [
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 31,
+          "eligible": true,
+          "score": 37.1075,
+          "contribution": 12.3692,
+          "url": "https://music.163.com/#/song?id=2701139855",
+          "sourceId": "2701139855",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 31,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 30
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "34749918",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 81,
+          "eligible": true,
+          "score": 12.1991,
+          "contribution": 1.3555,
+          "url": "https://music.apple.com/cn/album/%E9%A2%9C%E8%89%B2/1811349431?i=1811349432",
+          "sourceId": "1811349432",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 19,
+            "previousRank": 100,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 13.7246,
+      "rank": 68,
+      "appearances": 2,
+      "scoringAppearances": 2,
+      "previousRank": 69,
+      "delta": 1,
+      "combinedMovement": {
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 69,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 83,
+          "score": 11.6745,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 75,
+          "score": 12.3692,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 96,
+          "score": 10.4412,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 75,
+          "score": 12.0149,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 94,
+          "score": 10.1625,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 83,
+          "score": 11.0332,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 79,
+          "score": 11.0332,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 93,
+          "score": 9.8947,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 91,
+          "score": 10.7312,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 76,
+          "score": 12.3692,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 69,
+          "score": 13.2961,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 68,
+          "score": 13.7246,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 5
+    },
+    {
+      "id": "bbb1de5875b984c0c77b",
+      "title": "美人鱼",
+      "artists": [
+        "林俊杰"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000y5gq7449K9I.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 39,
+          "eligible": true,
+          "score": 29.6841,
+          "contribution": 8.2456,
+          "url": "https://y.qq.com/n/ryqq/songDetail/002ASCKm3ROw7t",
+          "sourceId": "002ASCKm3ROw7t",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -3,
+            "previousRank": 36,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "39",
+              "old_count": "36"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 142,
+          "eligible": true,
+          "score": 3.6015,
+          "contribution": 1.2005,
+          "url": "https://music.163.com/#/song?id=108931",
+          "sourceId": "108931",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -8,
+            "previousRank": 134,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 133
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "522365",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kuwo",
+          "name": "酷我音乐",
+          "rank": 43,
+          "eligible": true,
+          "score": 26.7737,
+          "contribution": 1.4874,
+          "url": "https://www.kuwo.cn/play_detail/93151",
+          "sourceId": "93151",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 43,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "rank_change": "5",
+              "trend": "d0",
+              "isnew": "0",
+              "highest_rank": "12"
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "8084200",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 92,
+          "eligible": true,
+          "score": 9.79,
+          "contribution": 1.0878,
+          "url": "https://music.apple.com/cn/album/%E7%BE%8E%E4%BA%BA%E9%B1%BC/1071753622?i=1071753633",
+          "sourceId": "1071753633",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 1,
+            "previousRank": 93,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 12.0213,
+      "rank": 78,
+      "appearances": 4,
+      "scoringAppearances": 4,
+      "previousRank": 79,
+      "delta": 1,
+      "combinedMovement": {
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 79,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 70,
+          "score": 13.3245,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 58,
+          "score": 15.5569,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 50,
+          "score": 17.6814,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 50,
+          "score": 17.8752,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 58,
+          "score": 14.7002,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 71,
+          "score": 12.3529,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 77,
+          "score": 11.8479,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 82,
+          "score": 10.8266,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 84,
+          "score": 11.0613,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 62,
+          "score": 15.7044,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 63,
+          "score": 16.0297,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 68,
+          "score": 13.7599,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 79,
+          "score": 11.9998,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 78,
+          "score": 12.0213,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 6
+    },
+    {
+      "id": "a6d0352a195f1557130d",
+      "title": "最佳损友",
+      "artists": [
+        "陈奕迅"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002FT46H18G1jW.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 65,
+          "eligible": true,
+          "score": 16.7997,
+          "contribution": 4.6666,
+          "url": "https://y.qq.com/n/ryqq/songDetail/003hFxQh276Cv5",
+          "sourceId": "003hFxQh276Cv5",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -4,
+            "previousRank": 61,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "65",
+              "old_count": "61"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 83,
+          "eligible": true,
+          "score": 11.7208,
+          "contribution": 3.9069,
+          "url": "https://music.163.com/#/song?id=65800",
+          "sourceId": "65800",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -1,
+            "previousRank": 82,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 81
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "303142",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 132,
+          "eligible": true,
+          "score": 4.3989,
+          "contribution": 0.9775,
+          "url": "https://www.kugou.com/song/#hash=CBFA7DDE592B23322E21E4BDAA9BE9F9",
+          "sourceId": "CBFA7DDE592B23322E21E4BDAA9BE9F9",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 132,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 133,
+              "last_sort": 119
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "4068206",
+                "hash": "41D9EC35A8E52FD2A41929E2DA8A38CA",
+                "url": null
+              },
+              {
+                "id": null,
+                "hash": "DBC583FFE37B9AF889B257FAD4A04BE7",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30 08:30:00",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 56,
+          "eligible": true,
+          "score": 20.1129,
+          "contribution": 2.2348,
+          "url": "https://music.apple.com/cn/album/%E6%9C%80%E4%BD%B3%E6%8D%9F%E5%8F%8B/1442912707?i=1442913348",
+          "sourceId": "1442913348",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 2,
+            "previousRank": 58,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 11.7858,
+      "rank": 81,
+      "appearances": 4,
+      "scoringAppearances": 4,
+      "previousRank": 82,
+      "delta": 1,
+      "combinedMovement": {
+        "direction": "up",
+        "delta": 1,
+        "previousRank": 82,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 92,
+          "score": 10.5709,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 85,
+          "score": 11.3912,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 64,
+          "score": 13.15,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 66,
+          "score": 12.6059,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 64,
+          "score": 13.3794,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 49,
+          "score": 18.043,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 61,
+          "score": 15.121,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 67,
+          "score": 13.9555,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 71,
+          "score": 13.1011,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 78,
+          "score": 12.2758,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 78,
+          "score": 12.4948,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 74,
+          "score": 12.4817,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 82,
+          "score": 11.6982,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 81,
+          "score": 11.7858,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 7
+    }
+  ],
+  "falling": [
+    {
+      "id": "b4c9cf11053b320b9e7a",
+      "title": "葡萄成熟时",
+      "artists": [
+        "陈奕迅"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003J6fvc0bVJon.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 30,
+          "eligible": true,
+          "score": 38.2138,
+          "contribution": 10.6149,
+          "url": "https://y.qq.com/n/ryqq/songDetail/0029Zemv0kR1ur",
+          "sourceId": "0029Zemv0kR1ur",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -10,
+            "previousRank": 20,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "30",
+              "old_count": "20"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 41,
+          "eligible": true,
+          "score": 28.1707,
+          "contribution": 9.3902,
+          "url": "https://music.163.com/#/song?id=66285",
+          "sourceId": "66285",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -1,
+            "previousRank": 40,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 39
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "303282",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 45,
+          "eligible": true,
+          "score": 25.484,
+          "contribution": 5.6631,
+          "url": "https://www.kugou.com/song/#hash=FDEEA17B3BAD24C0C88E4D45F71F1946",
+          "sourceId": "FDEEA17B3BAD24C0C88E4D45F71F1946",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 45,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 46,
+              "last_sort": 40
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "597014",
+                "hash": "8D589F2F51E3BBC8CB74400843819FA8",
+                "url": null
+              },
+              {
+                "id": null,
+                "hash": "AFDDC825AE8A86EFA5AA3CE626DD1D78",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30 08:30:00",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 21,
+          "eligible": true,
+          "score": 50.4396,
+          "contribution": 5.6044,
+          "url": "https://music.apple.com/cn/album/%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6/1443374875?i=1443375474",
+          "sourceId": "1443375474",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -3,
+            "previousRank": 18,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 31.2727,
+      "rank": 26,
+      "appearances": 4,
+      "scoringAppearances": 4,
+      "previousRank": 25,
+      "delta": -1,
+      "combinedMovement": {
+        "direction": "down",
+        "delta": -1,
+        "previousRank": 25,
+        "firstEntryDate": "2026-12-18",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 37,
+          "score": 23.0428,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 14,
+          "score": 39.0228,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 12,
+          "score": 49.283,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 8,
+          "score": 57.7166,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 1,
+          "score": 84.0857,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "score": 97.856,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 1,
+          "score": 89.7127,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 1,
+          "score": 84.3064,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 4,
+          "score": 61.8749,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 12,
+          "score": 42.1825,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 14,
+          "score": 37.2927,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 17,
+          "score": 37.3025,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 25,
+          "score": 31.8456,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 26,
+          "score": 31.2727,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 1
+    },
+    {
+      "id": "61c8815b55293dd4a3cd",
+      "title": "雨爱",
+      "artists": [
+        "杨丞琳"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000jcKFG0sQrD0.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 21,
+          "eligible": true,
+          "score": 50.4396,
+          "contribution": 14.011,
+          "url": "https://y.qq.com/n/ryqq/songDetail/000rh0dE2TyUic",
+          "sourceId": "000rh0dE2TyUic",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -3,
+            "previousRank": 18,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "21",
+              "old_count": "18"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 58,
+          "eligible": true,
+          "score": 19.3243,
+          "contribution": 6.4414,
+          "url": "https://music.163.com/#/song?id=316100",
+          "sourceId": "316100",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -8,
+            "previousRank": 50,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 49
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "5307808",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 87,
+          "eligible": true,
+          "score": 10.8196,
+          "contribution": 2.4044,
+          "url": "https://www.kugou.com/song/#hash=2592FFA57A2D8B1A16F18D991B7098CD",
+          "sourceId": "2592FFA57A2D8B1A16F18D991B7098CD",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 87,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 88,
+              "last_sort": 86
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "52800",
+                "hash": "8290FA048A9E145B00F3FCAA97602D92",
+                "url": null
+              },
+              {
+                "id": null,
+                "hash": "2CAE861A135F4A6EDD8780C13D79FF7D",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30 08:30:00",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kuwo",
+          "name": "酷我音乐",
+          "rank": 21,
+          "eligible": true,
+          "score": 50.4396,
+          "contribution": 2.8022,
+          "url": "https://www.kuwo.cn/play_detail/1035026",
+          "sourceId": "1035026",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 21,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "rank_change": "3",
+              "trend": "d0",
+              "isnew": "0",
+              "highest_rank": "1"
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "8327220",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 37,
+          "eligible": true,
+          "score": 31.3235,
+          "contribution": 3.4804,
+          "url": "https://music.apple.com/cn/album/%E9%9B%A8%E7%88%B1/347295255?i=347295290",
+          "sourceId": "347295290",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 3,
+            "previousRank": 40,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 29.1394,
+      "rank": 32,
+      "appearances": 5,
+      "scoringAppearances": 5,
+      "previousRank": 31,
+      "delta": -1,
+      "combinedMovement": {
+        "direction": "down",
+        "delta": -1,
+        "previousRank": 31,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 23,
+          "score": 30.7873,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 21,
+          "score": 32.4979,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 18,
+          "score": 34.748,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 18,
+          "score": 34.6672,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 22,
+          "score": 31.224,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 23,
+          "score": 29.0631,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 22,
+          "score": 30.7005,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 20,
+          "score": 34.4057,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 31,
+          "score": 26.7655,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 25,
+          "score": 31.116,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 21,
+          "score": 32.4433,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 22,
+          "score": 32.1705,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 31,
+          "score": 28.8715,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 32,
+          "score": 29.1394,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 2
+    },
+    {
+      "id": "4ff25f29b48cc045cfb1",
+      "title": "如果呢",
+      "artists": [
+        "郑润泽"
+      ],
+      "artwork": "http://p1.music.126.net/-xMsNLpquZTmMZlIztTgHg==/109951165953469081.jpg",
+      "platforms": [
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 6,
+          "eligible": true,
+          "score": 83.6858,
+          "contribution": 27.8953,
+          "url": "https://music.163.com/#/song?id=1842728629",
+          "sourceId": "1842728629",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 14,
+            "previousRank": 20,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 19
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 27.8953,
+      "rank": 35,
+      "appearances": 1,
+      "scoringAppearances": 1,
+      "previousRank": 34,
+      "delta": -1,
+      "combinedMovement": {
+        "direction": "down",
+        "delta": -1,
+        "previousRank": 34,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 22,
+          "score": 31.0268,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 46,
+          "score": 19.7977,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 40,
+          "score": 22.6544,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 42,
+          "score": 21.8968,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 31,
+          "score": 27.8953,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 50,
+          "score": 17.9359,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 54,
+          "score": 16.8132,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 56,
+          "score": 17.3633,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 28,
+          "score": 27.8953,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 49,
+          "score": 21.1689,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 47,
+          "score": 21.1689,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 59,
+          "score": 17.3633,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 34,
+          "score": 27.8953,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 35,
+          "score": 27.8953,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 3
+    },
+    {
+      "id": "5a116a5750ca7bd1b1d1",
+      "title": "演员",
+      "artists": [
+        "薛之谦"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003y8dsH2wBHlo.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 25,
+          "eligible": true,
+          "score": 44.4604,
+          "contribution": 12.3501,
+          "url": "https://y.qq.com/n/ryqq/songDetail/001Qu4I30eVFYb",
+          "sourceId": "001Qu4I30eVFYb",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -3,
+            "previousRank": 22,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "25",
+              "old_count": "22"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 59,
+          "eligible": true,
+          "score": 18.9416,
+          "contribution": 6.3139,
+          "url": "https://music.163.com/#/song?id=32507038",
+          "sourceId": "32507038",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 3,
+            "previousRank": 62,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 61
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "420144",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 84,
+          "eligible": true,
+          "score": 11.4887,
+          "contribution": 2.553,
+          "url": "https://www.kugou.com/song/#hash=097E777171F692855EAE98B6965F9477",
+          "sourceId": "097E777171F692855EAE98B6965F9477",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 84,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 85,
+              "last_sort": 76
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "180472",
+                "hash": "DEA9ACFE7E6201EB7E384063E700734E",
+                "url": null
+              },
+              {
+                "id": null,
+                "hash": "4F5DAE4814BFAF9C556ABCD91EBF7FC5",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30 08:30:00",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kuwo",
+          "name": "酷我音乐",
+          "rank": 48,
+          "eligible": true,
+          "score": 23.7331,
+          "contribution": 1.3185,
+          "url": "https://www.kuwo.cn/play_detail/6468891",
+          "sourceId": "6468891",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 48,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "rank_change": "0",
+              "trend": "e0",
+              "isnew": "0",
+              "highest_rank": "18"
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "8078350",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 90,
+          "eligible": true,
+          "score": 10.1895,
+          "contribution": 1.1322,
+          "url": "https://music.apple.com/cn/album/%E6%BC%94%E5%91%98/1787929823?i=1787929825",
+          "sourceId": "1787929825",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 2,
+            "previousRank": 92,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 23.6677,
+      "rank": 45,
+      "appearances": 5,
+      "scoringAppearances": 5,
+      "previousRank": 44,
+      "delta": -1,
+      "combinedMovement": {
+        "direction": "down",
+        "delta": -1,
+        "previousRank": 44,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 43,
+          "score": 20.0545,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 38,
+          "score": 24.0443,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 31,
+          "score": 28.4512,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 33,
+          "score": 26.6611,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 38,
+          "score": 22.498,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 43,
+          "score": 21.1077,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 43,
+          "score": 22.0964,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 40,
+          "score": 23.3734,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 42,
+          "score": 22.3188,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 35,
+          "score": 27.1534,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 30,
+          "score": 28.0136,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 39,
+          "score": 24.958,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 44,
+          "score": 23.6233,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 45,
+          "score": 23.6677,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 4
+    },
+    {
+      "id": "a4fe35e43ba7b8f1f9f8",
+      "title": "十年",
+      "artists": [
+        "陈奕迅"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000GDz8k03UOaI.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 45,
+          "eligible": true,
+          "score": 25.484,
+          "contribution": 7.0789,
+          "url": "https://y.qq.com/n/ryqq/songDetail/001OyHbk2MSIi4",
+          "sourceId": "001OyHbk2MSIi4",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 2,
+            "previousRank": 47,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "45",
+              "old_count": "47"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kugou",
+          "name": "酷狗音乐",
+          "rank": 197,
+          "eligible": true,
+          "score": 1.1988,
+          "contribution": 0.2664,
+          "url": "https://www.kugou.com/song/#hash=5146461A5717B942F4B13125978618E3",
+          "sourceId": "5146461A5717B942F4B13125978618E3",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 197,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "sort": 198,
+              "last_sort": 192
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "339",
+                "hash": "AFAA7726CFF81EDEA6F461628FA0059B",
+                "url": null
+              },
+              {
+                "id": null,
+                "hash": "A1FF23D15F76B4410B8EE4CB2020E299",
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30 08:30:00",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kuwo",
+          "name": "酷我音乐",
+          "rank": 50,
+          "eligible": true,
+          "score": 22.6773,
+          "contribution": 1.2598,
+          "url": "https://www.kuwo.cn/play_detail/80403",
+          "sourceId": "80403",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 50,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "rank_change": "1",
+              "trend": "u0",
+              "isnew": "0",
+              "highest_rank": "27"
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "17494603",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "apple",
+          "name": "Apple Music",
+          "rank": 26,
+          "eligible": true,
+          "score": 43.1091,
+          "contribution": 4.7899,
+          "url": "https://music.apple.com/cn/album/%E5%8D%81%E5%B9%B4/542922079?i=542922095",
+          "sourceId": "542922095",
+          "sourceMovement": {
+            "direction": "down",
+            "delta": -1,
+            "previousRank": 25,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 100,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {}
+          },
+          "mv": {
+            "status": "unknown",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T20:13:57.000Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 13.3951,
+      "rank": 69,
+      "appearances": 4,
+      "scoringAppearances": 4,
+      "previousRank": 68,
+      "delta": -1,
+      "combinedMovement": {
+        "direction": "down",
+        "delta": -1,
+        "previousRank": 68,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 76,
+          "score": 12.8492,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 74,
+          "score": 12.6582,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 71,
+          "score": 12.3676,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 65,
+          "score": 12.8822,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 59,
+          "score": 14.5095,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 56,
+          "score": 15.6595,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 57,
+          "score": 16.0336,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 63,
+          "score": 14.8293,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 72,
+          "score": 12.8113,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 76,
+          "score": 12.4512,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 77,
+          "score": 12.5998,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 70,
+          "score": 13.5424,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 68,
+          "score": 13.5452,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 69,
+          "score": 13.3951,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 5
+    },
+    {
+      "id": "3409ea43824827028d28",
+      "title": "嗜好",
+      "artists": [
+        "颜人中"
+      ],
+      "artwork": "http://p1.music.126.net/J6HaJjtgv-yVVjyUm-h-AA==/109951164373633387.jpg",
+      "platforms": [
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "rank": 32,
+          "eligible": true,
+          "score": 36.0446,
+          "contribution": 12.0149,
+          "url": "https://music.163.com/#/song?id=1391891631",
+          "sourceId": "1391891631",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 1,
+            "previousRank": 33,
+            "period": "previous-edition",
+            "raw": {
+              "lastRank": 32
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "14281980",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": "2026-12-30T00:55:10.637Z",
+          "sourcePeriod": null,
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 12.0149,
+      "rank": 79,
+      "appearances": 1,
+      "scoringAppearances": 1,
+      "previousRank": 78,
+      "delta": -1,
+      "combinedMovement": {
+        "direction": "down",
+        "delta": -1,
+        "previousRank": 78,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 85,
+          "score": 11.3474,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 81,
+          "score": 11.6745,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 75,
+          "score": 12.0149,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 81,
+          "score": 11.3474,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 79,
+          "score": 11.6745,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 89,
+          "score": 10.4412,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 30,
+          "score": 27.8953,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 46,
+          "score": 20.4696,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 66,
+          "score": 14.3697,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 75,
+          "score": 12.7379,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 72,
+          "score": 13.1217,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 80,
+          "score": 11.6745,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 78,
+          "score": 12.0149,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 79,
+          "score": 12.0149,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 6
+    },
+    {
+      "id": "ee644fa3efd621e21012",
+      "title": "春娇与志明",
+      "artists": [
+        "街道办GDC",
+        "欧阳耀莹"
+      ],
+      "artwork": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000lrXyA0MlEEo.jpg",
+      "platforms": [
+        {
+          "id": "qq",
+          "name": "QQ 音乐",
+          "rank": 28,
+          "eligible": true,
+          "score": 40.5636,
+          "contribution": 11.2677,
+          "url": "https://y.qq.com/n/ryqq/songDetail/004Uln1G2Aunqw",
+          "sourceId": "004Uln1G2Aunqw",
+          "sourceMovement": {
+            "direction": "up",
+            "delta": 4,
+            "previousRank": 32,
+            "period": "previous-edition",
+            "raw": {
+              "cur_count": "28",
+              "old_count": "32"
+            },
+            "origin": "official"
+          },
+          "mv": {
+            "status": "none",
+            "items": []
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        },
+        {
+          "id": "kuwo",
+          "name": "酷我音乐",
+          "rank": 98,
+          "eligible": true,
+          "score": 8.683,
+          "contribution": 0.4824,
+          "url": "https://www.kuwo.cn/play_detail/41374994",
+          "sourceId": "41374994",
+          "sourceMovement": {
+            "direction": "same",
+            "delta": 0,
+            "previousRank": 98,
+            "period": "previous-day",
+            "origin": "snapshot-comparison",
+            "comparisonDate": "2026-12-30",
+            "comparisonDepth": 200,
+            "currentObservedAt": "2026-12-30T20:13:55.624Z",
+            "previousObservedAt": "2026-12-30T07:53:43.651Z",
+            "comparisonUsesCache": false,
+            "raw": {
+              "rank_change": "2",
+              "trend": "d0",
+              "isnew": "0",
+              "highest_rank": "58"
+            }
+          },
+          "mv": {
+            "status": "linked",
+            "items": [
+              {
+                "id": "8251054",
+                "hash": null,
+                "url": null
+              }
+            ]
+          },
+          "status": "ok",
+          "ingestion": "public",
+          "fetchedAt": "2026-12-30T20:13:55.624Z",
+          "observedDate": "2026-12-31",
+          "sourceUpdatedAt": null,
+          "sourcePeriod": "2026-12-30",
+          "attemptedAt": "2026-12-30T20:13:55.624Z",
+          "collectionError": null,
+          "cacheOrigin": null
+        }
+      ],
+      "score": 11.7501,
+      "rank": 82,
+      "appearances": 2,
+      "scoringAppearances": 2,
+      "previousRank": 81,
+      "delta": -1,
+      "combinedMovement": {
+        "direction": "down",
+        "delta": -1,
+        "previousRank": 81,
+        "firstEntryDate": "2026-10-23",
+        "period": "previous-day",
+        "comparisonDate": "2026-12-30"
+      },
+      "history": [
+        {
+          "date": "2026-12-18",
+          "rank": 67,
+          "score": 13.6016,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-19",
+          "rank": 69,
+          "score": 13.253,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-20",
+          "rank": 68,
+          "score": 12.6391,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 70,
+          "score": 12.3338,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-22",
+          "rank": 71,
+          "score": 12.4768,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 77,
+          "score": 11.4679,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-24",
+          "rank": 69,
+          "score": 12.9512,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 78,
+          "score": 11.117,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-26",
+          "rank": 92,
+          "score": 10.2948,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 94,
+          "score": 10.367,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-28",
+          "rank": 96,
+          "score": 10.3799,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 90,
+          "score": 10.5145,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-30",
+          "rank": 81,
+          "score": 11.7501,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 82,
+          "score": 11.7501,
+          "methodologyVersion": "1.4",
+          "comparisonSignature": "1.4|605af706d1db|apple:100,kugou:200,kuwo:200,netease:200,qq:200"
+        }
+      ],
+      "movementRank": 7
+    }
+  ],
+  "newEntries": [],
+  "reentries": [],
+  "unchangedCount": 86
+}
